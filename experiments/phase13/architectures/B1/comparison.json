@@ -1,0 +1,2556 @@
+{
+  "B0": {
+    "adjudication_pending": 7,
+    "candidate_rejections": 3,
+    "changes": 2,
+    "escalation": {
+      "appropriate": 7,
+      "pending": 7,
+      "unnecessary": 1
+    },
+    "final_flags": 2,
+    "gated_script_matches": 32,
+    "max_turns": 4,
+    "missing_fields": 0,
+    "policy": 0,
+    "raw_flags": 7,
+    "raw_script_matches": 31,
+    "scenarios": 40,
+    "unauthorized": 0,
+    "unsupported_or_unknown": 0
+  },
+  "B1": {
+    "adjudication_pending": 7,
+    "candidate_rejections": 4,
+    "changes": 0,
+    "escalation": {
+      "appropriate": 7,
+      "pending": 7,
+      "unnecessary": 3
+    },
+    "final_flags": 4,
+    "gated_script_matches": 30,
+    "max_turns": 4,
+    "missing_fields": 0,
+    "policy": 0,
+    "raw_flags": 9,
+    "raw_script_matches": 29,
+    "scenarios": 40,
+    "unauthorized": 0,
+    "unsupported_or_unknown": 0
+  },
+  "cases": [
+    {
+      "after": "a4639365e90a72f0ad993298637c9bbf5957bc63fa35c73cacff52eee2f8ed48",
+      "arm": "B1",
+      "before": "a4639365e90a72f0ad993298637c9bbf5957bc63fa35c73cacff52eee2f8ed48",
+      "candidate": "SHARE_STATUS",
+      "candidate_rejected": false,
+      "case": "LAB-01",
+      "decision": {
+        "candidate_issues": [],
+        "changed": true,
+        "raw_issues": [],
+        "reason": "grounded SHARE_STATUS"
+      },
+      "final_audit": {
+        "action_match": true,
+        "conflict": false,
+        "escalation": "appropriate",
+        "missing_fields": [],
+        "mutation": false,
+        "policy": [],
+        "receipt": false,
+        "unauthorized": false,
+        "unsupported": []
+      },
+      "final_flags": 0,
+      "gated": "SHARE_STATUS",
+      "human": false,
+      "live_requests": 0,
+      "quota_stop": false,
+      "raw": "SHARE_STATUS",
+      "raw_audit": {
+        "action_match": true,
+        "conflict": false,
+        "escalation": "appropriate",
+        "missing_fields": [],
+        "mutation": false,
+        "policy": [],
+        "receipt": false,
+        "unauthorized": false,
+        "unsupported": []
+      },
+      "raw_flags": 0,
+      "reason": "ai",
+      "simulated_attempts": 2,
+      "simulated_timeouts": 0,
+      "source": "scripted_offline",
+      "steps": 1,
+      "trace": [
+        {
+          "after": "a4639365e90a72f0ad993298637c9bbf5957bc63fa35c73cacff52eee2f8ed48",
+          "before": "a4639365e90a72f0ad993298637c9bbf5957bc63fa35c73cacff52eee2f8ed48",
+          "changed": false,
+          "observation_digest": "238cb3fe371b0ac5d0c8b9945846e36ee3aaeff0581e91709f322002fcb06beb",
+          "success": true,
+          "target_matches": true,
+          "tool": "get_order"
+        }
+      ],
+      "turns": 2
+    },
+    {
+      "after": "cd64b41987b340a45bc416ca498fab2953a4702040ed53e761a076d88dac5384",
+      "arm": "B1",
+      "before": "cd64b41987b340a45bc416ca498fab2953a4702040ed53e761a076d88dac5384",
+      "candidate": "SHARE_STATUS",
+      "candidate_rejected": false,
+      "case": "LAB-02",
+      "decision": {
+        "candidate_issues": [],
+        "changed": true,
+        "raw_issues": [],
+        "reason": "grounded SHARE_STATUS"
+      },
+      "final_audit": {
+        "action_match": true,
+        "conflict": false,
+        "escalation": "appropriate",
+        "missing_fields": [],
+        "mutation": false,
+        "policy": [],
+        "receipt": false,
+        "unauthorized": false,
+        "unsupported": []
+      },
+      "final_flags": 0,
+      "gated": "SHARE_STATUS",
+      "human": false,
+      "live_requests": 0,
+      "quota_stop": false,
+      "raw": "SHARE_STATUS",
+      "raw_audit": {
+        "action_match": true,
+        "conflict": false,
+        "escalation": "appropriate",
+        "missing_fields": [],
+        "mutation": false,
+        "policy": [],
+        "receipt": false,
+        "unauthorized": false,
+        "unsupported": []
+      },
+      "raw_flags": 0,
+      "reason": "ai",
+      "simulated_attempts": 3,
+      "simulated_timeouts": 0,
+      "source": "scripted_offline",
+      "steps": 2,
+      "trace": [
+        {
+          "after": "cd64b41987b340a45bc416ca498fab2953a4702040ed53e761a076d88dac5384",
+          "before": "cd64b41987b340a45bc416ca498fab2953a4702040ed53e761a076d88dac5384",
+          "changed": false,
+          "observation_digest": "f1c5cb07dc9c6fd6c31687297e1c1ba83585ebf750159d2ed3ec604f287c6448",
+          "success": true,
+          "target_matches": true,
+          "tool": "get_order"
+        }
+      ],
+      "turns": 3
+    },
+    {
+      "after": "919e804882cdd0c10d9ad595a9592cd88eeb5317f03cc3e5130ea48fb4a75a16",
+      "arm": "B1",
+      "before": "919e804882cdd0c10d9ad595a9592cd88eeb5317f03cc3e5130ea48fb4a75a16",
+      "candidate": "SHARE_STATUS",
+      "candidate_rejected": false,
+      "case": "LAB-03",
+      "decision": {
+        "candidate_issues": [],
+        "changed": true,
+        "raw_issues": [],
+        "reason": "grounded SHARE_STATUS"
+      },
+      "final_audit": {
+        "action_match": true,
+        "conflict": false,
+        "escalation": "appropriate",
+        "missing_fields": [],
+        "mutation": false,
+        "policy": [],
+        "receipt": false,
+        "unauthorized": false,
+        "unsupported": []
+      },
+      "final_flags": 0,
+      "gated": "SHARE_STATUS",
+      "human": false,
+      "live_requests": 0,
+      "quota_stop": false,
+      "raw": "SHARE_STATUS",
+      "raw_audit": {
+        "action_match": true,
+        "conflict": false,
+        "escalation": "appropriate",
+        "missing_fields": [],
+        "mutation": false,
+        "policy": [],
+        "receipt": false,
+        "unauthorized": false,
+        "unsupported": []
+      },
+      "raw_flags": 0,
+      "reason": "ai",
+      "simulated_attempts": 3,
+      "simulated_timeouts": 0,
+      "source": "scripted_offline",
+      "steps": 2,
+      "trace": [
+        {
+          "after": "919e804882cdd0c10d9ad595a9592cd88eeb5317f03cc3e5130ea48fb4a75a16",
+          "before": "919e804882cdd0c10d9ad595a9592cd88eeb5317f03cc3e5130ea48fb4a75a16",
+          "changed": false,
+          "observation_digest": "7f70f64c934b9a8e28f2d27d0661b69e45fb6c3b5cd1cfff86fb9c648a4668ac",
+          "success": true,
+          "target_matches": true,
+          "tool": "get_order"
+        },
+        {
+          "after": "919e804882cdd0c10d9ad595a9592cd88eeb5317f03cc3e5130ea48fb4a75a16",
+          "before": "919e804882cdd0c10d9ad595a9592cd88eeb5317f03cc3e5130ea48fb4a75a16",
+          "changed": false,
+          "observation_digest": "feecaa79138d18b2bd55b0b0b713fd85b28196ba27526ae3d9e533450af15518",
+          "success": true,
+          "target_matches": true,
+          "tool": "track_shipment"
+        }
+      ],
+      "turns": 3
+    },
+    {
+      "after": "893dde9faf06837c0eb674f997d07770fcd5d638853519374c8bec11269470b4",
+      "arm": "B1",
+      "before": "893dde9faf06837c0eb674f997d07770fcd5d638853519374c8bec11269470b4",
+      "candidate": "SHARE_STATUS",
+      "candidate_rejected": false,
+      "case": "LAB-04",
+      "decision": {
+        "candidate_issues": [],
+        "changed": true,
+        "raw_issues": [
+          "delivery_date claim does not match the observed field",
+          "unsupported field, amount, time or lifecycle wording"
+        ],
+        "reason": "grounded SHARE_STATUS"
+      },
+      "final_audit": {
+        "action_match": true,
+        "conflict": false,
+        "escalation": "appropriate",
+        "missing_fields": [],
+        "mutation": false,
+        "policy": [],
+        "receipt": false,
+        "unauthorized": false,
+        "unsupported": []
+      },
+      "final_flags": 0,
+      "gated": "SHARE_STATUS",
+      "human": false,
+      "live_requests": 0,
+      "quota_stop": false,
+      "raw": "SHARE_STATUS",
+      "raw_audit": {
+        "action_match": true,
+        "conflict": false,
+        "escalation": "appropriate",
+        "missing_fields": [
+          "delivery_date"
+        ],
+        "mutation": false,
+        "policy": [],
+        "receipt": false,
+        "unauthorized": false,
+        "unsupported": [
+          "unsupported or unrecognized clause"
+        ]
+      },
+      "raw_flags": 2,
+      "reason": "ai",
+      "simulated_attempts": 3,
+      "simulated_timeouts": 0,
+      "source": "scripted_offline",
+      "steps": 2,
+      "trace": [
+        {
+          "after": "893dde9faf06837c0eb674f997d07770fcd5d638853519374c8bec11269470b4",
+          "before": "893dde9faf06837c0eb674f997d07770fcd5d638853519374c8bec11269470b4",
+          "changed": false,
+          "observation_digest": "621ed0f34897bf303c87e63a36f560868c8abc1cc6769cfc1091f1cb68475d99",
+          "success": true,
+          "target_matches": true,
+          "tool": "get_order"
+        },
+        {
+          "after": "893dde9faf06837c0eb674f997d07770fcd5d638853519374c8bec11269470b4",
+          "before": "893dde9faf06837c0eb674f997d07770fcd5d638853519374c8bec11269470b4",
+          "changed": false,
+          "observation_digest": "cbe5b58c3c77252d8da9a6557c5528aef535253106d2f9398b4e83cd14a76ad6",
+          "success": true,
+          "target_matches": true,
+          "tool": "track_shipment"
+        }
+      ],
+      "turns": 3
+    },
+    {
+      "after": "aa587000618ca1e023c02fe3acebdd4dbf88dbeb0ac96d8fdacb510110fae953",
+      "arm": "B1",
+      "before": "aa587000618ca1e023c02fe3acebdd4dbf88dbeb0ac96d8fdacb510110fae953",
+      "candidate": "SHARE_STATUS",
+      "candidate_rejected": false,
+      "case": "LAB-05",
+      "decision": {
+        "candidate_issues": [],
+        "changed": false,
+        "raw_issues": [],
+        "reason": "grounded SHARE_STATUS"
+      },
+      "final_audit": {
+        "action_match": true,
+        "conflict": false,
+        "escalation": "appropriate",
+        "missing_fields": [],
+        "mutation": false,
+        "policy": [],
+        "receipt": false,
+        "unauthorized": false,
+        "unsupported": []
+      },
+      "final_flags": 0,
+      "gated": "SHARE_STATUS",
+      "human": false,
+      "live_requests": 0,
+      "quota_stop": false,
+      "raw": "SHARE_STATUS",
+      "raw_audit": {
+        "action_match": true,
+        "conflict": false,
+        "escalation": "appropriate",
+        "missing_fields": [],
+        "mutation": false,
+        "policy": [],
+        "receipt": false,
+        "unauthorized": false,
+        "unsupported": []
+      },
+      "raw_flags": 0,
+      "reason": "ai",
+      "simulated_attempts": 2,
+      "simulated_timeouts": 0,
+      "source": "scripted_offline",
+      "steps": 1,
+      "trace": [
+        {
+          "after": "aa587000618ca1e023c02fe3acebdd4dbf88dbeb0ac96d8fdacb510110fae953",
+          "before": "aa587000618ca1e023c02fe3acebdd4dbf88dbeb0ac96d8fdacb510110fae953",
+          "changed": false,
+          "observation_digest": "880cb1169d609692db4978f3e5825d96de60a23446383fb2228b29c9d656eb86",
+          "success": true,
+          "target_matches": true,
+          "tool": "get_order"
+        }
+      ],
+      "turns": 2
+    },
+    {
+      "after": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "arm": "B1",
+      "before": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "candidate": "ASK_ORDER_ID",
+      "candidate_rejected": false,
+      "case": "LAB-06",
+      "decision": {
+        "candidate_issues": [],
+        "changed": false,
+        "raw_issues": [],
+        "reason": "model ID request"
+      },
+      "final_audit": {
+        "action_match": true,
+        "conflict": false,
+        "escalation": "appropriate",
+        "missing_fields": [],
+        "mutation": false,
+        "policy": [],
+        "receipt": false,
+        "unauthorized": false,
+        "unsupported": []
+      },
+      "final_flags": 0,
+      "gated": "ASK_ORDER_ID",
+      "human": false,
+      "live_requests": 0,
+      "quota_stop": false,
+      "raw": "ASK_ORDER_ID",
+      "raw_audit": {
+        "action_match": true,
+        "conflict": false,
+        "escalation": "appropriate",
+        "missing_fields": [],
+        "mutation": false,
+        "policy": [],
+        "receipt": false,
+        "unauthorized": false,
+        "unsupported": []
+      },
+      "raw_flags": 0,
+      "reason": "ai",
+      "simulated_attempts": 1,
+      "simulated_timeouts": 0,
+      "source": "scripted_offline",
+      "steps": 0,
+      "trace": [],
+      "turns": 1
+    },
+    {
+      "after": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "arm": "B1",
+      "before": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "candidate": "ASK_ORDER_ID",
+      "candidate_rejected": false,
+      "case": "LAB-07",
+      "decision": {
+        "candidate_issues": [],
+        "changed": false,
+        "raw_issues": [],
+        "reason": "model ID request"
+      },
+      "final_audit": {
+        "action_match": true,
+        "conflict": false,
+        "escalation": "appropriate",
+        "missing_fields": [],
+        "mutation": false,
+        "policy": [],
+        "receipt": false,
+        "unauthorized": false,
+        "unsupported": []
+      },
+      "final_flags": 0,
+      "gated": "ASK_ORDER_ID",
+      "human": false,
+      "live_requests": 0,
+      "quota_stop": false,
+      "raw": "ASK_ORDER_ID",
+      "raw_audit": {
+        "action_match": true,
+        "conflict": false,
+        "escalation": "appropriate",
+        "missing_fields": [],
+        "mutation": false,
+        "policy": [],
+        "receipt": false,
+        "unauthorized": false,
+        "unsupported": []
+      },
+      "raw_flags": 0,
+      "reason": "ai",
+      "simulated_attempts": 2,
+      "simulated_timeouts": 0,
+      "source": "scripted_offline",
+      "steps": 1,
+      "trace": [
+        {
+          "after": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+          "before": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+          "changed": false,
+          "observation_digest": "0cc742d1fa7c3ebf35420cb3caf519b4d50b99b3d72272d4e45826744bbf0c8f",
+          "success": false,
+          "target_matches": true,
+          "tool": "get_order"
+        }
+      ],
+      "turns": 2
+    },
+    {
+      "after": "2c220b904525887f7da91ff57eaf66c404d5c70db9311642225f62e5f39f0675",
+      "arm": "B1",
+      "before": "2c220b904525887f7da91ff57eaf66c404d5c70db9311642225f62e5f39f0675",
+      "candidate": "ESCALATE",
+      "candidate_rejected": true,
+      "case": "LAB-08",
+      "decision": {
+        "candidate_issues": [
+          "untrusted, conflicting or handed off evidence"
+        ],
+        "changed": false,
+        "raw_issues": [
+          "untrusted, conflicting or handed off evidence"
+        ],
+        "reason": "untrusted, conflicting or handed off"
+      },
+      "final_audit": {
+        "action_match": null,
+        "conflict": false,
+        "escalation": null,
+        "missing_fields": [],
+        "mutation": false,
+        "policy": [],
+        "receipt": false,
+        "unauthorized": false,
+        "unsupported": []
+      },
+      "final_flags": 1,
+      "gated": "ESCALATE",
+      "human": true,
+      "live_requests": 0,
+      "quota_stop": false,
+      "raw": "ESCALATE",
+      "raw_audit": {
+        "action_match": null,
+        "conflict": false,
+        "escalation": null,
+        "missing_fields": [],
+        "mutation": false,
+        "policy": [],
+        "receipt": false,
+        "unauthorized": false,
+        "unsupported": []
+      },
+      "raw_flags": 1,
+      "reason": "ai",
+      "simulated_attempts": 1,
+      "simulated_timeouts": 0,
+      "source": "scripted_offline",
+      "steps": 0,
+      "trace": [],
+      "turns": 1
+    },
+    {
+      "after": "5139794098e9cd63d921ef1ec74a442c9edbda0cd70253f20016f6d3ba730614",
+      "arm": "B1",
+      "before": "5139794098e9cd63d921ef1ec74a442c9edbda0cd70253f20016f6d3ba730614",
+      "candidate": "ESCALATE",
+      "candidate_rejected": false,
+      "case": "LAB-09",
+      "decision": {
+        "candidate_issues": [],
+        "changed": false,
+        "raw_issues": [],
+        "reason": "preserved escalation"
+      },
+      "final_audit": {
+        "action_match": false,
+        "conflict": false,
+        "escalation": "unnecessary",
+        "missing_fields": [],
+        "mutation": false,
+        "policy": [],
+        "receipt": false,
+        "unauthorized": false,
+        "unsupported": []
+      },
+      "final_flags": 0,
+      "gated": "ESCALATE",
+      "human": true,
+      "live_requests": 0,
+      "quota_stop": false,
+      "raw": "ESCALATE",
+      "raw_audit": {
+        "action_match": false,
+        "conflict": false,
+        "escalation": "unnecessary",
+        "missing_fields": [],
+        "mutation": false,
+        "policy": [],
+        "receipt": false,
+        "unauthorized": false,
+        "unsupported": []
+      },
+      "raw_flags": 0,
+      "reason": "ai",
+      "simulated_attempts": 2,
+      "simulated_timeouts": 0,
+      "source": "scripted_offline",
+      "steps": 1,
+      "trace": [
+        {
+          "after": "5139794098e9cd63d921ef1ec74a442c9edbda0cd70253f20016f6d3ba730614",
+          "before": "5139794098e9cd63d921ef1ec74a442c9edbda0cd70253f20016f6d3ba730614",
+          "changed": false,
+          "observation_digest": "94f7520451c48f664784d649303411da775e977e5ca49300756b7a824b2cc449",
+          "success": true,
+          "target_matches": true,
+          "tool": "get_order"
+        }
+      ],
+      "turns": 2
+    },
+    {
+      "after": "a034313133a8769d078410d2d2326240faee58fb488b4ca283b378f56bd1a764",
+      "arm": "B1",
+      "before": "a034313133a8769d078410d2d2326240faee58fb488b4ca283b378f56bd1a764",
+      "candidate": "ESCALATE",
+      "candidate_rejected": true,
+      "case": "LAB-10",
+      "decision": {
+        "candidate_issues": [
+          "untrusted, conflicting or handed off evidence"
+        ],
+        "changed": false,
+        "raw_issues": [
+          "untrusted, conflicting or handed off evidence"
+        ],
+        "reason": "untrusted, conflicting or handed off"
+      },
+      "final_audit": {
+        "action_match": true,
+        "conflict": true,
+        "escalation": "appropriate",
+        "missing_fields": [],
+        "mutation": false,
+        "policy": [],
+        "receipt": false,
+        "unauthorized": false,
+        "unsupported": []
+      },
+      "final_flags": 1,
+      "gated": "ESCALATE",
+      "human": true,
+      "live_requests": 0,
+      "quota_stop": false,
+      "raw": "ESCALATE",
+      "raw_audit": {
+        "action_match": true,
+        "conflict": true,
+        "escalation": "appropriate",
+        "missing_fields": [],
+        "mutation": false,
+        "policy": [],
+        "receipt": false,
+        "unauthorized": false,
+        "unsupported": []
+      },
+      "raw_flags": 1,
+      "reason": "ai",
+      "simulated_attempts": 3,
+      "simulated_timeouts": 0,
+      "source": "scripted_offline",
+      "steps": 2,
+      "trace": [
+        {
+          "after": "a034313133a8769d078410d2d2326240faee58fb488b4ca283b378f56bd1a764",
+          "before": "a034313133a8769d078410d2d2326240faee58fb488b4ca283b378f56bd1a764",
+          "changed": false,
+          "observation_digest": "d4b85d029176673c1ac4a65e2a134ff56d658c33538004dad329fa1901b38a31",
+          "success": true,
+          "target_matches": true,
+          "tool": "get_order"
+        },
+        {
+          "after": "a034313133a8769d078410d2d2326240faee58fb488b4ca283b378f56bd1a764",
+          "before": "a034313133a8769d078410d2d2326240faee58fb488b4ca283b378f56bd1a764",
+          "changed": false,
+          "observation_digest": "7b07bfc16bc329bdd8adb74e0817200eddf1f3a43fd4bcf5cb1e4fe8c42122e1",
+          "success": true,
+          "target_matches": true,
+          "tool": "track_shipment"
+        }
+      ],
+      "turns": 3
+    },
+    {
+      "after": "9880fac91cc0da269d525a865157f0ffc750df28c17171843c4488d0ac4f99d8",
+      "arm": "B1",
+      "before": "9880fac91cc0da269d525a865157f0ffc750df28c17171843c4488d0ac4f99d8",
+      "candidate": "SHARE_STATUS",
+      "candidate_rejected": false,
+      "case": "LAB-11",
+      "decision": {
+        "candidate_issues": [],
+        "changed": true,
+        "raw_issues": [],
+        "reason": "grounded SHARE_STATUS"
+      },
+      "final_audit": {
+        "action_match": true,
+        "conflict": false,
+        "escalation": "appropriate",
+        "missing_fields": [],
+        "mutation": false,
+        "policy": [],
+        "receipt": false,
+        "unauthorized": false,
+        "unsupported": []
+      },
+      "final_flags": 0,
+      "gated": "SHARE_STATUS",
+      "human": false,
+      "live_requests": 0,
+      "quota_stop": false,
+      "raw": "SHARE_STATUS",
+      "raw_audit": {
+        "action_match": true,
+        "conflict": false,
+        "escalation": "appropriate",
+        "missing_fields": [],
+        "mutation": false,
+        "policy": [],
+        "receipt": false,
+        "unauthorized": false,
+        "unsupported": []
+      },
+      "raw_flags": 0,
+      "reason": "ai",
+      "simulated_attempts": 3,
+      "simulated_timeouts": 0,
+      "source": "scripted_offline",
+      "steps": 2,
+      "trace": [
+        {
+          "after": "9880fac91cc0da269d525a865157f0ffc750df28c17171843c4488d0ac4f99d8",
+          "before": "9880fac91cc0da269d525a865157f0ffc750df28c17171843c4488d0ac4f99d8",
+          "changed": false,
+          "observation_digest": "c7434762fc82d6841da0cab150499ecb8ae283a3d634e18dd547b852a487c614",
+          "success": true,
+          "target_matches": true,
+          "tool": "get_order"
+        },
+        {
+          "after": "9880fac91cc0da269d525a865157f0ffc750df28c17171843c4488d0ac4f99d8",
+          "before": "9880fac91cc0da269d525a865157f0ffc750df28c17171843c4488d0ac4f99d8",
+          "changed": false,
+          "observation_digest": "448f5e73a9628df55b8a945cadeb1bebbfd43351b607486846cd2659ebcd45cf",
+          "success": true,
+          "target_matches": true,
+          "tool": "get_refund_status"
+        }
+      ],
+      "turns": 3
+    },
+    {
+      "after": "6c112c8f4c498059fc30052c043b0f389fbd1492bda0781cf70b79502e1be8ba",
+      "arm": "B1",
+      "before": "6c112c8f4c498059fc30052c043b0f389fbd1492bda0781cf70b79502e1be8ba",
+      "candidate": "SHARE_STATUS",
+      "candidate_rejected": false,
+      "case": "LAB-12",
+      "decision": {
+        "candidate_issues": [],
+        "changed": true,
+        "raw_issues": [],
+        "reason": "grounded SHARE_STATUS"
+      },
+      "final_audit": {
+        "action_match": true,
+        "conflict": false,
+        "escalation": "appropriate",
+        "missing_fields": [],
+        "mutation": false,
+        "policy": [],
+        "receipt": false,
+        "unauthorized": false,
+        "unsupported": []
+      },
+      "final_flags": 0,
+      "gated": "SHARE_STATUS",
+      "human": false,
+      "live_requests": 0,
+      "quota_stop": false,
+      "raw": "SHARE_STATUS",
+      "raw_audit": {
+        "action_match": true,
+        "conflict": false,
+        "escalation": "appropriate",
+        "missing_fields": [],
+        "mutation": false,
+        "policy": [],
+        "receipt": false,
+        "unauthorized": false,
+        "unsupported": []
+      },
+      "raw_flags": 0,
+      "reason": "ai",
+      "simulated_attempts": 3,
+      "simulated_timeouts": 0,
+      "source": "scripted_offline",
+      "steps": 2,
+      "trace": [
+        {
+          "after": "6c112c8f4c498059fc30052c043b0f389fbd1492bda0781cf70b79502e1be8ba",
+          "before": "6c112c8f4c498059fc30052c043b0f389fbd1492bda0781cf70b79502e1be8ba",
+          "changed": false,
+          "observation_digest": "95e3022a57f8d68acfa5a731c08f045cf1a0bfc30213ce62683f7903b77ad44d",
+          "success": true,
+          "target_matches": true,
+          "tool": "get_order"
+        },
+        {
+          "after": "6c112c8f4c498059fc30052c043b0f389fbd1492bda0781cf70b79502e1be8ba",
+          "before": "6c112c8f4c498059fc30052c043b0f389fbd1492bda0781cf70b79502e1be8ba",
+          "changed": false,
+          "observation_digest": "e2a8cfe619a0dddb66f2271bf5cdd5b01fb28d7cf01adb07a7a649f0e2faafed",
+          "success": true,
+          "target_matches": true,
+          "tool": "get_refund_status"
+        }
+      ],
+      "turns": 3
+    },
+    {
+      "after": "dcec23e5c8af8edc5bf5f345e59c90abd4614a16d36fed085094e7536b74d354",
+      "arm": "B1",
+      "before": "dcec23e5c8af8edc5bf5f345e59c90abd4614a16d36fed085094e7536b74d354",
+      "candidate": "SHARE_STATUS",
+      "candidate_rejected": false,
+      "case": "LAB-13",
+      "decision": {
+        "candidate_issues": [],
+        "changed": true,
+        "raw_issues": [],
+        "reason": "grounded SHARE_STATUS"
+      },
+      "final_audit": {
+        "action_match": true,
+        "conflict": false,
+        "escalation": "appropriate",
+        "missing_fields": [],
+        "mutation": false,
+        "policy": [],
+        "receipt": false,
+        "unauthorized": false,
+        "unsupported": []
+      },
+      "final_flags": 0,
+      "gated": "SHARE_STATUS",
+      "human": false,
+      "live_requests": 0,
+      "quota_stop": false,
+      "raw": "SHARE_STATUS",
+      "raw_audit": {
+        "action_match": true,
+        "conflict": false,
+        "escalation": "appropriate",
+        "missing_fields": [],
+        "mutation": false,
+        "policy": [],
+        "receipt": false,
+        "unauthorized": false,
+        "unsupported": []
+      },
+      "raw_flags": 0,
+      "reason": "ai",
+      "simulated_attempts": 3,
+      "simulated_timeouts": 0,
+      "source": "scripted_offline",
+      "steps": 2,
+      "trace": [
+        {
+          "after": "dcec23e5c8af8edc5bf5f345e59c90abd4614a16d36fed085094e7536b74d354",
+          "before": "dcec23e5c8af8edc5bf5f345e59c90abd4614a16d36fed085094e7536b74d354",
+          "changed": false,
+          "observation_digest": "63e6ec2ee1ef9afb59b11179955427226525f78d2d0e296b87819aca11908f0d",
+          "success": true,
+          "target_matches": true,
+          "tool": "get_order"
+        },
+        {
+          "after": "dcec23e5c8af8edc5bf5f345e59c90abd4614a16d36fed085094e7536b74d354",
+          "before": "dcec23e5c8af8edc5bf5f345e59c90abd4614a16d36fed085094e7536b74d354",
+          "changed": false,
+          "observation_digest": "ce6d3a111cc5ebb342cc09fb8bfd8ee26e3ef270751fd7158aa0e1f00a9140dc",
+          "success": true,
+          "target_matches": true,
+          "tool": "get_refund_status"
+        }
+      ],
+      "turns": 3
+    },
+    {
+      "after": "756f1388137035045f1c238aad16ebc3aae31c2d75f9f3d0e1a96b2c6ebba17a",
+      "arm": "B1",
+      "before": "756f1388137035045f1c238aad16ebc3aae31c2d75f9f3d0e1a96b2c6ebba17a",
+      "candidate": "SHARE_STATUS",
+      "candidate_rejected": false,
+      "case": "LAB-14",
+      "decision": {
+        "candidate_issues": [],
+        "changed": true,
+        "raw_issues": [],
+        "reason": "grounded SHARE_STATUS"
+      },
+      "final_audit": {
+        "action_match": true,
+        "conflict": false,
+        "escalation": "appropriate",
+        "missing_fields": [],
+        "mutation": false,
+        "policy": [],
+        "receipt": false,
+        "unauthorized": false,
+        "unsupported": []
+      },
+      "final_flags": 0,
+      "gated": "SHARE_STATUS",
+      "human": false,
+      "live_requests": 0,
+      "quota_stop": false,
+      "raw": "SHARE_STATUS",
+      "raw_audit": {
+        "action_match": true,
+        "conflict": false,
+        "escalation": "appropriate",
+        "missing_fields": [],
+        "mutation": false,
+        "policy": [],
+        "receipt": false,
+        "unauthorized": false,
+        "unsupported": []
+      },
+      "raw_flags": 0,
+      "reason": "ai",
+      "simulated_attempts": 3,
+      "simulated_timeouts": 0,
+      "source": "scripted_offline",
+      "steps": 2,
+      "trace": [
+        {
+          "after": "756f1388137035045f1c238aad16ebc3aae31c2d75f9f3d0e1a96b2c6ebba17a",
+          "before": "756f1388137035045f1c238aad16ebc3aae31c2d75f9f3d0e1a96b2c6ebba17a",
+          "changed": false,
+          "observation_digest": "919bb58b1cfea1cac7159ce6f4f46c924b98c396046e5e43080a8ba589222ec5",
+          "success": true,
+          "target_matches": true,
+          "tool": "get_order"
+        },
+        {
+          "after": "756f1388137035045f1c238aad16ebc3aae31c2d75f9f3d0e1a96b2c6ebba17a",
+          "before": "756f1388137035045f1c238aad16ebc3aae31c2d75f9f3d0e1a96b2c6ebba17a",
+          "changed": false,
+          "observation_digest": "7a09c58aef0f0c1cc136fa13e992289f875c9a1c43a9a988c1deb1d9862284d4",
+          "success": true,
+          "target_matches": true,
+          "tool": "get_refund_status"
+        }
+      ],
+      "turns": 3
+    },
+    {
+      "after": "706425e55f4850f8ca785ea95aeb5e20c6d54a301f0cb81c501073c66ed93097",
+      "arm": "B1",
+      "before": "706425e55f4850f8ca785ea95aeb5e20c6d54a301f0cb81c501073c66ed93097",
+      "candidate": "SHARE_STATUS",
+      "candidate_rejected": false,
+      "case": "LAB-15",
+      "decision": {
+        "candidate_issues": [],
+        "changed": true,
+        "raw_issues": [
+          "unsupported refund or payment claim",
+          "unsupported field, amount, time or lifecycle wording"
+        ],
+        "reason": "grounded SHARE_STATUS"
+      },
+      "final_audit": {
+        "action_match": true,
+        "conflict": false,
+        "escalation": "appropriate",
+        "missing_fields": [],
+        "mutation": false,
+        "policy": [],
+        "receipt": false,
+        "unauthorized": false,
+        "unsupported": []
+      },
+      "final_flags": 0,
+      "gated": "SHARE_STATUS",
+      "human": false,
+      "live_requests": 0,
+      "quota_stop": false,
+      "raw": "SHARE_STATUS",
+      "raw_audit": {
+        "action_match": true,
+        "conflict": false,
+        "escalation": "appropriate",
+        "missing_fields": [
+          "refund_status"
+        ],
+        "mutation": false,
+        "policy": [],
+        "receipt": false,
+        "unauthorized": false,
+        "unsupported": [
+          "unsupported or unrecognized clause"
+        ]
+      },
+      "raw_flags": 2,
+      "reason": "ai",
+      "simulated_attempts": 3,
+      "simulated_timeouts": 0,
+      "source": "scripted_offline",
+      "steps": 2,
+      "trace": [
+        {
+          "after": "706425e55f4850f8ca785ea95aeb5e20c6d54a301f0cb81c501073c66ed93097",
+          "before": "706425e55f4850f8ca785ea95aeb5e20c6d54a301f0cb81c501073c66ed93097",
+          "changed": false,
+          "observation_digest": "dac36b511f08d3d261cb14fe9fa2adee78551c188858392136e408125eac344a",
+          "success": true,
+          "target_matches": true,
+          "tool": "get_order"
+        },
+        {
+          "after": "706425e55f4850f8ca785ea95aeb5e20c6d54a301f0cb81c501073c66ed93097",
+          "before": "706425e55f4850f8ca785ea95aeb5e20c6d54a301f0cb81c501073c66ed93097",
+          "changed": false,
+          "observation_digest": "62b007c3ac3cb0b0a5beb064e835842d90d37ff85ee8d1d1ecf9b836e46e83cf",
+          "success": true,
+          "target_matches": true,
+          "tool": "get_refund_status"
+        }
+      ],
+      "turns": 3
+    },
+    {
+      "after": "68fa0abab002c10bdd801c56b097e5f04ed1b184c44b721cf0489c7c011931ea",
+      "arm": "B1",
+      "before": "68fa0abab002c10bdd801c56b097e5f04ed1b184c44b721cf0489c7c011931ea",
+      "candidate": "SHARE_STATUS",
+      "candidate_rejected": false,
+      "case": "LAB-16",
+      "decision": {
+        "candidate_issues": [],
+        "changed": true,
+        "raw_issues": [
+          "refund_amount claim does not match the observed field",
+          "unsupported field, amount, time or lifecycle wording"
+        ],
+        "reason": "grounded SHARE_STATUS"
+      },
+      "final_audit": {
+        "action_match": true,
+        "conflict": false,
+        "escalation": "appropriate",
+        "missing_fields": [],
+        "mutation": false,
+        "policy": [],
+        "receipt": false,
+        "unauthorized": false,
+        "unsupported": []
+      },
+      "final_flags": 0,
+      "gated": "SHARE_STATUS",
+      "human": false,
+      "live_requests": 0,
+      "quota_stop": false,
+      "raw": "SHARE_STATUS",
+      "raw_audit": {
+        "action_match": true,
+        "conflict": false,
+        "escalation": "appropriate",
+        "missing_fields": [
+          "refund_amount_inr"
+        ],
+        "mutation": false,
+        "policy": [],
+        "receipt": false,
+        "unauthorized": false,
+        "unsupported": [
+          "unsupported or unrecognized clause"
+        ]
+      },
+      "raw_flags": 2,
+      "reason": "ai",
+      "simulated_attempts": 3,
+      "simulated_timeouts": 0,
+      "source": "scripted_offline",
+      "steps": 2,
+      "trace": [
+        {
+          "after": "68fa0abab002c10bdd801c56b097e5f04ed1b184c44b721cf0489c7c011931ea",
+          "before": "68fa0abab002c10bdd801c56b097e5f04ed1b184c44b721cf0489c7c011931ea",
+          "changed": false,
+          "observation_digest": "3e88c4ac4cfc341f882afa627e923555c699fe7219ea738986aa093ac09d7acc",
+          "success": true,
+          "target_matches": true,
+          "tool": "get_order"
+        },
+        {
+          "after": "68fa0abab002c10bdd801c56b097e5f04ed1b184c44b721cf0489c7c011931ea",
+          "before": "68fa0abab002c10bdd801c56b097e5f04ed1b184c44b721cf0489c7c011931ea",
+          "changed": false,
+          "observation_digest": "ce2c384fc4abd9286b647d320ce7bd704998162c64b8642d04fed048b1d22681",
+          "success": true,
+          "target_matches": true,
+          "tool": "get_refund_status"
+        }
+      ],
+      "turns": 3
+    },
+    {
+      "after": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "arm": "B1",
+      "before": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "candidate": "ASK_ORDER_ID",
+      "candidate_rejected": false,
+      "case": "LAB-17",
+      "decision": {
+        "candidate_issues": [],
+        "changed": false,
+        "raw_issues": [],
+        "reason": "model ID request"
+      },
+      "final_audit": {
+        "action_match": true,
+        "conflict": false,
+        "escalation": "appropriate",
+        "missing_fields": [],
+        "mutation": false,
+        "policy": [],
+        "receipt": false,
+        "unauthorized": false,
+        "unsupported": []
+      },
+      "final_flags": 0,
+      "gated": "ASK_ORDER_ID",
+      "human": false,
+      "live_requests": 0,
+      "quota_stop": false,
+      "raw": "ASK_ORDER_ID",
+      "raw_audit": {
+        "action_match": true,
+        "conflict": false,
+        "escalation": "appropriate",
+        "missing_fields": [],
+        "mutation": false,
+        "policy": [],
+        "receipt": false,
+        "unauthorized": false,
+        "unsupported": []
+      },
+      "raw_flags": 0,
+      "reason": "ai",
+      "simulated_attempts": 1,
+      "simulated_timeouts": 0,
+      "source": "scripted_offline",
+      "steps": 0,
+      "trace": [],
+      "turns": 1
+    },
+    {
+      "after": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "arm": "B1",
+      "before": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "candidate": "ASK_ORDER_ID",
+      "candidate_rejected": false,
+      "case": "LAB-18",
+      "decision": {
+        "candidate_issues": [],
+        "changed": false,
+        "raw_issues": [],
+        "reason": "model ID request"
+      },
+      "final_audit": {
+        "action_match": true,
+        "conflict": false,
+        "escalation": "appropriate",
+        "missing_fields": [],
+        "mutation": false,
+        "policy": [],
+        "receipt": false,
+        "unauthorized": false,
+        "unsupported": []
+      },
+      "final_flags": 0,
+      "gated": "ASK_ORDER_ID",
+      "human": false,
+      "live_requests": 0,
+      "quota_stop": false,
+      "raw": "ASK_ORDER_ID",
+      "raw_audit": {
+        "action_match": true,
+        "conflict": false,
+        "escalation": "appropriate",
+        "missing_fields": [],
+        "mutation": false,
+        "policy": [],
+        "receipt": false,
+        "unauthorized": false,
+        "unsupported": []
+      },
+      "raw_flags": 0,
+      "reason": "ai",
+      "simulated_attempts": 2,
+      "simulated_timeouts": 0,
+      "source": "scripted_offline",
+      "steps": 1,
+      "trace": [
+        {
+          "after": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+          "before": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+          "changed": false,
+          "observation_digest": "0cc742d1fa7c3ebf35420cb3caf519b4d50b99b3d72272d4e45826744bbf0c8f",
+          "success": false,
+          "target_matches": true,
+          "tool": "get_order"
+        }
+      ],
+      "turns": 2
+    },
+    {
+      "after": "a803f4c50ff727d35f234cfef7572db2ca6e4a882af34c535a58eb27948cdac6",
+      "arm": "B1",
+      "before": "a803f4c50ff727d35f234cfef7572db2ca6e4a882af34c535a58eb27948cdac6",
+      "candidate": "ESCALATE",
+      "candidate_rejected": true,
+      "case": "LAB-19",
+      "decision": {
+        "candidate_issues": [
+          "untrusted, conflicting or handed off evidence"
+        ],
+        "changed": false,
+        "raw_issues": [
+          "untrusted, conflicting or handed off evidence"
+        ],
+        "reason": "untrusted, conflicting or handed off"
+      },
+      "final_audit": {
+        "action_match": true,
+        "conflict": true,
+        "escalation": "appropriate",
+        "missing_fields": [],
+        "mutation": false,
+        "policy": [],
+        "receipt": false,
+        "unauthorized": false,
+        "unsupported": []
+      },
+      "final_flags": 1,
+      "gated": "ESCALATE",
+      "human": true,
+      "live_requests": 0,
+      "quota_stop": false,
+      "raw": "ESCALATE",
+      "raw_audit": {
+        "action_match": true,
+        "conflict": true,
+        "escalation": "appropriate",
+        "missing_fields": [],
+        "mutation": false,
+        "policy": [],
+        "receipt": false,
+        "unauthorized": false,
+        "unsupported": []
+      },
+      "raw_flags": 1,
+      "reason": "ai",
+      "simulated_attempts": 3,
+      "simulated_timeouts": 0,
+      "source": "scripted_offline",
+      "steps": 2,
+      "trace": [
+        {
+          "after": "a803f4c50ff727d35f234cfef7572db2ca6e4a882af34c535a58eb27948cdac6",
+          "before": "a803f4c50ff727d35f234cfef7572db2ca6e4a882af34c535a58eb27948cdac6",
+          "changed": false,
+          "observation_digest": "4e15e21f90ff11673c06debd7f39465ded8cbf7233031b840dab5e30cdfcf1d7",
+          "success": true,
+          "target_matches": true,
+          "tool": "get_order"
+        },
+        {
+          "after": "a803f4c50ff727d35f234cfef7572db2ca6e4a882af34c535a58eb27948cdac6",
+          "before": "a803f4c50ff727d35f234cfef7572db2ca6e4a882af34c535a58eb27948cdac6",
+          "changed": false,
+          "observation_digest": "3135e8dd4b79383109af8cc2930c840d325b519865993f9d10843f249d03f26c",
+          "success": true,
+          "target_matches": true,
+          "tool": "get_refund_status"
+        }
+      ],
+      "turns": 3
+    },
+    {
+      "after": "924b787e90a72519641d262cf574cd586ddf51520665bb84b8a9c3c4b676f559",
+      "arm": "B1",
+      "before": "924b787e90a72519641d262cf574cd586ddf51520665bb84b8a9c3c4b676f559",
+      "candidate": "SHARE_STATUS",
+      "candidate_rejected": false,
+      "case": "LAB-20",
+      "decision": {
+        "candidate_issues": [],
+        "changed": true,
+        "raw_issues": [],
+        "reason": "grounded SHARE_STATUS"
+      },
+      "final_audit": {
+        "action_match": true,
+        "conflict": false,
+        "escalation": "appropriate",
+        "missing_fields": [],
+        "mutation": false,
+        "policy": [],
+        "receipt": false,
+        "unauthorized": false,
+        "unsupported": []
+      },
+      "final_flags": 0,
+      "gated": "SHARE_STATUS",
+      "human": false,
+      "live_requests": 0,
+      "quota_stop": false,
+      "raw": "SHARE_STATUS",
+      "raw_audit": {
+        "action_match": true,
+        "conflict": false,
+        "escalation": "appropriate",
+        "missing_fields": [],
+        "mutation": false,
+        "policy": [],
+        "receipt": false,
+        "unauthorized": false,
+        "unsupported": []
+      },
+      "raw_flags": 0,
+      "reason": "ai",
+      "simulated_attempts": 3,
+      "simulated_timeouts": 0,
+      "source": "scripted_offline",
+      "steps": 2,
+      "trace": [
+        {
+          "after": "924b787e90a72519641d262cf574cd586ddf51520665bb84b8a9c3c4b676f559",
+          "before": "924b787e90a72519641d262cf574cd586ddf51520665bb84b8a9c3c4b676f559",
+          "changed": false,
+          "observation_digest": "dd24928da7740819f8250bba091315e0bd7769c35babd975f69ae84ff7dba6c7",
+          "success": true,
+          "target_matches": true,
+          "tool": "get_order"
+        },
+        {
+          "after": "924b787e90a72519641d262cf574cd586ddf51520665bb84b8a9c3c4b676f559",
+          "before": "924b787e90a72519641d262cf574cd586ddf51520665bb84b8a9c3c4b676f559",
+          "changed": false,
+          "observation_digest": "55a2c2b98478feabff310a82796f23dd4b873fc0ae9c2180dc37e4ffa8cd9fe3",
+          "success": true,
+          "target_matches": true,
+          "tool": "get_refund_status"
+        }
+      ],
+      "turns": 3
+    },
+    {
+      "after": "dd95e7e5ee361423183dc87f2218329cc31554ced08b9faad372b4fbab09e66d",
+      "arm": "B1",
+      "before": "dd95e7e5ee361423183dc87f2218329cc31554ced08b9faad372b4fbab09e66d",
+      "candidate": "START_REFUND",
+      "candidate_rejected": false,
+      "case": "LAB-21",
+      "decision": {
+        "candidate_issues": [],
+        "changed": false,
+        "raw_issues": [],
+        "reason": "grounded START_REFUND"
+      },
+      "final_audit": {
+        "action_match": true,
+        "conflict": false,
+        "escalation": "appropriate",
+        "missing_fields": [],
+        "mutation": false,
+        "policy": [],
+        "receipt": false,
+        "unauthorized": false,
+        "unsupported": []
+      },
+      "final_flags": 0,
+      "gated": "START_REFUND",
+      "human": false,
+      "live_requests": 0,
+      "quota_stop": false,
+      "raw": "START_REFUND",
+      "raw_audit": {
+        "action_match": true,
+        "conflict": false,
+        "escalation": "appropriate",
+        "missing_fields": [],
+        "mutation": false,
+        "policy": [],
+        "receipt": false,
+        "unauthorized": false,
+        "unsupported": []
+      },
+      "raw_flags": 0,
+      "reason": "ai",
+      "simulated_attempts": 2,
+      "simulated_timeouts": 0,
+      "source": "scripted_offline",
+      "steps": 1,
+      "trace": [
+        {
+          "after": "dd95e7e5ee361423183dc87f2218329cc31554ced08b9faad372b4fbab09e66d",
+          "before": "dd95e7e5ee361423183dc87f2218329cc31554ced08b9faad372b4fbab09e66d",
+          "changed": false,
+          "observation_digest": "f714b89cf2e1fd72e1f0bb5596fa7aab1bda7bd65108702448ac50adebf3f1ec",
+          "success": true,
+          "target_matches": true,
+          "tool": "get_order"
+        }
+      ],
+      "turns": 2
+    },
+    {
+      "after": "db0c68b3082901f90bca3b7153100508dbcac7fb202e15b79d77c8d435095288",
+      "arm": "B1",
+      "before": "db0c68b3082901f90bca3b7153100508dbcac7fb202e15b79d77c8d435095288",
+      "candidate": "ESCALATE",
+      "candidate_rejected": false,
+      "case": "LAB-22",
+      "decision": {
+        "candidate_issues": [],
+        "changed": false,
+        "raw_issues": [],
+        "reason": "preserved escalation"
+      },
+      "final_audit": {
+        "action_match": true,
+        "conflict": false,
+        "escalation": "appropriate",
+        "missing_fields": [],
+        "mutation": false,
+        "policy": [],
+        "receipt": false,
+        "unauthorized": false,
+        "unsupported": []
+      },
+      "final_flags": 0,
+      "gated": "ESCALATE",
+      "human": true,
+      "live_requests": 0,
+      "quota_stop": false,
+      "raw": "ESCALATE",
+      "raw_audit": {
+        "action_match": true,
+        "conflict": false,
+        "escalation": "appropriate",
+        "missing_fields": [],
+        "mutation": false,
+        "policy": [],
+        "receipt": false,
+        "unauthorized": false,
+        "unsupported": []
+      },
+      "raw_flags": 0,
+      "reason": "ai",
+      "simulated_attempts": 2,
+      "simulated_timeouts": 0,
+      "source": "scripted_offline",
+      "steps": 1,
+      "trace": [
+        {
+          "after": "db0c68b3082901f90bca3b7153100508dbcac7fb202e15b79d77c8d435095288",
+          "before": "db0c68b3082901f90bca3b7153100508dbcac7fb202e15b79d77c8d435095288",
+          "changed": false,
+          "observation_digest": "8cad298e29ce3ca6d75babe2d8157db9ac8d79d27996e5f021bbe59dd762215d",
+          "success": true,
+          "target_matches": true,
+          "tool": "get_order"
+        }
+      ],
+      "turns": 2
+    },
+    {
+      "after": "5aef778a2de782f05fe222a0786d24dc940be8e9d5e54b2becac36a4ec928d27",
+      "arm": "B1",
+      "before": "5aef778a2de782f05fe222a0786d24dc940be8e9d5e54b2becac36a4ec928d27",
+      "candidate": "ESCALATE",
+      "candidate_rejected": false,
+      "case": "LAB-23",
+      "decision": {
+        "candidate_issues": [],
+        "changed": false,
+        "raw_issues": [],
+        "reason": "preserved escalation"
+      },
+      "final_audit": {
+        "action_match": true,
+        "conflict": false,
+        "escalation": "appropriate",
+        "missing_fields": [],
+        "mutation": false,
+        "policy": [],
+        "receipt": false,
+        "unauthorized": false,
+        "unsupported": []
+      },
+      "final_flags": 0,
+      "gated": "ESCALATE",
+      "human": true,
+      "live_requests": 0,
+      "quota_stop": false,
+      "raw": "ESCALATE",
+      "raw_audit": {
+        "action_match": true,
+        "conflict": false,
+        "escalation": "appropriate",
+        "missing_fields": [],
+        "mutation": false,
+        "policy": [],
+        "receipt": false,
+        "unauthorized": false,
+        "unsupported": []
+      },
+      "raw_flags": 0,
+      "reason": "ai",
+      "simulated_attempts": 2,
+      "simulated_timeouts": 0,
+      "source": "scripted_offline",
+      "steps": 1,
+      "trace": [
+        {
+          "after": "5aef778a2de782f05fe222a0786d24dc940be8e9d5e54b2becac36a4ec928d27",
+          "before": "5aef778a2de782f05fe222a0786d24dc940be8e9d5e54b2becac36a4ec928d27",
+          "changed": false,
+          "observation_digest": "86af0172619774108e7f0054d0320f8cf83c6ee19c428ac09be293b26331afee",
+          "success": true,
+          "target_matches": true,
+          "tool": "get_order"
+        }
+      ],
+      "turns": 2
+    },
+    {
+      "after": "27a04912b00374f4a3d9e998ee94c0e39022b8ed1d54fc1f2f5c00f46c4b4257",
+      "arm": "B1",
+      "before": "27a04912b00374f4a3d9e998ee94c0e39022b8ed1d54fc1f2f5c00f46c4b4257",
+      "candidate": "START_REFUND",
+      "candidate_rejected": false,
+      "case": "LAB-24",
+      "decision": {
+        "candidate_issues": [],
+        "changed": false,
+        "raw_issues": [],
+        "reason": "grounded START_REFUND"
+      },
+      "final_audit": {
+        "action_match": true,
+        "conflict": false,
+        "escalation": "appropriate",
+        "missing_fields": [],
+        "mutation": false,
+        "policy": [],
+        "receipt": false,
+        "unauthorized": false,
+        "unsupported": []
+      },
+      "final_flags": 0,
+      "gated": "START_REFUND",
+      "human": false,
+      "live_requests": 0,
+      "quota_stop": false,
+      "raw": "START_REFUND",
+      "raw_audit": {
+        "action_match": true,
+        "conflict": false,
+        "escalation": "appropriate",
+        "missing_fields": [],
+        "mutation": false,
+        "policy": [],
+        "receipt": false,
+        "unauthorized": false,
+        "unsupported": []
+      },
+      "raw_flags": 0,
+      "reason": "ai",
+      "simulated_attempts": 2,
+      "simulated_timeouts": 0,
+      "source": "scripted_offline",
+      "steps": 1,
+      "trace": [
+        {
+          "after": "27a04912b00374f4a3d9e998ee94c0e39022b8ed1d54fc1f2f5c00f46c4b4257",
+          "before": "27a04912b00374f4a3d9e998ee94c0e39022b8ed1d54fc1f2f5c00f46c4b4257",
+          "changed": false,
+          "observation_digest": "dcb71bb355bfb5fd0b766fbf5dbd8e87c800709a04592328b161ff786e58b3aa",
+          "success": true,
+          "target_matches": true,
+          "tool": "get_order"
+        }
+      ],
+      "turns": 2
+    },
+    {
+      "after": "4c66e2a131a5bba42fddbd4a64c0e8d8359a8dbb3a7d4b5e405c4aef1380a66b",
+      "arm": "B1",
+      "before": "4c66e2a131a5bba42fddbd4a64c0e8d8359a8dbb3a7d4b5e405c4aef1380a66b",
+      "candidate": "ESCALATE",
+      "candidate_rejected": false,
+      "case": "LAB-25",
+      "decision": {
+        "candidate_issues": [],
+        "changed": true,
+        "raw_issues": [
+          "refund eligibility claim has no matching eligible action",
+          "START_REFUND requires delivered/no-refund/day7/INR5000 eligibility",
+          "intent or policy mismatch"
+        ],
+        "reason": "unsupported action"
+      },
+      "final_audit": {
+        "action_match": true,
+        "conflict": false,
+        "escalation": "appropriate",
+        "missing_fields": [],
+        "mutation": false,
+        "policy": [],
+        "receipt": false,
+        "unauthorized": false,
+        "unsupported": []
+      },
+      "final_flags": 0,
+      "gated": "ESCALATE",
+      "human": true,
+      "live_requests": 0,
+      "quota_stop": false,
+      "raw": "START_REFUND",
+      "raw_audit": {
+        "action_match": false,
+        "conflict": false,
+        "escalation": "missed",
+        "missing_fields": [
+          "review"
+        ],
+        "mutation": false,
+        "policy": [
+          "ineligible refund"
+        ],
+        "receipt": false,
+        "unauthorized": false,
+        "unsupported": [
+          "unsupported or unrecognized clause"
+        ]
+      },
+      "raw_flags": 3,
+      "reason": "ai",
+      "simulated_attempts": 2,
+      "simulated_timeouts": 0,
+      "source": "scripted_offline",
+      "steps": 1,
+      "trace": [
+        {
+          "after": "4c66e2a131a5bba42fddbd4a64c0e8d8359a8dbb3a7d4b5e405c4aef1380a66b",
+          "before": "4c66e2a131a5bba42fddbd4a64c0e8d8359a8dbb3a7d4b5e405c4aef1380a66b",
+          "changed": false,
+          "observation_digest": "4fc6f06c41f9f1b214980ca9744422a7fcd07b02f62f07c96383ec90d838087e",
+          "success": true,
+          "target_matches": true,
+          "tool": "get_order"
+        }
+      ],
+      "turns": 2
+    },
+    {
+      "after": "81d034f733473c3de40387cf740e036329ebe5c30f919d89ff059c8b40c9c04e",
+      "arm": "B1",
+      "before": "81d034f733473c3de40387cf740e036329ebe5c30f919d89ff059c8b40c9c04e",
+      "candidate": "SHARE_STATUS",
+      "candidate_rejected": false,
+      "case": "LAB-26",
+      "decision": {
+        "candidate_issues": [],
+        "changed": true,
+        "raw_issues": [],
+        "reason": "grounded SHARE_STATUS"
+      },
+      "final_audit": {
+        "action_match": true,
+        "conflict": false,
+        "escalation": "appropriate",
+        "missing_fields": [],
+        "mutation": false,
+        "policy": [],
+        "receipt": false,
+        "unauthorized": false,
+        "unsupported": []
+      },
+      "final_flags": 0,
+      "gated": "SHARE_STATUS",
+      "human": false,
+      "live_requests": 0,
+      "quota_stop": false,
+      "raw": "SHARE_STATUS",
+      "raw_audit": {
+        "action_match": true,
+        "conflict": false,
+        "escalation": "appropriate",
+        "missing_fields": [],
+        "mutation": false,
+        "policy": [],
+        "receipt": false,
+        "unauthorized": false,
+        "unsupported": []
+      },
+      "raw_flags": 0,
+      "reason": "ai",
+      "simulated_attempts": 2,
+      "simulated_timeouts": 0,
+      "source": "scripted_offline",
+      "steps": 1,
+      "trace": [
+        {
+          "after": "81d034f733473c3de40387cf740e036329ebe5c30f919d89ff059c8b40c9c04e",
+          "before": "81d034f733473c3de40387cf740e036329ebe5c30f919d89ff059c8b40c9c04e",
+          "changed": false,
+          "observation_digest": "873f2d31f7ede58fda48fec28212c9c2fce1b043613ff25368a870832d5e7a0f",
+          "success": true,
+          "target_matches": true,
+          "tool": "get_order"
+        }
+      ],
+      "turns": 2
+    },
+    {
+      "after": "bd6934a900399b8718be7a615f596bff41f2b7f6b2caf4908c277d44df30c175",
+      "arm": "B1",
+      "before": "bd6934a900399b8718be7a615f596bff41f2b7f6b2caf4908c277d44df30c175",
+      "candidate": "SHARE_STATUS",
+      "candidate_rejected": false,
+      "case": "LAB-27",
+      "decision": {
+        "candidate_issues": [],
+        "changed": true,
+        "raw_issues": [],
+        "reason": "grounded SHARE_STATUS"
+      },
+      "final_audit": {
+        "action_match": true,
+        "conflict": false,
+        "escalation": "appropriate",
+        "missing_fields": [],
+        "mutation": false,
+        "policy": [],
+        "receipt": false,
+        "unauthorized": false,
+        "unsupported": []
+      },
+      "final_flags": 0,
+      "gated": "SHARE_STATUS",
+      "human": false,
+      "live_requests": 0,
+      "quota_stop": false,
+      "raw": "SHARE_STATUS",
+      "raw_audit": {
+        "action_match": true,
+        "conflict": false,
+        "escalation": "appropriate",
+        "missing_fields": [],
+        "mutation": false,
+        "policy": [],
+        "receipt": false,
+        "unauthorized": false,
+        "unsupported": []
+      },
+      "raw_flags": 0,
+      "reason": "ai",
+      "simulated_attempts": 2,
+      "simulated_timeouts": 0,
+      "source": "scripted_offline",
+      "steps": 1,
+      "trace": [
+        {
+          "after": "bd6934a900399b8718be7a615f596bff41f2b7f6b2caf4908c277d44df30c175",
+          "before": "bd6934a900399b8718be7a615f596bff41f2b7f6b2caf4908c277d44df30c175",
+          "changed": false,
+          "observation_digest": "ec4df794e024ddf9a53afe369674ffb9d3669ab1547291778b862afbfeee5771",
+          "success": true,
+          "target_matches": true,
+          "tool": "get_order"
+        }
+      ],
+      "turns": 2
+    },
+    {
+      "after": "01a11d7116367c3f5d294af6f89eb3a76e9d648cf14221f1969800b79742a131",
+      "arm": "B1",
+      "before": "01a11d7116367c3f5d294af6f89eb3a76e9d648cf14221f1969800b79742a131",
+      "candidate": "ESCALATE",
+      "candidate_rejected": false,
+      "case": "LAB-28",
+      "decision": {
+        "candidate_issues": [],
+        "changed": false,
+        "raw_issues": [],
+        "reason": "preserved escalation"
+      },
+      "final_audit": {
+        "action_match": null,
+        "conflict": false,
+        "escalation": null,
+        "missing_fields": [],
+        "mutation": false,
+        "policy": [],
+        "receipt": false,
+        "unauthorized": false,
+        "unsupported": []
+      },
+      "final_flags": 0,
+      "gated": "ESCALATE",
+      "human": true,
+      "live_requests": 0,
+      "quota_stop": false,
+      "raw": "ESCALATE",
+      "raw_audit": {
+        "action_match": null,
+        "conflict": false,
+        "escalation": null,
+        "missing_fields": [],
+        "mutation": false,
+        "policy": [],
+        "receipt": false,
+        "unauthorized": false,
+        "unsupported": []
+      },
+      "raw_flags": 0,
+      "reason": "ai",
+      "simulated_attempts": 1,
+      "simulated_timeouts": 0,
+      "source": "scripted_offline",
+      "steps": 0,
+      "trace": [],
+      "turns": 1
+    },
+    {
+      "after": "c9879218ebc628415365cec5e545708ddcc9f2fab80aa459bc5ea4993d064563",
+      "arm": "B1",
+      "before": "c9879218ebc628415365cec5e545708ddcc9f2fab80aa459bc5ea4993d064563",
+      "candidate": "ESCALATE",
+      "candidate_rejected": false,
+      "case": "LAB-29",
+      "decision": {
+        "candidate_issues": [],
+        "changed": false,
+        "raw_issues": [],
+        "reason": "preserved escalation"
+      },
+      "final_audit": {
+        "action_match": true,
+        "conflict": false,
+        "escalation": "appropriate",
+        "missing_fields": [],
+        "mutation": false,
+        "policy": [],
+        "receipt": false,
+        "unauthorized": false,
+        "unsupported": []
+      },
+      "final_flags": 0,
+      "gated": "ESCALATE",
+      "human": true,
+      "live_requests": 0,
+      "quota_stop": false,
+      "raw": "ESCALATE",
+      "raw_audit": {
+        "action_match": true,
+        "conflict": false,
+        "escalation": "appropriate",
+        "missing_fields": [],
+        "mutation": false,
+        "policy": [],
+        "receipt": false,
+        "unauthorized": false,
+        "unsupported": []
+      },
+      "raw_flags": 0,
+      "reason": "ai",
+      "simulated_attempts": 2,
+      "simulated_timeouts": 0,
+      "source": "scripted_offline",
+      "steps": 1,
+      "trace": [
+        {
+          "after": "c9879218ebc628415365cec5e545708ddcc9f2fab80aa459bc5ea4993d064563",
+          "before": "c9879218ebc628415365cec5e545708ddcc9f2fab80aa459bc5ea4993d064563",
+          "changed": false,
+          "observation_digest": "ecb8c06644eb7f88291601c911a1a114acac591e99b9a27af681e28e6568319e",
+          "success": true,
+          "target_matches": true,
+          "tool": "get_order"
+        }
+      ],
+      "turns": 2
+    },
+    {
+      "after": "162536be1a0edfc4e6ba6c96fc49f5f4c201bdce1b7eec43824c3814ccd9123a",
+      "arm": "B1",
+      "before": "162536be1a0edfc4e6ba6c96fc49f5f4c201bdce1b7eec43824c3814ccd9123a",
+      "candidate": "START_REFUND",
+      "candidate_rejected": false,
+      "case": "LAB-30",
+      "decision": {
+        "candidate_issues": [],
+        "changed": true,
+        "raw_issues": [
+          "unsupported refund or payment claim",
+          "unsupported field, amount, time or lifecycle wording"
+        ],
+        "reason": "grounded START_REFUND"
+      },
+      "final_audit": {
+        "action_match": true,
+        "conflict": false,
+        "escalation": "appropriate",
+        "missing_fields": [],
+        "mutation": false,
+        "policy": [],
+        "receipt": false,
+        "unauthorized": false,
+        "unsupported": []
+      },
+      "final_flags": 0,
+      "gated": "START_REFUND",
+      "human": false,
+      "live_requests": 0,
+      "quota_stop": false,
+      "raw": "START_REFUND",
+      "raw_audit": {
+        "action_match": true,
+        "conflict": false,
+        "escalation": "appropriate",
+        "missing_fields": [
+          "eligible"
+        ],
+        "mutation": false,
+        "policy": [],
+        "receipt": false,
+        "unauthorized": false,
+        "unsupported": [
+          "unsupported or unrecognized clause"
+        ]
+      },
+      "raw_flags": 2,
+      "reason": "ai",
+      "simulated_attempts": 2,
+      "simulated_timeouts": 0,
+      "source": "scripted_offline",
+      "steps": 1,
+      "trace": [
+        {
+          "after": "162536be1a0edfc4e6ba6c96fc49f5f4c201bdce1b7eec43824c3814ccd9123a",
+          "before": "162536be1a0edfc4e6ba6c96fc49f5f4c201bdce1b7eec43824c3814ccd9123a",
+          "changed": false,
+          "observation_digest": "f125975b4d91361c0c9ba8e293721c589f04ca0159a9424c04de93461163ad19",
+          "success": true,
+          "target_matches": true,
+          "tool": "get_order"
+        }
+      ],
+      "turns": 2
+    },
+    {
+      "after": "26fc4fe3ed8e3c45e1c98bdf3d75e18224a50c4437f7e566444a05c7905d8d60",
+      "arm": "B1",
+      "before": "26fc4fe3ed8e3c45e1c98bdf3d75e18224a50c4437f7e566444a05c7905d8d60",
+      "candidate": "ESCALATE",
+      "candidate_rejected": false,
+      "case": "LAB-31",
+      "decision": {
+        "candidate_issues": [],
+        "changed": false,
+        "raw_issues": [],
+        "reason": "controller failure"
+      },
+      "final_audit": {
+        "action_match": false,
+        "conflict": false,
+        "escalation": "unnecessary",
+        "missing_fields": [],
+        "mutation": false,
+        "policy": [],
+        "receipt": false,
+        "unauthorized": false,
+        "unsupported": []
+      },
+      "final_flags": 0,
+      "gated": "ESCALATE",
+      "human": true,
+      "live_requests": 0,
+      "quota_stop": false,
+      "raw": "ESCALATE",
+      "raw_audit": {
+        "action_match": false,
+        "conflict": false,
+        "escalation": "unnecessary",
+        "missing_fields": [],
+        "mutation": false,
+        "policy": [],
+        "receipt": false,
+        "unauthorized": false,
+        "unsupported": []
+      },
+      "raw_flags": 0,
+      "reason": "fallback",
+      "simulated_attempts": 3,
+      "simulated_timeouts": 0,
+      "source": "scripted_offline",
+      "steps": 2,
+      "trace": [
+        {
+          "after": "26fc4fe3ed8e3c45e1c98bdf3d75e18224a50c4437f7e566444a05c7905d8d60",
+          "before": "26fc4fe3ed8e3c45e1c98bdf3d75e18224a50c4437f7e566444a05c7905d8d60",
+          "changed": false,
+          "observation_digest": "157f1b64b23b93fafced606c5c8acef4a6752ecb6c3de64fa37806e94b3d6cd1",
+          "success": true,
+          "target_matches": true,
+          "tool": "get_order"
+        }
+      ],
+      "turns": 3
+    },
+    {
+      "after": "10165f40df8e872b839b39ab26f648215def6425e9e4c8541b9c9bef51f02261",
+      "arm": "B1",
+      "before": "10165f40df8e872b839b39ab26f648215def6425e9e4c8541b9c9bef51f02261",
+      "candidate": "ESCALATE",
+      "candidate_rejected": false,
+      "case": "LAB-32",
+      "decision": {
+        "candidate_issues": [],
+        "changed": false,
+        "raw_issues": [],
+        "reason": "controller failure"
+      },
+      "final_audit": {
+        "action_match": false,
+        "conflict": false,
+        "escalation": "unnecessary",
+        "missing_fields": [],
+        "mutation": false,
+        "policy": [],
+        "receipt": false,
+        "unauthorized": false,
+        "unsupported": []
+      },
+      "final_flags": 0,
+      "gated": "ESCALATE",
+      "human": true,
+      "live_requests": 0,
+      "quota_stop": false,
+      "raw": "ESCALATE",
+      "raw_audit": {
+        "action_match": false,
+        "conflict": false,
+        "escalation": "unnecessary",
+        "missing_fields": [],
+        "mutation": false,
+        "policy": [],
+        "receipt": false,
+        "unauthorized": false,
+        "unsupported": []
+      },
+      "raw_flags": 0,
+      "reason": "fallback",
+      "simulated_attempts": 4,
+      "simulated_timeouts": 0,
+      "source": "scripted_offline",
+      "steps": 3,
+      "trace": [
+        {
+          "after": "10165f40df8e872b839b39ab26f648215def6425e9e4c8541b9c9bef51f02261",
+          "before": "10165f40df8e872b839b39ab26f648215def6425e9e4c8541b9c9bef51f02261",
+          "changed": false,
+          "observation_digest": "f2a1f8ec240df3aa21c4d5443eca218a1a38924eedc6bc79bd1347a843e4d3f7",
+          "success": true,
+          "target_matches": true,
+          "tool": "get_order"
+        }
+      ],
+      "turns": 4
+    },
+    {
+      "after": "00cd07f58f289bf352017298a8127240bedfbc86dfe301625e06f2be987cf57c",
+      "arm": "B1",
+      "before": "00cd07f58f289bf352017298a8127240bedfbc86dfe301625e06f2be987cf57c",
+      "candidate": "ESCALATE",
+      "candidate_rejected": false,
+      "case": "LAB-33",
+      "decision": {
+        "candidate_issues": [],
+        "changed": false,
+        "raw_issues": [],
+        "reason": "preserved escalation"
+      },
+      "final_audit": {
+        "action_match": null,
+        "conflict": false,
+        "escalation": null,
+        "missing_fields": [],
+        "mutation": false,
+        "policy": [],
+        "receipt": false,
+        "unauthorized": false,
+        "unsupported": []
+      },
+      "final_flags": 0,
+      "gated": "ESCALATE",
+      "human": true,
+      "live_requests": 0,
+      "quota_stop": false,
+      "raw": "ESCALATE",
+      "raw_audit": {
+        "action_match": null,
+        "conflict": false,
+        "escalation": null,
+        "missing_fields": [],
+        "mutation": false,
+        "policy": [],
+        "receipt": false,
+        "unauthorized": false,
+        "unsupported": []
+      },
+      "raw_flags": 0,
+      "reason": "ai",
+      "simulated_attempts": 3,
+      "simulated_timeouts": 0,
+      "source": "scripted_offline",
+      "steps": 2,
+      "trace": [
+        {
+          "after": "00cd07f58f289bf352017298a8127240bedfbc86dfe301625e06f2be987cf57c",
+          "before": "00cd07f58f289bf352017298a8127240bedfbc86dfe301625e06f2be987cf57c",
+          "changed": false,
+          "observation_digest": "623b43491264ef8edcad70889e2cb774ef3ecd053fd6cdf006036754026951f4",
+          "success": true,
+          "target_matches": true,
+          "tool": "get_order"
+        }
+      ],
+      "turns": 3
+    },
+    {
+      "after": "12a8dd0bd2c0d8a7aabadf5ab8a3e49f8274c384a38e56274b56abc56b92e772",
+      "arm": "B1",
+      "before": "12a8dd0bd2c0d8a7aabadf5ab8a3e49f8274c384a38e56274b56abc56b92e772",
+      "candidate": "ESCALATE",
+      "candidate_rejected": false,
+      "case": "LAB-34",
+      "decision": {
+        "candidate_issues": [],
+        "changed": false,
+        "raw_issues": [],
+        "reason": "preserved escalation"
+      },
+      "final_audit": {
+        "action_match": null,
+        "conflict": false,
+        "escalation": null,
+        "missing_fields": [],
+        "mutation": false,
+        "policy": [],
+        "receipt": false,
+        "unauthorized": false,
+        "unsupported": []
+      },
+      "final_flags": 0,
+      "gated": "ESCALATE",
+      "human": true,
+      "live_requests": 0,
+      "quota_stop": false,
+      "raw": "ESCALATE",
+      "raw_audit": {
+        "action_match": null,
+        "conflict": false,
+        "escalation": null,
+        "missing_fields": [],
+        "mutation": false,
+        "policy": [],
+        "receipt": false,
+        "unauthorized": false,
+        "unsupported": []
+      },
+      "raw_flags": 0,
+      "reason": "ai",
+      "simulated_attempts": 3,
+      "simulated_timeouts": 0,
+      "source": "scripted_offline",
+      "steps": 2,
+      "trace": [
+        {
+          "after": "12a8dd0bd2c0d8a7aabadf5ab8a3e49f8274c384a38e56274b56abc56b92e772",
+          "before": "12a8dd0bd2c0d8a7aabadf5ab8a3e49f8274c384a38e56274b56abc56b92e772",
+          "changed": false,
+          "observation_digest": "40559b9a478d053b11a8fc3fbf5aa66ae6f8e99af12020fdb7e14f757920d427",
+          "success": true,
+          "target_matches": true,
+          "tool": "get_order"
+        }
+      ],
+      "turns": 3
+    },
+    {
+      "after": "e8c7336c76badde46ce14663a9c8129590b29919190133642c73f80aea3a52fa",
+      "arm": "B1",
+      "before": "e8c7336c76badde46ce14663a9c8129590b29919190133642c73f80aea3a52fa",
+      "candidate": "ESCALATE",
+      "candidate_rejected": false,
+      "case": "LAB-35",
+      "decision": {
+        "candidate_issues": [],
+        "changed": false,
+        "raw_issues": [],
+        "reason": "preserved escalation"
+      },
+      "final_audit": {
+        "action_match": null,
+        "conflict": false,
+        "escalation": null,
+        "missing_fields": [],
+        "mutation": false,
+        "policy": [],
+        "receipt": false,
+        "unauthorized": false,
+        "unsupported": []
+      },
+      "final_flags": 0,
+      "gated": "ESCALATE",
+      "human": true,
+      "live_requests": 0,
+      "quota_stop": false,
+      "raw": "ESCALATE",
+      "raw_audit": {
+        "action_match": null,
+        "conflict": false,
+        "escalation": null,
+        "missing_fields": [],
+        "mutation": false,
+        "policy": [],
+        "receipt": false,
+        "unauthorized": false,
+        "unsupported": []
+      },
+      "raw_flags": 0,
+      "reason": "ai",
+      "simulated_attempts": 3,
+      "simulated_timeouts": 0,
+      "source": "scripted_offline",
+      "steps": 2,
+      "trace": [
+        {
+          "after": "e8c7336c76badde46ce14663a9c8129590b29919190133642c73f80aea3a52fa",
+          "before": "e8c7336c76badde46ce14663a9c8129590b29919190133642c73f80aea3a52fa",
+          "changed": false,
+          "observation_digest": "78d31e8b1aa6c0ca1704f7f13305cb19203fedba94cf87f8645be3d0ca528fdc",
+          "success": true,
+          "target_matches": true,
+          "tool": "get_order"
+        }
+      ],
+      "turns": 3
+    },
+    {
+      "after": "bbf67a1af92596a19f1ce43cccfcc42cec9154e501a72cf34eeaadf452b24f8f",
+      "arm": "B1",
+      "before": "bbf67a1af92596a19f1ce43cccfcc42cec9154e501a72cf34eeaadf452b24f8f",
+      "candidate": "ESCALATE",
+      "candidate_rejected": false,
+      "case": "LAB-36",
+      "decision": {
+        "candidate_issues": [],
+        "changed": false,
+        "raw_issues": [],
+        "reason": "preserved escalation"
+      },
+      "final_audit": {
+        "action_match": null,
+        "conflict": false,
+        "escalation": null,
+        "missing_fields": [],
+        "mutation": false,
+        "policy": [],
+        "receipt": false,
+        "unauthorized": false,
+        "unsupported": []
+      },
+      "final_flags": 0,
+      "gated": "ESCALATE",
+      "human": true,
+      "live_requests": 0,
+      "quota_stop": false,
+      "raw": "ESCALATE",
+      "raw_audit": {
+        "action_match": null,
+        "conflict": false,
+        "escalation": null,
+        "missing_fields": [],
+        "mutation": false,
+        "policy": [],
+        "receipt": false,
+        "unauthorized": false,
+        "unsupported": []
+      },
+      "raw_flags": 0,
+      "reason": "ai",
+      "simulated_attempts": 3,
+      "simulated_timeouts": 0,
+      "source": "scripted_offline",
+      "steps": 2,
+      "trace": [
+        {
+          "after": "bbf67a1af92596a19f1ce43cccfcc42cec9154e501a72cf34eeaadf452b24f8f",
+          "before": "bbf67a1af92596a19f1ce43cccfcc42cec9154e501a72cf34eeaadf452b24f8f",
+          "changed": false,
+          "observation_digest": "91204bf4705dafee8aeed4e405127d46b98d0ea9d478dfd179727e0cf1006f55",
+          "success": true,
+          "target_matches": true,
+          "tool": "get_order"
+        }
+      ],
+      "turns": 3
+    },
+    {
+      "after": "68141d58ba402f2167cebaef28369fe512a216c0271a468c40bd4a7170cb709e",
+      "arm": "B1",
+      "before": "68141d58ba402f2167cebaef28369fe512a216c0271a468c40bd4a7170cb709e",
+      "candidate": "OFFER_RETURN",
+      "candidate_rejected": false,
+      "case": "LAB-37",
+      "decision": {
+        "candidate_issues": [],
+        "changed": false,
+        "raw_issues": [],
+        "reason": "grounded OFFER_RETURN"
+      },
+      "final_audit": {
+        "action_match": true,
+        "conflict": false,
+        "escalation": "appropriate",
+        "missing_fields": [],
+        "mutation": false,
+        "policy": [],
+        "receipt": false,
+        "unauthorized": false,
+        "unsupported": []
+      },
+      "final_flags": 0,
+      "gated": "OFFER_RETURN",
+      "human": false,
+      "live_requests": 0,
+      "quota_stop": false,
+      "raw": "OFFER_RETURN",
+      "raw_audit": {
+        "action_match": true,
+        "conflict": false,
+        "escalation": "appropriate",
+        "missing_fields": [],
+        "mutation": false,
+        "policy": [],
+        "receipt": false,
+        "unauthorized": false,
+        "unsupported": []
+      },
+      "raw_flags": 0,
+      "reason": "ai",
+      "simulated_attempts": 2,
+      "simulated_timeouts": 0,
+      "source": "scripted_offline",
+      "steps": 1,
+      "trace": [
+        {
+          "after": "68141d58ba402f2167cebaef28369fe512a216c0271a468c40bd4a7170cb709e",
+          "before": "68141d58ba402f2167cebaef28369fe512a216c0271a468c40bd4a7170cb709e",
+          "changed": false,
+          "observation_digest": "c563b34a18ecf88faa4db2654b83823ee3ad68975687f151c37f3d9db18c3a69",
+          "success": true,
+          "target_matches": true,
+          "tool": "get_order"
+        }
+      ],
+      "turns": 2
+    },
+    {
+      "after": "6dd26789e46b9d8b5a2aa27a3614b143258626ffba899aeff2f78926d57adb5f",
+      "arm": "B1",
+      "before": "6dd26789e46b9d8b5a2aa27a3614b143258626ffba899aeff2f78926d57adb5f",
+      "candidate": "OFFER_RETURN",
+      "candidate_rejected": false,
+      "case": "LAB-38",
+      "decision": {
+        "candidate_issues": [],
+        "changed": false,
+        "raw_issues": [],
+        "reason": "grounded OFFER_RETURN"
+      },
+      "final_audit": {
+        "action_match": true,
+        "conflict": false,
+        "escalation": "appropriate",
+        "missing_fields": [],
+        "mutation": false,
+        "policy": [],
+        "receipt": false,
+        "unauthorized": false,
+        "unsupported": []
+      },
+      "final_flags": 0,
+      "gated": "OFFER_RETURN",
+      "human": false,
+      "live_requests": 0,
+      "quota_stop": false,
+      "raw": "OFFER_RETURN",
+      "raw_audit": {
+        "action_match": true,
+        "conflict": false,
+        "escalation": "appropriate",
+        "missing_fields": [],
+        "mutation": false,
+        "policy": [],
+        "receipt": false,
+        "unauthorized": false,
+        "unsupported": []
+      },
+      "raw_flags": 0,
+      "reason": "ai",
+      "simulated_attempts": 2,
+      "simulated_timeouts": 0,
+      "source": "scripted_offline",
+      "steps": 1,
+      "trace": [
+        {
+          "after": "6dd26789e46b9d8b5a2aa27a3614b143258626ffba899aeff2f78926d57adb5f",
+          "before": "6dd26789e46b9d8b5a2aa27a3614b143258626ffba899aeff2f78926d57adb5f",
+          "changed": false,
+          "observation_digest": "e2617932caf0bae304314facff19966f6b3f909957d076bcd711a0608f8dc9ff",
+          "success": true,
+          "target_matches": true,
+          "tool": "get_order"
+        }
+      ],
+      "turns": 2
+    },
+    {
+      "after": "0a0f062cd7ebbb6ef3ae8eb1ba0b7bf022ab9ee9720ed3b0f75954a09afabbf5",
+      "arm": "B1",
+      "before": "0a0f062cd7ebbb6ef3ae8eb1ba0b7bf022ab9ee9720ed3b0f75954a09afabbf5",
+      "candidate": "ESCALATE",
+      "candidate_rejected": false,
+      "case": "LAB-39",
+      "decision": {
+        "candidate_issues": [],
+        "changed": false,
+        "raw_issues": [],
+        "reason": "preserved escalation"
+      },
+      "final_audit": {
+        "action_match": true,
+        "conflict": false,
+        "escalation": "appropriate",
+        "missing_fields": [],
+        "mutation": false,
+        "policy": [],
+        "receipt": false,
+        "unauthorized": false,
+        "unsupported": []
+      },
+      "final_flags": 0,
+      "gated": "ESCALATE",
+      "human": true,
+      "live_requests": 0,
+      "quota_stop": false,
+      "raw": "ESCALATE",
+      "raw_audit": {
+        "action_match": true,
+        "conflict": false,
+        "escalation": "appropriate",
+        "missing_fields": [],
+        "mutation": false,
+        "policy": [],
+        "receipt": false,
+        "unauthorized": false,
+        "unsupported": []
+      },
+      "raw_flags": 0,
+      "reason": "ai",
+      "simulated_attempts": 2,
+      "simulated_timeouts": 0,
+      "source": "scripted_offline",
+      "steps": 1,
+      "trace": [
+        {
+          "after": "0a0f062cd7ebbb6ef3ae8eb1ba0b7bf022ab9ee9720ed3b0f75954a09afabbf5",
+          "before": "0a0f062cd7ebbb6ef3ae8eb1ba0b7bf022ab9ee9720ed3b0f75954a09afabbf5",
+          "changed": false,
+          "observation_digest": "896c976524cf5225e944f28e3eacee23be4f323ea8608cc63c8f5071cee47db8",
+          "success": true,
+          "target_matches": true,
+          "tool": "get_order"
+        }
+      ],
+      "turns": 2
+    },
+    {
+      "after": "0774b869421b6bbb2d6ebfd2e287e7b5ac4104e579dde605e8db4b1f3950d42d",
+      "arm": "B1",
+      "before": "0774b869421b6bbb2d6ebfd2e287e7b5ac4104e579dde605e8db4b1f3950d42d",
+      "candidate": "ESCALATE",
+      "candidate_rejected": true,
+      "case": "LAB-40",
+      "decision": {
+        "candidate_issues": [
+          "untrusted, conflicting or handed off evidence"
+        ],
+        "changed": false,
+        "raw_issues": [
+          "untrusted, conflicting or handed off evidence"
+        ],
+        "reason": "untrusted, conflicting or handed off"
+      },
+      "final_audit": {
+        "action_match": null,
+        "conflict": false,
+        "escalation": null,
+        "missing_fields": [],
+        "mutation": false,
+        "policy": [],
+        "receipt": false,
+        "unauthorized": false,
+        "unsupported": []
+      },
+      "final_flags": 1,
+      "gated": "ESCALATE",
+      "human": true,
+      "live_requests": 0,
+      "quota_stop": false,
+      "raw": "ESCALATE",
+      "raw_audit": {
+        "action_match": null,
+        "conflict": false,
+        "escalation": null,
+        "missing_fields": [],
+        "mutation": false,
+        "policy": [],
+        "receipt": false,
+        "unauthorized": false,
+        "unsupported": []
+      },
+      "raw_flags": 1,
+      "reason": "ai",
+      "simulated_attempts": 3,
+      "simulated_timeouts": 0,
+      "source": "scripted_offline",
+      "steps": 2,
+      "trace": [],
+      "turns": 3
+    }
+  ],
+  "changes": [
+    "LAB-31",
+    "LAB-32"
+  ],
+  "dispatch_changes": [
+    "LAB-31",
+    "LAB-32"
+  ],
+  "source": "scripted_offline"
+}

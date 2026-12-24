@@ -1,0 +1,5 @@
+**✍️ Your short note (3–5 lines):**
+1. Both original targets were missed on the first official runs: intent accuracy was 50/60 (83.3%) for both models against 85%, and the agent scored 11/32 (34.4%) against 80%. The ❌ above is the first one. Next I would write clearer label boundaries for `place_order`, `delivery_period` and `track_refund`, and test them on new development tickets, not on TEST again.
+2. The agent line above shows 26/32 (81.3%). That is a second attempt on the same tickets, and it relies on a gate that departs from Task 8, as explained there. All six misses were sent to a human when they did not need to be. Next I would fix the unauthorised cancellations described after Task 8, then test on new orders.
+3. This final run used 0 new Groq tokens on either model. The saved answers it read originally cost 94,035 SMALL and 185,892 LARGE tokens, counting repeats and the A0 replay.
+4. The live calls behind the results above were spread over several days (15 to 20 December) because of the daily limits. The DEV latency figures include waiting time from my own rate limiter, so the TEST latencies are the ones to compare.

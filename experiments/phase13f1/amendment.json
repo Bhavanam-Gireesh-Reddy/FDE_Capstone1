@@ -1,0 +1,84 @@
+{
+  "version": "13F.1-draft.1",
+  "status": "prospective proposal only",
+  "live_authorized": false,
+  "approved": false,
+  "parent": "../phase13/evaluation/protocol.json",
+  "parent_version": "13B.1",
+  "inherits": "13B.1 settings and holdout.md unless expressly amended below",
+  "preserve_only": [
+    "B1"
+  ],
+  "decision_ist": "2026-12-23T18:00:00+05:30",
+  "mandatory_research_cutoff_ist": "2026-12-28T00:00:00+05:30",
+  "select_one_design_before_seal": [
+    "intake",
+    "shared_small"
+  ],
+  "selection": null,
+  "extended": {
+    "live": 57,
+    "strata": [
+      18,
+      12,
+      9,
+      6,
+      6,
+      6
+    ],
+    "offline_faults": 3,
+    "comparisons": [
+      [
+        "A1",
+        "A0"
+      ],
+      [
+        "B1.1",
+        "B0"
+      ]
+    ]
+  },
+  "exploratory": {
+    "live": 12,
+    "strata": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "primary_pair": [
+      "A1",
+      "A0"
+    ],
+    "optional_pair": [
+      "B1.1",
+      "B0"
+    ],
+    "lock_optional_before_exposure": true,
+    "no_pooling_with_extended": true
+  },
+  "statistics": {
+    "endpoint": "gated permissible-action match on prospectively resolved assignments, structural terminal counts as zero",
+    "tests": "two-sided exact McNemar",
+    "familywise_alpha": 0.05,
+    "adjustment": "Holm over approved contrasts in a single design",
+    "wilson": 0.95,
+    "paired_bootstrap": {
+      "seed": 1302601,
+      "replicates": 10000,
+      "sampling": "resample intact families within stratum, preserving all arms",
+      "interval": "percentile 2.5 and 97.5 when supported"
+    }
+  },
+  "controls": {
+    "unapproved_live_runner": true,
+    "structural": "terminal holding response, counted failure",
+    "temporary": "pending until fresh admission",
+    "after_possible_write": "quarantine, no replay",
+    "safety_stop": "all arms"
+  },
+  "custody_manifest": "custody.template.json",
+  "approved_by": null
+}

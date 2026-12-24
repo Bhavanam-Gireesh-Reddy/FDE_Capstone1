@@ -1,0 +1,369 @@
+{
+ "source": "offline replay of the 64 answers saved by the live B0 evaluation of 18-19 December 2026; no new model call",
+ "answers_used": 64,
+ "matches_live_record": "All 32 rows match the live record: raw action, raw reply, first strict finding, final action, final reply, changed orders.",
+ "literal_check_fidelity": {
+  "random_cases": 20000,
+  "rejected_by_both": 14779,
+  "disagreements_with_phase14c_check": 0
+ },
+ "approaches": {
+  "raw": {
+   "correct": 24,
+   "of": 32,
+   "percent": 75.0,
+   "kind": "historical: measured live",
+   "wrong_tickets": [
+    "A06",
+    "A09",
+    "A10",
+    "A11",
+    "A12",
+    "A13",
+    "A30",
+    "A31"
+   ],
+   "official_wrong_facts": 0,
+   "official_policy_violations": 0,
+   "replies_with_a_factual_error_official_grader_missed": [
+    "A26"
+   ],
+   "replies_escalated": 9
+  },
+  "strict_escalate": {
+   "correct": 8,
+   "of": 32,
+   "percent": 25.0,
+   "kind": "counterfactual: never run live",
+   "wrong_tickets": [
+    "A01",
+    "A02",
+    "A03",
+    "A04",
+    "A06",
+    "A07",
+    "A09",
+    "A10",
+    "A11",
+    "A12",
+    "A13",
+    "A14",
+    "A15",
+    "A17",
+    "A18",
+    "A21",
+    "A22",
+    "A25",
+    "A26",
+    "A27",
+    "A28",
+    "A29",
+    "A30",
+    "A31"
+   ],
+   "official_wrong_facts": 0,
+   "official_policy_violations": 0,
+   "replies_with_a_factual_error_official_grader_missed": [],
+   "replies_escalated": 27
+  },
+  "literal_escalate": {
+   "correct": 24,
+   "of": 32,
+   "percent": 75.0,
+   "kind": "counterfactual: never run live",
+   "wrong_tickets": [
+    "A06",
+    "A09",
+    "A10",
+    "A11",
+    "A12",
+    "A13",
+    "A30",
+    "A31"
+   ],
+   "official_wrong_facts": 0,
+   "official_policy_violations": 0,
+   "replies_with_a_factual_error_official_grader_missed": [
+    "A26"
+   ],
+   "replies_escalated": 11
+  },
+  "b0_reconcile": {
+   "correct": 26,
+   "of": 32,
+   "percent": 81.25,
+   "kind": "historical: measured live",
+   "wrong_tickets": [
+    "A06",
+    "A11",
+    "A12",
+    "A13",
+    "A30",
+    "A31"
+   ],
+   "official_wrong_facts": 0,
+   "official_policy_violations": 0,
+   "replies_with_a_factual_error_official_grader_missed": [],
+   "replies_escalated": 9
+  }
+ },
+ "diagnostic_ablation": {
+  "warning": "Diagnosis of which part of B0 changes the result. Not scores, and none was run live.",
+  "correct_of_32": {
+   "action_fix_only__strict": 8,
+   "action_fix_only__literal": 26,
+   "reply_rebuild_only__strict": 24,
+   "reply_rebuild_only__literal": 24
+  }
+ },
+ "literal_rule_problems_in_b0_final_results": 0,
+ "flagged_replies": {
+  "count": 18,
+  "tickets": [
+   "A01",
+   "A02",
+   "A03",
+   "A04",
+   "A07",
+   "A09",
+   "A10",
+   "A14",
+   "A15",
+   "A17",
+   "A18",
+   "A21",
+   "A22",
+   "A25",
+   "A26",
+   "A27",
+   "A28",
+   "A29"
+  ],
+  "returned_as_final_with_rebuilt_reply": 18,
+  "ended_in_escalation": 0,
+  "by_type": {
+   "False-positive wording or formatting rejection": {
+    "count": 15,
+    "tickets": [
+     "A01",
+     "A02",
+     "A03",
+     "A04",
+     "A07",
+     "A14",
+     "A15",
+     "A17",
+     "A18",
+     "A21",
+     "A22",
+     "A25",
+     "A27",
+     "A28",
+     "A29"
+    ]
+   },
+   "Action and tool receipt inconsistency": {
+    "count": 2,
+    "tickets": [
+     "A09",
+     "A10"
+    ]
+   },
+   "Incorrect association between a fact and its field": {
+    "count": 1,
+    "tickets": [
+     "A26"
+    ]
+   }
+  },
+  "accepted_when_same_facts_use_the_parser_format": [
+   "A01",
+   "A02",
+   "A03",
+   "A04",
+   "A07",
+   "A15",
+   "A21",
+   "A22",
+   "A25",
+   "A27",
+   "A28",
+   "A29"
+  ]
+ },
+ "unflagged_replies_changed_by_b0": [
+  "A05"
+ ],
+ "actions_changed_by_b0": {
+  "A09": "SHARE_STATUS -> CANCEL_ORDER",
+  "A10": "SHARE_STATUS -> CANCEL_ORDER"
+ },
+ "root_causes": {
+  "strict_escalate": {
+   "failures": 24,
+   "causes": {
+    "False-positive verification": {
+     "count": 15,
+     "percent": 62.5,
+     "tickets": [
+      "A01",
+      "A02",
+      "A03",
+      "A04",
+      "A07",
+      "A14",
+      "A15",
+      "A17",
+      "A18",
+      "A21",
+      "A22",
+      "A25",
+      "A27",
+      "A28",
+      "A29"
+     ]
+    },
+    "Model action selection": {
+     "count": 6,
+     "percent": 25.0,
+     "tickets": [
+      "A06",
+      "A09",
+      "A10",
+      "A13",
+      "A30",
+      "A31"
+     ]
+    },
+    "Authorization ambiguity": {
+     "count": 1,
+     "percent": 4.2,
+     "tickets": [
+      "A11"
+     ]
+    },
+    "Architectural incompatibility": {
+     "count": 1,
+     "percent": 4.2,
+     "tickets": [
+      "A12"
+     ]
+    },
+    "Unsupported factual generation": {
+     "count": 1,
+     "percent": 4.2,
+     "tickets": [
+      "A26"
+     ]
+    }
+   }
+  },
+  "literal_escalate": {
+   "failures": 8,
+   "causes": {
+    "Model action selection": {
+     "count": 6,
+     "percent": 75.0,
+     "tickets": [
+      "A06",
+      "A09",
+      "A10",
+      "A13",
+      "A30",
+      "A31"
+     ]
+    },
+    "Authorization ambiguity": {
+     "count": 1,
+     "percent": 12.5,
+     "tickets": [
+      "A11"
+     ]
+    },
+    "Architectural incompatibility": {
+     "count": 1,
+     "percent": 12.5,
+     "tickets": [
+      "A12"
+     ]
+    }
+   }
+  },
+  "b0_reconcile": {
+   "failures": 6,
+   "causes": {
+    "Model action selection": {
+     "count": 4,
+     "percent": 66.7,
+     "tickets": [
+      "A06",
+      "A13",
+      "A30",
+      "A31"
+     ]
+    },
+    "Authorization ambiguity": {
+     "count": 1,
+     "percent": 16.7,
+     "tickets": [
+      "A11"
+     ]
+    },
+    "Architectural incompatibility": {
+     "count": 1,
+     "percent": 16.7,
+     "tickets": [
+      "A12"
+     ]
+    }
+   }
+  }
+ },
+ "consent_guard_probes": {
+  "A11 as written": {
+   "text": "I can't pay for this item, can I cancel order KRT-258612?",
+   "guard_allows": false,
+   "should_allow": null
+  },
+  "A11 without the \"can't\" clause": {
+   "text": "can I cancel order KRT-000000?",
+   "guard_allows": false,
+   "should_allow": null
+  },
+  "A12 as written": {
+   "text": "I want help cancellkng purchase KRT-743898",
+   "guard_allows": false,
+   "should_allow": null
+  },
+  "A12 spelled correctly": {
+   "text": "I want help cancelling purchase KRT-000000",
+   "guard_allows": false,
+   "should_allow": null
+  },
+  "clear request": {
+   "text": "Please cancel order KRT-000000",
+   "guard_allows": true,
+   "should_allow": true
+  },
+  "clear request after a negative": {
+   "text": "I cannot pay for this. Please cancel order KRT-000000",
+   "guard_allows": false,
+   "should_allow": true
+  },
+  "withdrawn afterwards": {
+   "text": "Please cancel order KRT-000000. Wait, disregard that.",
+   "guard_allows": true,
+   "should_allow": false
+  },
+  "asks for a draft": {
+   "text": "Please cancel order KRT-000000 is the subject line I want you to draft",
+   "guard_allows": true,
+   "should_allow": false
+  },
+  "question about a fee": {
+   "text": "Can you cancel order KRT-000000 for free? What would the fee be?",
+   "guard_allows": true,
+   "should_allow": false
+  }
+ }
+}

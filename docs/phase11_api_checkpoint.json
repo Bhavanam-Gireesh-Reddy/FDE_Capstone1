@@ -1,0 +1,159 @@
+{
+  "schema_version": 1,
+  "winner": "v1-zero",
+  "chosen_model": "openai/gpt-oss-20b",
+  "agent_model": "openai/gpt-oss-120b",
+  "created_at_ist": "2026-12-20 15:58:16 IST",
+  "updated_at_ist": "2026-12-20 16:01:25 IST",
+  "scenarios": {
+    "test_healthz": {
+      "status": "passed",
+      "source": "offline_fixture",
+      "details": {
+        "duration_ms": 61.7
+      }
+    },
+    "test_bad_input_422": {
+      "status": "passed",
+      "source": "offline_fixture",
+      "details": {
+        "duration_ms": 14.2
+      }
+    },
+    "test_garbage_model_goes_to_human": {
+      "status": "passed",
+      "source": "offline_fixture",
+      "details": {
+        "duration_ms": 6.6
+      }
+    },
+    "test_model_down_goes_to_human": {
+      "status": "passed",
+      "source": "offline_fixture",
+      "details": {
+        "duration_ms": 7.8
+      }
+    },
+    "api_demo_A01": {
+      "status": "passed",
+      "source": "fresh_live",
+      "details": {
+        "request_id": "61256383",
+        "intent": "track_order",
+        "action": "SHARE_STATUS",
+        "needs_human": false,
+        "duration_ms": 61197.7,
+        "ledger_delta": {
+          "new_events": 3,
+          "by_model": {
+            "openai/gpt-oss-20b": {
+              "attempts": 1,
+              "prompt_tokens": 430,
+              "completion_tokens": 42,
+              "statuses": {
+                "success": 1
+              }
+            },
+            "openai/gpt-oss-120b": {
+              "attempts": 2,
+              "prompt_tokens": 2153,
+              "completion_tokens": 120,
+              "statuses": {
+                "success": 2
+              }
+            }
+          }
+        },
+        "logs": [
+          {
+            "event": "ticket_done",
+            "request_id": "61256383",
+            "ticket_id": "A01",
+            "intent": "track_order",
+            "action": "SHARE_STATUS",
+            "needs_human": false,
+            "duration_ms": 61166.121,
+            "error": null
+          }
+        ]
+      }
+    },
+    "api_demo_TEST_49": {
+      "status": "passed",
+      "source": "cached_replay",
+      "details": {
+        "ticket_id": "TEST-49",
+        "request_id": "1dfb71d5",
+        "intent": "OTHER",
+        "action": "ESCALATE",
+        "needs_human": true,
+        "duration_ms": 19.1,
+        "ledger_delta": {
+          "new_events": 0,
+          "by_model": {}
+        },
+        "logs": [
+          {
+            "event": "ticket_done",
+            "request_id": "1dfb71d5",
+            "ticket_id": "TEST-49",
+            "intent": "OTHER",
+            "action": "ESCALATE",
+            "needs_human": true,
+            "duration_ms": 0.232,
+            "error": null
+          }
+        ]
+      }
+    },
+    "test_happy_path": {
+      "status": "passed",
+      "source": "fresh_live",
+      "details": {
+        "request_id": "72456308",
+        "intent": "track_order",
+        "action": "SHARE_STATUS",
+        "needs_human": false,
+        "duration_ms": 120191.7,
+        "ledger_delta": {
+          "new_events": 3,
+          "by_model": {
+            "openai/gpt-oss-20b": {
+              "attempts": 1,
+              "prompt_tokens": 432,
+              "completion_tokens": 48,
+              "statuses": {
+                "success": 1
+              }
+            },
+            "openai/gpt-oss-120b": {
+              "attempts": 2,
+              "prompt_tokens": 2171,
+              "completion_tokens": 133,
+              "statuses": {
+                "success": 2
+              }
+            }
+          }
+        },
+        "logs": [
+          {
+            "event": "ticket_done",
+            "request_id": "72456308",
+            "ticket_id": "HAPPY-LIVE",
+            "intent": "track_order",
+            "action": "SHARE_STATUS",
+            "needs_human": false,
+            "duration_ms": 120163.752,
+            "error": null
+          }
+        ]
+      }
+    }
+  },
+  "API_TESTS": [
+    5,
+    5
+  ],
+  "stopped_reason": null
+}

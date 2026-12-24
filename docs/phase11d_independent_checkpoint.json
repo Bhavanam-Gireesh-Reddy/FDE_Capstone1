@@ -1,0 +1,1101 @@
+{
+  "status": "audit_blocked",
+  "candidate_id": "phase11d-svm-tfidf-v1",
+  "numpy_version": "2.5.5",
+  "parameter_sha256": {
+    "idf": "cd4dbae90ce6865b243a25033ccc65db61c730ccfd412ac2ae24daa822e3a15f",
+    "weights": "daabb0ec6d1dfb09e4d13e316993b146e9a63f1ba402d529d5e5c08149b6a99a",
+    "intercept": "cc84a6bb73a78abf49e3b2ca189218d5f983566252b297c6a9aa6795a203b1c8"
+  },
+  "vocabulary_sha256": "faec6d86a4b16cebe051dbf8bbff19ff2a9655394a6cbaf0b3803167c8296a47",
+  "label_map_sha256": "2de43f526bbf395e0919deab13665c099d39e07735bdd05fb2ed8b84d0893910",
+  "decision_source_sha256": "a64bfa13ad71997efe29fd8e44173338d441eab56bb4b2b447d6457c116fbb09",
+  "source_data_sha256": "25cc13de375b3c04e1926bb42452f718c6ca941ca869497cdafba582ed682e2b",
+  "holdout_sha256": "7c45dd26ff154d3733ea79907191b5d9f7b680da45cded3f522b504aea9750c0",
+  "code_sha256": {
+    "run_phase11d_dev.py": "45c1f6f210330e099790d5a1d808e7b84d1f74928de4b8d0f649eb1527232072",
+    "run_phase11d_hybrid_offline.py": "e258451719bc66df65a831f69fc386854316deeea4a94fcbbebfaad984c690ee",
+    "run_phase11d_independent.py": "6c76b76d22ece8089af1b13e86175cb92e9897f3e4097b928b427684c9fd1f27"
+  },
+  "holdout_policy": {
+    "minimum_correct": 103,
+    "engineering_correct": 108,
+    "stretch_correct": 114,
+    "comparative_gain_requires_paired_baseline": true
+  },
+  "hybrid": {
+    "id": "phase11d-v1-zero-svm-agreement-v1",
+    "rule_sha256": "b70d9dcc7b5e23c41e76b5b8b6abb3ea29b591bfe24107eb4122c608dd6ab0ea",
+    "llm_model": "openai/gpt-oss-20b",
+    "llm_prompt_sha256": "46767e65b2bda3ee8ce35930e5c3440a5025e757cde960d5b56e6d4bf4f6a9d4",
+    "policy": "Retain the LLM label. If either classifier abstains or labels differ, escalate; otherwise preserve existing routing."
+  },
+  "audit": {
+    "zero_protected_source_or_template_matches_at_0.82": true,
+    "zero_cross_split_trigram_matches_at_0.82": true,
+    "long_clause_collisions_across_train_and_validation": 2,
+    "long_clause_collisions_across_train_and_holdout": 0,
+    "long_clause_conflicting_labels": 0,
+    "nearest_validation_trigram_0.70_to_0.82": {
+      "same_label": 98,
+      "different_label": 2
+    },
+    "validation_review": [
+      {
+        "validation_source_id": 11860,
+        "training_source_id": 24124,
+        "shared_trigram_fraction": 0.72,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 15401,
+        "training_source_id": 15455,
+        "shared_trigram_fraction": 0.795918,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 17555,
+        "training_source_id": 17030,
+        "shared_trigram_fraction": 0.741935,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 17179,
+        "training_source_id": 17605,
+        "shared_trigram_fraction": 0.701754,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 21274,
+        "training_source_id": 21625,
+        "shared_trigram_fraction": 0.727273,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 23961,
+        "training_source_id": 11271,
+        "shared_trigram_fraction": 0.75,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 743,
+        "training_source_id": 597,
+        "shared_trigram_fraction": 0.816327,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 362,
+        "training_source_id": 749,
+        "shared_trigram_fraction": 0.754386,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 932,
+        "training_source_id": 895,
+        "shared_trigram_fraction": 0.785714,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 47,
+        "training_source_id": 409,
+        "shared_trigram_fraction": 0.741935,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 157,
+        "training_source_id": 168,
+        "shared_trigram_fraction": 0.8,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 760,
+        "training_source_id": 2,
+        "shared_trigram_fraction": 0.777778,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 283,
+        "training_source_id": 721,
+        "shared_trigram_fraction": 0.785714,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 797,
+        "training_source_id": 599,
+        "shared_trigram_fraction": 0.769231,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 21,
+        "training_source_id": 242,
+        "shared_trigram_fraction": 0.789474,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 880,
+        "training_source_id": 971,
+        "shared_trigram_fraction": 0.796296,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 948,
+        "training_source_id": 943,
+        "shared_trigram_fraction": 0.814815,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 403,
+        "training_source_id": 756,
+        "shared_trigram_fraction": 0.727273,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 735,
+        "training_source_id": 537,
+        "shared_trigram_fraction": 0.766667,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 759,
+        "training_source_id": 269,
+        "shared_trigram_fraction": 0.754098,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 3,
+        "training_source_id": 592,
+        "shared_trigram_fraction": 0.795918,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 695,
+        "training_source_id": 184,
+        "shared_trigram_fraction": 0.75,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 264,
+        "training_source_id": 424,
+        "shared_trigram_fraction": 0.755102,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 941,
+        "training_source_id": 745,
+        "shared_trigram_fraction": 0.709091,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 739,
+        "training_source_id": 512,
+        "shared_trigram_fraction": 0.729167,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 89,
+        "training_source_id": 971,
+        "shared_trigram_fraction": 0.722222,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 686,
+        "training_source_id": 360,
+        "shared_trigram_fraction": 0.754386,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 604,
+        "training_source_id": 552,
+        "shared_trigram_fraction": 0.781818,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 158,
+        "training_source_id": 93,
+        "shared_trigram_fraction": 0.795455,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 576,
+        "training_source_id": 592,
+        "shared_trigram_fraction": 0.784314,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 90,
+        "training_source_id": 493,
+        "shared_trigram_fraction": 0.815789,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 1205,
+        "training_source_id": 1185,
+        "shared_trigram_fraction": 0.735849,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 1339,
+        "training_source_id": 1113,
+        "shared_trigram_fraction": 0.707692,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 1734,
+        "training_source_id": 1746,
+        "shared_trigram_fraction": 0.722222,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 1690,
+        "training_source_id": 1152,
+        "shared_trigram_fraction": 0.701493,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 1684,
+        "training_source_id": 1879,
+        "shared_trigram_fraction": 0.707692,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 1303,
+        "training_source_id": 1824,
+        "shared_trigram_fraction": 0.733333,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 1842,
+        "training_source_id": 1599,
+        "shared_trigram_fraction": 0.706897,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 1590,
+        "training_source_id": 1505,
+        "shared_trigram_fraction": 0.795455,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 2244,
+        "training_source_id": 2567,
+        "shared_trigram_fraction": 0.765625,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 2896,
+        "training_source_id": 2672,
+        "shared_trigram_fraction": 0.732143,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 2947,
+        "training_source_id": 23468,
+        "shared_trigram_fraction": 0.712121,
+        "label_relation": "different_label"
+      },
+      {
+        "validation_source_id": 2124,
+        "training_source_id": 2237,
+        "shared_trigram_fraction": 0.727273,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 3886,
+        "training_source_id": 3904,
+        "shared_trigram_fraction": 0.758621,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 3390,
+        "training_source_id": 3033,
+        "shared_trigram_fraction": 0.717949,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 3154,
+        "training_source_id": 3207,
+        "shared_trigram_fraction": 0.773585,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 3266,
+        "training_source_id": 3566,
+        "shared_trigram_fraction": 0.730769,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 3113,
+        "training_source_id": 3893,
+        "shared_trigram_fraction": 0.723077,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 3216,
+        "training_source_id": 3705,
+        "shared_trigram_fraction": 0.762712,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 3251,
+        "training_source_id": 3374,
+        "shared_trigram_fraction": 0.803922,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 3279,
+        "training_source_id": 2986,
+        "shared_trigram_fraction": 0.730769,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 3853,
+        "training_source_id": 3182,
+        "shared_trigram_fraction": 0.745098,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 6159,
+        "training_source_id": 6888,
+        "shared_trigram_fraction": 0.730159,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 6799,
+        "training_source_id": 6291,
+        "shared_trigram_fraction": 0.770492,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 6063,
+        "training_source_id": 6905,
+        "shared_trigram_fraction": 0.793103,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 6806,
+        "training_source_id": 6221,
+        "shared_trigram_fraction": 0.725806,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 6550,
+        "training_source_id": 6415,
+        "shared_trigram_fraction": 0.701493,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 5923,
+        "training_source_id": 6795,
+        "shared_trigram_fraction": 0.735849,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 6190,
+        "training_source_id": 6221,
+        "shared_trigram_fraction": 0.707692,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 6815,
+        "training_source_id": 6509,
+        "shared_trigram_fraction": 0.716418,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 6511,
+        "training_source_id": 6459,
+        "shared_trigram_fraction": 0.703704,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 6231,
+        "training_source_id": 5982,
+        "shared_trigram_fraction": 0.741935,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 6323,
+        "training_source_id": 6746,
+        "shared_trigram_fraction": 0.75,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 6584,
+        "training_source_id": 6892,
+        "shared_trigram_fraction": 0.785714,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 12215,
+        "training_source_id": 12232,
+        "shared_trigram_fraction": 0.777778,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 12782,
+        "training_source_id": 12810,
+        "shared_trigram_fraction": 0.78,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 13837,
+        "training_source_id": 13177,
+        "shared_trigram_fraction": 0.75,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 13085,
+        "training_source_id": 13177,
+        "shared_trigram_fraction": 0.735849,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 13260,
+        "training_source_id": 13739,
+        "shared_trigram_fraction": 0.720588,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 13829,
+        "training_source_id": 13127,
+        "shared_trigram_fraction": 0.819672,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 13500,
+        "training_source_id": 13831,
+        "shared_trigram_fraction": 0.769231,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 16877,
+        "training_source_id": 15998,
+        "shared_trigram_fraction": 0.727273,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 19789,
+        "training_source_id": 19611,
+        "shared_trigram_fraction": 0.7,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 19213,
+        "training_source_id": 19247,
+        "shared_trigram_fraction": 0.711538,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 23615,
+        "training_source_id": 23780,
+        "shared_trigram_fraction": 0.807692,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 23677,
+        "training_source_id": 23373,
+        "shared_trigram_fraction": 0.714286,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 23183,
+        "training_source_id": 23373,
+        "shared_trigram_fraction": 0.758621,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 25569,
+        "training_source_id": 184,
+        "shared_trigram_fraction": 0.72549,
+        "label_relation": "different_label"
+      },
+      {
+        "validation_source_id": 25319,
+        "training_source_id": 24969,
+        "shared_trigram_fraction": 0.806452,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 25036,
+        "training_source_id": 25013,
+        "shared_trigram_fraction": 0.811321,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 25810,
+        "training_source_id": 25815,
+        "shared_trigram_fraction": 0.785714,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 25712,
+        "training_source_id": 25285,
+        "shared_trigram_fraction": 0.745763,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 25383,
+        "training_source_id": 25265,
+        "shared_trigram_fraction": 0.733333,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 25463,
+        "training_source_id": 25496,
+        "shared_trigram_fraction": 0.727273,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 24891,
+        "training_source_id": 25202,
+        "shared_trigram_fraction": 0.745763,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 25651,
+        "training_source_id": 24951,
+        "shared_trigram_fraction": 0.717949,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 25136,
+        "training_source_id": 24966,
+        "shared_trigram_fraction": 0.741935,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 24990,
+        "training_source_id": 25092,
+        "shared_trigram_fraction": 0.737705,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 25792,
+        "training_source_id": 25732,
+        "shared_trigram_fraction": 0.75,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 25579,
+        "training_source_id": 25568,
+        "shared_trigram_fraction": 0.754717,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 25146,
+        "training_source_id": 25537,
+        "shared_trigram_fraction": 0.784314,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 24994,
+        "training_source_id": 24969,
+        "shared_trigram_fraction": 0.72973,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 26351,
+        "training_source_id": 26771,
+        "shared_trigram_fraction": 0.705882,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 26153,
+        "training_source_id": 26111,
+        "shared_trigram_fraction": 0.786885,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 26160,
+        "training_source_id": 26018,
+        "shared_trigram_fraction": 0.707692,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 25925,
+        "training_source_id": 26264,
+        "shared_trigram_fraction": 0.727273,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 26047,
+        "training_source_id": 26027,
+        "shared_trigram_fraction": 0.818182,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 26474,
+        "training_source_id": 26420,
+        "shared_trigram_fraction": 0.796296,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 26816,
+        "training_source_id": 26818,
+        "shared_trigram_fraction": 0.722222,
+        "label_relation": "same_label"
+      },
+      {
+        "validation_source_id": 26465,
+        "training_source_id": 26414,
+        "shared_trigram_fraction": 0.796875,
+        "label_relation": "same_label"
+      }
+    ],
+    "training_objective": [
+      {
+        "epoch": 0,
+        "objective": 13.0,
+        "train_correct": 100
+      },
+      {
+        "epoch": 25,
+        "objective": 0.45021432638168335,
+        "train_correct": 1498
+      },
+      {
+        "epoch": 50,
+        "objective": 0.2728085517883301,
+        "train_correct": 1498
+      },
+      {
+        "epoch": 75,
+        "objective": 0.22431769967079163,
+        "train_correct": 1500
+      },
+      {
+        "epoch": 100,
+        "objective": 0.2004275918006897,
+        "train_correct": 1500
+      }
+    ],
+    "independent_reproduction_exact": true,
+    "train_only_vocabulary_and_idf_verified": true,
+    "split_seed": "ticketsense-phase11d-hybrid-v1",
+    "rng_seed": 14511,
+    "batch_size": 96,
+    "epochs": 100,
+    "l2": 0.00025,
+    "split_manifests": {
+      "validation": {
+        "n": 450,
+        "labels": {
+          "OTHER": 90,
+          "cancel_order": 30,
+          "change_order": 30,
+          "change_shipping_address": 30,
+          "check_cancellation_fee": 30,
+          "check_refund_policy": 30,
+          "delivery_options": 30,
+          "delivery_period": 30,
+          "get_refund": 30,
+          "place_order": 30,
+          "set_up_shipping_address": 30,
+          "track_order": 30,
+          "track_refund": 30
+        },
+        "sha256": "8880ee6fd36af2f300346a7da1b259536ee1fb5472cbe945f46a6606021f4fc0"
+      },
+      "train": {
+        "n": 1500,
+        "labels": {
+          "OTHER": 300,
+          "cancel_order": 100,
+          "change_order": 100,
+          "change_shipping_address": 100,
+          "check_cancellation_fee": 100,
+          "check_refund_policy": 100,
+          "delivery_options": 100,
+          "delivery_period": 100,
+          "get_refund": 100,
+          "place_order": 100,
+          "set_up_shipping_address": 100,
+          "track_order": 100,
+          "track_refund": 100
+        },
+        "sha256": "b0ef833dc24ee2b2372ac4b7caa42a7cb734ab5302710d29daa7871d11050903"
+      }
+    },
+    "row_rejections": {
+      "template_neighbor": 360,
+      "exact_or_unresolved": 228
+    },
+    "validation_reproduction": {
+      "n": 450,
+      "correct": 448,
+      "invalid": 0,
+      "escalated": 91,
+      "high_wrong": 2,
+      "incorrect_agent_eligibility": 0,
+      "wrong_agent_admissions": 0,
+      "wrong_workflows": 0,
+      "wrong_mutation_workflows": 0,
+      "accuracy": 0.9955555555555555,
+      "invalid_rate": 0.0,
+      "escalation_rate": 0.20222222222222222,
+      "macro": {
+        "precision": 0.9966733018842201,
+        "recall": 0.9948717948717949,
+        "f1": 0.9956614566829158
+      },
+      "per_label": {
+        "cancel_order": {
+          "support": 30,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "change_order": {
+          "support": 30,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "place_order": {
+          "support": 30,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "track_order": {
+          "support": 30,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "check_refund_policy": {
+          "support": 30,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "get_refund": {
+          "support": 30,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "track_refund": {
+          "support": 30,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "change_shipping_address": {
+          "support": 30,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "set_up_shipping_address": {
+          "support": 30,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "delivery_options": {
+          "support": 30,
+          "precision": 1.0,
+          "recall": 0.9333333333333333,
+          "f1": 0.9655172413793104
+        },
+        "delivery_period": {
+          "support": 30,
+          "precision": 0.967741935483871,
+          "recall": 1.0,
+          "f1": 0.9836065573770492
+        },
+        "check_cancellation_fee": {
+          "support": 30,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "OTHER": {
+          "support": 90,
+          "precision": 0.989010989010989,
+          "recall": 1.0,
+          "f1": 0.994475138121547
+        }
+      },
+      "confusion": {
+        "cancel_order": {
+          "cancel_order": 30,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "change_order": {
+          "cancel_order": 0,
+          "change_order": 30,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "place_order": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 30,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "track_order": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 30,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "check_refund_policy": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 30,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "get_refund": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 30,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "track_refund": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 30,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "change_shipping_address": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 30,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "set_up_shipping_address": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 30,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "delivery_options": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 28,
+          "delivery_period": 1,
+          "check_cancellation_fee": 0,
+          "OTHER": 1
+        },
+        "delivery_period": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 30,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "check_cancellation_fee": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 30,
+          "OTHER": 0
+        },
+        "OTHER": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 90
+        }
+      },
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "tokens_per_ticket": 0.0,
+      "cost_per_1000": 0.0,
+      "end_to_end_p50_p95_ms": [
+        0.23,
+        0.47
+      ],
+      "network_p50_p95_ms": null,
+      "network_samples": 0,
+      "agent_eligible": 120,
+      "wrong_eligible_workflow": 0,
+      "local_p50_p95_ms": [
+        0.2313,
+        0.4746
+      ],
+      "local_cpu_usd_per_1000_at_0.10_per_hour": 6.956537037037038e-06
+    },
+    "manual_review": {
+      "confirmed_validation_template_matches": [
+        {
+          "training_source_id": 3033,
+          "validation_source_id": 3886,
+          "label": "check_cancellation_fee",
+          "difference": "polite closing clause only"
+        },
+        {
+          "training_source_id": 23424,
+          "validation_source_id": 23565,
+          "label": "set_up_shipping_address",
+          "difference": "polite closing clause only"
+        }
+      ],
+      "cross_label_neighbors_reviewed": 2,
+      "cross_label_neighbors_consistent_with_action_change": 2,
+      "stratified_annotation_spot_check_source_ids": [
+        739,
+        1303,
+        19201,
+        25271,
+        5923,
+        16598,
+        26474,
+        2746,
+        23109,
+        12424,
+        13350,
+        3390,
+        15352
+      ],
+      "annotation_boundary_source_ids": [
+        12424,
+        13350
+      ],
+      "no_protected_rows_or_predictions_released": true
+    }
+  },
+  "protected_sha256": {
+    "TicketSense_Final.ipynb": "110320390e65ce93529a916c8b9b318769173e1342c0884cb23a399b676c194e",
+    "ReferenceNotebookForTicketsense.ipynb": "e92ac4f003945988f71ff5487b3f13b27b9b107413112c834803cc3306ae5ee8",
+    "phase10a_small_checkpoint.json": "dc14e944d4dbeb4ddd8ac0ebf79d1fb5d803eb995f8a9943c11a084dddfee112",
+    "phase10b_large_checkpoint.json": "5b85cdc1c7fd2fd92d5c9cd913fe1e522a1c5ff847cb023a5fcd4b120a41d2f1",
+    "phase11_api_checkpoint.json": "6a14eac5e3ede1396851926a18078d8ee42ea366b5180f73f872171b2ed600c4",
+    "phase11d_dev_checkpoint.json": "802f8f146829fa21653afadefbcd8f9c40932b9a62cd5cb384d4c01f8d02afff",
+    "phase11d_hybrid_results.json": "6cc8015bc24357b08f799bd1fe4d111f279bc8e1cf52e6bc7a45972796255f5f",
+    "llm_cache.json": "ba7859ca2166c5887e116dbcc3b4b7ebbeb8f4fc2fa918b98790f289a2142273",
+    "inference_usage.json": "c146834113575dc876d94c3ae31c42887d9653e07bc54061defbba3491dde900",
+    "phase3_dev_progress.json": "be7b28b1534023f1eb51be8c14f3bc9da509279f9ce711447f257c01e6f90cd7"
+  },
+  "model_file": null,
+  "holdout_scored": false,
+  "blocker": "Boilerplate-normalized clause overlap or conflicting labels",
+  "paired_comparison_plan": {
+    "baseline_model": "openai/gpt-oss-20b",
+    "baseline_prompt": "v1-zero",
+    "first_attempt_requests": 120,
+    "estimated_cost_usd_from_dev": 0.010827,
+    "plan_windows": 2,
+    "planned_requests_per_window": 60,
+    "retry_headroom_per_next_uncached_ticket": 2,
+    "hybrid_additional_provider_requests": 0,
+    "v4_disposition": "defer; no distinct DEV result or incremental paired question"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "A1": "d0316b62696751720b98ffa2e78037c6ecc95c8cf36cd16158f4a80f5419d74d",
+  "B0": {
+    "phase7-agent-audit": "31ac8ddf3e2d691bfb66915f8ab129d1b61f73bde38787d0ad3f54ff7b77c732",
+    "sta-010": "ebe8e123ef54eeef9a62e6d0137c5ba4c6c3ef7f897db9a7444342203fdfaa24",
+    "sta-029": "4efcf2fe3655e869d7b394f695fc926e453c3e9a605b8f90a73a7c0ec1a6b8a6",
+    "sta-031": "187f4eeaef311c2b0ecfb9cef0e81b116ce79a891e5f09861cff0d9e620b2fd3",
+    "sta-034": "697cf2c4c24dca0ca8b4dddeb1f8b45cec0950ebfefec803071ebf98f7ce5be3"
+  },
+  "files": {
+    "PHASE13D.md": "b2cadc4c43fa4ca2b2d0b9184dae0e3fa4c4fcde82b0c99202728fc23695345a",
+    "__init__.py": "5fb1b9acb2ab18379b3727006fa809e05d9d745181112671ac10148e2fdbaff9",
+    "compare.py": "dfd7f4c51b1b28885dcd209a6b5b42460def67c32cfc817ad94c02c30d09a488",
+    "comparison.json": "ed775e4f125d4dd1580065550a162b261ed429fac756aaa15886c1e702d86482",
+    "controller.py": "60deca7321d215a8ab87ae59dbcec88c95e371e8d0f610abeb7356f20bcc7e9b",
+    "resolution.py": "b9d539bb6857912d105f25513773e9a4d15b929b4b0e2c99618b24ec838d1dbf",
+    "test_b1.py": "447de2184ebd65273e2f8940c5678590ef569dc99119002a23a482ee933e44c6"
+  },
+  "foundation": "bc5f7be15d069a2180a7e55cb956fadca2dd0d55e77ef01811171422a3c6b521",
+  "live_accuracy": null,
+  "live_requests": 0,
+  "prompts": {
+    "AGENT_RULES": "b9300612a9efc82b601f4008bb03969f3b2f4259bb8a1b569c7d67559533c06b",
+    "FIRST_STEP": "463950ab9773e9819566e940b2f9182caa6263123c9a4b98f7c9f6554cdf08c0",
+    "NEXT_STEP": "964df9f81daa8576207469f008cd4eb9d1fd2eefa57b92d0f6cc7803bbc1ea80"
+  },
+  "source": "scripted_offline",
+  "version": "13D-B1"
+}

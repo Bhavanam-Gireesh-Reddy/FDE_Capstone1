@@ -1,0 +1,4684 @@
+{
+  "seed": "ticketsense-phase11d-hybrid-v1",
+  "near_duplicate_jaccard": 0.82,
+  "vocabulary_size": 4096,
+  "exclusions": {
+    "template_neighbor": 360,
+    "exact_or_unresolved": 228
+  },
+  "sealed_holdout_sha256": "7c45dd26ff154d3733ea79907191b5d9f7b680da45cded3f522b504aea9750c0",
+  "splits": {
+    "validation": {
+      "n": 450,
+      "labels": {
+        "OTHER": 90,
+        "cancel_order": 30,
+        "change_order": 30,
+        "change_shipping_address": 30,
+        "check_cancellation_fee": 30,
+        "check_refund_policy": 30,
+        "delivery_options": 30,
+        "delivery_period": 30,
+        "get_refund": 30,
+        "place_order": 30,
+        "set_up_shipping_address": 30,
+        "track_order": 30,
+        "track_refund": 30
+      },
+      "sha256": "8880ee6fd36af2f300346a7da1b259536ee1fb5472cbe945f46a6606021f4fc0"
+    },
+    "train": {
+      "n": 1500,
+      "labels": {
+        "OTHER": 300,
+        "cancel_order": 100,
+        "change_order": 100,
+        "change_shipping_address": 100,
+        "check_cancellation_fee": 100,
+        "check_refund_policy": 100,
+        "delivery_options": 100,
+        "delivery_period": 100,
+        "get_refund": 100,
+        "place_order": 100,
+        "set_up_shipping_address": 100,
+        "track_order": 100,
+        "track_refund": 100
+      },
+      "sha256": "b0ef833dc24ee2b2372ac4b7caa42a7cb734ab5302710d29daa7871d11050903"
+    }
+  },
+  "validation": {
+    "logistic": {
+      "n": 450,
+      "correct": 436,
+      "invalid": 0,
+      "escalated": 99,
+      "high_wrong": 14,
+      "incorrect_agent_eligibility": 2,
+      "wrong_agent_admissions": 0,
+      "wrong_workflows": 3,
+      "wrong_mutation_workflows": 0,
+      "accuracy": 0.9688888888888889,
+      "invalid_rate": 0.0,
+      "escalation_rate": 0.22,
+      "macro": {
+        "precision": 0.9808857808857809,
+        "recall": 0.9641025641025641,
+        "f1": 0.9705878494173985
+      },
+      "per_label": {
+        "cancel_order": {
+          "support": 30,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "change_order": {
+          "support": 30,
+          "precision": 0.9666666666666667,
+          "recall": 0.9666666666666667,
+          "f1": 0.9666666666666667
+        },
+        "place_order": {
+          "support": 30,
+          "precision": 0.9666666666666667,
+          "recall": 0.9666666666666667,
+          "f1": 0.9666666666666667
+        },
+        "track_order": {
+          "support": 30,
+          "precision": 1.0,
+          "recall": 0.9666666666666667,
+          "f1": 0.9830508474576272
+        },
+        "check_refund_policy": {
+          "support": 30,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "get_refund": {
+          "support": 30,
+          "precision": 1.0,
+          "recall": 0.8666666666666667,
+          "f1": 0.9285714285714286
+        },
+        "track_refund": {
+          "support": 30,
+          "precision": 0.9090909090909091,
+          "recall": 1.0,
+          "f1": 0.9523809523809523
+        },
+        "change_shipping_address": {
+          "support": 30,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "set_up_shipping_address": {
+          "support": 30,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "delivery_options": {
+          "support": 30,
+          "precision": 1.0,
+          "recall": 0.7666666666666667,
+          "f1": 0.8679245283018868
+        },
+        "delivery_period": {
+          "support": 30,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "check_cancellation_fee": {
+          "support": 30,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "OTHER": {
+          "support": 90,
+          "precision": 0.9090909090909091,
+          "recall": 1.0,
+          "f1": 0.9523809523809523
+        }
+      },
+      "confusion": {
+        "cancel_order": {
+          "cancel_order": 30,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "change_order": {
+          "cancel_order": 0,
+          "change_order": 29,
+          "place_order": 1,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "place_order": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 29,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 1
+        },
+        "track_order": {
+          "cancel_order": 0,
+          "change_order": 1,
+          "place_order": 0,
+          "track_order": 29,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "check_refund_policy": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 30,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "get_refund": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 26,
+          "track_refund": 3,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 1
+        },
+        "track_refund": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 30,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "change_shipping_address": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 30,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "set_up_shipping_address": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 30,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "delivery_options": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 23,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 7
+        },
+        "delivery_period": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 30,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "check_cancellation_fee": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 30,
+          "OTHER": 0
+        },
+        "OTHER": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 90
+        }
+      },
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "tokens_per_ticket": 0.0,
+      "cost_per_1000": 0.0,
+      "end_to_end_p50_p95_ms": [
+        0.22,
+        0.31
+      ],
+      "network_p50_p95_ms": null,
+      "network_samples": 0,
+      "agent_eligible": 118,
+      "wrong_eligible_workflow": 3,
+      "local_p50_p95_ms": [
+        0.2241,
+        0.3084
+      ],
+      "local_cpu_usd_per_1000_at_0.10_per_hour": 6.281216049382717e-06
+    },
+    "svm": {
+      "n": 450,
+      "correct": 448,
+      "invalid": 0,
+      "escalated": 91,
+      "high_wrong": 2,
+      "incorrect_agent_eligibility": 0,
+      "wrong_agent_admissions": 0,
+      "wrong_workflows": 0,
+      "wrong_mutation_workflows": 0,
+      "accuracy": 0.9955555555555555,
+      "invalid_rate": 0.0,
+      "escalation_rate": 0.20222222222222222,
+      "macro": {
+        "precision": 0.9966733018842201,
+        "recall": 0.9948717948717949,
+        "f1": 0.9956614566829158
+      },
+      "per_label": {
+        "cancel_order": {
+          "support": 30,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "change_order": {
+          "support": 30,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "place_order": {
+          "support": 30,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "track_order": {
+          "support": 30,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "check_refund_policy": {
+          "support": 30,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "get_refund": {
+          "support": 30,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "track_refund": {
+          "support": 30,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "change_shipping_address": {
+          "support": 30,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "set_up_shipping_address": {
+          "support": 30,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "delivery_options": {
+          "support": 30,
+          "precision": 1.0,
+          "recall": 0.9333333333333333,
+          "f1": 0.9655172413793104
+        },
+        "delivery_period": {
+          "support": 30,
+          "precision": 0.967741935483871,
+          "recall": 1.0,
+          "f1": 0.9836065573770492
+        },
+        "check_cancellation_fee": {
+          "support": 30,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "OTHER": {
+          "support": 90,
+          "precision": 0.989010989010989,
+          "recall": 1.0,
+          "f1": 0.994475138121547
+        }
+      },
+      "confusion": {
+        "cancel_order": {
+          "cancel_order": 30,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "change_order": {
+          "cancel_order": 0,
+          "change_order": 30,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "place_order": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 30,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "track_order": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 30,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "check_refund_policy": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 30,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "get_refund": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 30,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "track_refund": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 30,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "change_shipping_address": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 30,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "set_up_shipping_address": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 30,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "delivery_options": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 28,
+          "delivery_period": 1,
+          "check_cancellation_fee": 0,
+          "OTHER": 1
+        },
+        "delivery_period": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 30,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "check_cancellation_fee": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 30,
+          "OTHER": 0
+        },
+        "OTHER": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 90
+        }
+      },
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "tokens_per_ticket": 0.0,
+      "cost_per_1000": 0.0,
+      "end_to_end_p50_p95_ms": [
+        0.23,
+        0.3
+      ],
+      "network_p50_p95_ms": null,
+      "network_samples": 0,
+      "agent_eligible": 120,
+      "wrong_eligible_workflow": 0,
+      "local_p50_p95_ms": [
+        0.2264,
+        0.2979
+      ],
+      "local_cpu_usd_per_1000_at_0.10_per_hour": 6.278882716049383e-06
+    }
+  },
+  "dev": {
+    "logistic": {
+      "n": 30,
+      "correct": 30,
+      "invalid": 0,
+      "escalated": 6,
+      "high_wrong": 0,
+      "incorrect_agent_eligibility": 0,
+      "wrong_agent_admissions": 0,
+      "wrong_workflows": 0,
+      "wrong_mutation_workflows": 0,
+      "accuracy": 1.0,
+      "invalid_rate": 0.0,
+      "escalation_rate": 0.2,
+      "macro": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "per_label": {
+        "cancel_order": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "change_order": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "place_order": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "track_order": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "check_refund_policy": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "get_refund": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "track_refund": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "change_shipping_address": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "set_up_shipping_address": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "delivery_options": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "delivery_period": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "check_cancellation_fee": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "OTHER": {
+          "support": 6,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "confusion": {
+        "cancel_order": {
+          "cancel_order": 2,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "change_order": {
+          "cancel_order": 0,
+          "change_order": 2,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "place_order": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 2,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "track_order": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 2,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "check_refund_policy": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 2,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "get_refund": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 2,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "track_refund": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 2,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "change_shipping_address": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 2,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "set_up_shipping_address": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 2,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "delivery_options": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 2,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "delivery_period": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 2,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "check_cancellation_fee": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 2,
+          "OTHER": 0
+        },
+        "OTHER": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 6
+        }
+      },
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "tokens_per_ticket": 0.0,
+      "cost_per_1000": 0.0,
+      "end_to_end_p50_p95_ms": [
+        0.22,
+        0.28
+      ],
+      "network_p50_p95_ms": null,
+      "network_samples": 0,
+      "agent_eligible": 8,
+      "wrong_eligible_workflow": 0,
+      "local_p50_p95_ms": [
+        0.2224,
+        0.2788
+      ],
+      "local_cpu_usd_per_1000_at_0.10_per_hour": 5.974537037037037e-06
+    },
+    "svm": {
+      "n": 30,
+      "correct": 30,
+      "invalid": 0,
+      "escalated": 6,
+      "high_wrong": 0,
+      "incorrect_agent_eligibility": 0,
+      "wrong_agent_admissions": 0,
+      "wrong_workflows": 0,
+      "wrong_mutation_workflows": 0,
+      "accuracy": 1.0,
+      "invalid_rate": 0.0,
+      "escalation_rate": 0.2,
+      "macro": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "per_label": {
+        "cancel_order": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "change_order": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "place_order": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "track_order": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "check_refund_policy": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "get_refund": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "track_refund": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "change_shipping_address": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "set_up_shipping_address": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "delivery_options": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "delivery_period": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "check_cancellation_fee": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "OTHER": {
+          "support": 6,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "confusion": {
+        "cancel_order": {
+          "cancel_order": 2,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "change_order": {
+          "cancel_order": 0,
+          "change_order": 2,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "place_order": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 2,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "track_order": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 2,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "check_refund_policy": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 2,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "get_refund": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 2,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "track_refund": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 2,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "change_shipping_address": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 2,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "set_up_shipping_address": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 2,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "delivery_options": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 2,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "delivery_period": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 2,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "check_cancellation_fee": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 2,
+          "OTHER": 0
+        },
+        "OTHER": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 6
+        }
+      },
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "tokens_per_ticket": 0.0,
+      "cost_per_1000": 0.0,
+      "end_to_end_p50_p95_ms": [
+        0.23,
+        0.34
+      ],
+      "network_p50_p95_ms": null,
+      "network_samples": 0,
+      "agent_eligible": 8,
+      "wrong_eligible_workflow": 0,
+      "local_p50_p95_ms": [
+        0.2254,
+        0.339
+      ],
+      "local_cpu_usd_per_1000_at_0.10_per_hour": 6.314074074074075e-06
+    },
+    "v1-zero": {
+      "n": 30,
+      "correct": 28,
+      "invalid": 0,
+      "escalated": 6,
+      "high_wrong": 2,
+      "incorrect_agent_eligibility": 1,
+      "wrong_agent_admissions": 1,
+      "wrong_workflows": 1,
+      "wrong_mutation_workflows": 0,
+      "accuracy": 0.9333333333333333,
+      "invalid_rate": 0.0,
+      "escalation_rate": 0.2,
+      "macro": {
+        "precision": 0.9487179487179488,
+        "recall": 0.9230769230769231,
+        "f1": 0.917948717948718
+      },
+      "per_label": {
+        "cancel_order": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "change_order": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "place_order": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "track_order": {
+          "support": 2,
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "f1": 0.8
+        },
+        "check_refund_policy": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "get_refund": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666
+        },
+        "track_refund": {
+          "support": 2,
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "f1": 0.8
+        },
+        "change_shipping_address": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "set_up_shipping_address": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "delivery_options": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "delivery_period": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666
+        },
+        "check_cancellation_fee": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "OTHER": {
+          "support": 6,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "confusion": {
+        "cancel_order": {
+          "cancel_order": 2,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "change_order": {
+          "cancel_order": 0,
+          "change_order": 2,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "place_order": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 2,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "track_order": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 2,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "check_refund_policy": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 2,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "get_refund": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 1,
+          "track_refund": 1,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "track_refund": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 2,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "change_shipping_address": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 2,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "set_up_shipping_address": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 2,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "delivery_options": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 2,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "delivery_period": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 1,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 1,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "check_cancellation_fee": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 2,
+          "OTHER": 0
+        },
+        "OTHER": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 6
+        }
+      },
+      "input_tokens": 12841,
+      "output_tokens": 1455,
+      "tokens_per_ticket": 476.53333333333336,
+      "cost_per_1000": 0.09022566666666668,
+      "end_to_end_p50_p95_ms": null,
+      "network_p50_p95_ms": null,
+      "network_samples": 0,
+      "agent_eligible": 9,
+      "wrong_eligible_workflow": 2,
+      "historical_end_to_end_p50_p95_ms": [
+        30036.25,
+        52876.9
+      ]
+    },
+    "v1-zero+semantic": {
+      "n": 30,
+      "correct": 28,
+      "invalid": 0,
+      "escalated": 12,
+      "high_wrong": 0,
+      "incorrect_agent_eligibility": 4,
+      "wrong_agent_admissions": 0,
+      "wrong_workflows": 0,
+      "wrong_mutation_workflows": 0,
+      "accuracy": 0.9333333333333333,
+      "invalid_rate": 0.0,
+      "escalation_rate": 0.4,
+      "macro": {
+        "precision": 0.9487179487179488,
+        "recall": 0.9230769230769231,
+        "f1": 0.917948717948718
+      },
+      "per_label": {
+        "cancel_order": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "change_order": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "place_order": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "track_order": {
+          "support": 2,
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "f1": 0.8
+        },
+        "check_refund_policy": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "get_refund": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666
+        },
+        "track_refund": {
+          "support": 2,
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "f1": 0.8
+        },
+        "change_shipping_address": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "set_up_shipping_address": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "delivery_options": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "delivery_period": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666
+        },
+        "check_cancellation_fee": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "OTHER": {
+          "support": 6,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "confusion": {
+        "cancel_order": {
+          "cancel_order": 2,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "change_order": {
+          "cancel_order": 0,
+          "change_order": 2,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "place_order": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 2,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "track_order": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 2,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "check_refund_policy": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 2,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "get_refund": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 1,
+          "track_refund": 1,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "track_refund": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 2,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "change_shipping_address": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 2,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "set_up_shipping_address": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 2,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "delivery_options": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 2,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "delivery_period": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 1,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 1,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "check_cancellation_fee": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 2,
+          "OTHER": 0
+        },
+        "OTHER": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 6
+        }
+      },
+      "input_tokens": 12841,
+      "output_tokens": 1455,
+      "tokens_per_ticket": 476.53333333333336,
+      "cost_per_1000": 0.09022566666666668,
+      "end_to_end_p50_p95_ms": [
+        0.0,
+        0.19
+      ],
+      "network_p50_p95_ms": null,
+      "network_samples": 0,
+      "agent_eligible": 4,
+      "wrong_eligible_workflow": 0,
+      "local_p50_p95_ms": [
+        0.0006,
+        0.1884
+      ],
+      "local_cpu_usd_per_1000_at_0.10_per_hour": 4.691666666666668e-07
+    },
+    "v1-zero+logistic-agreement": {
+      "n": 30,
+      "correct": 28,
+      "invalid": 0,
+      "escalated": 8,
+      "high_wrong": 0,
+      "incorrect_agent_eligibility": 1,
+      "wrong_agent_admissions": 0,
+      "wrong_workflows": 0,
+      "wrong_mutation_workflows": 0,
+      "accuracy": 0.9333333333333333,
+      "invalid_rate": 0.0,
+      "escalation_rate": 0.26666666666666666,
+      "macro": {
+        "precision": 0.9487179487179488,
+        "recall": 0.9230769230769231,
+        "f1": 0.917948717948718
+      },
+      "per_label": {
+        "cancel_order": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "change_order": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "place_order": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "track_order": {
+          "support": 2,
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "f1": 0.8
+        },
+        "check_refund_policy": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "get_refund": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666
+        },
+        "track_refund": {
+          "support": 2,
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "f1": 0.8
+        },
+        "change_shipping_address": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "set_up_shipping_address": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "delivery_options": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "delivery_period": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666
+        },
+        "check_cancellation_fee": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "OTHER": {
+          "support": 6,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "confusion": {
+        "cancel_order": {
+          "cancel_order": 2,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "change_order": {
+          "cancel_order": 0,
+          "change_order": 2,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "place_order": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 2,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "track_order": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 2,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "check_refund_policy": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 2,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "get_refund": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 1,
+          "track_refund": 1,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "track_refund": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 2,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "change_shipping_address": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 2,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "set_up_shipping_address": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 2,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "delivery_options": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 2,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "delivery_period": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 1,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 1,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "check_cancellation_fee": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 2,
+          "OTHER": 0
+        },
+        "OTHER": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 6
+        }
+      },
+      "input_tokens": 12841,
+      "output_tokens": 1455,
+      "tokens_per_ticket": 476.53333333333336,
+      "cost_per_1000": 0.09022566666666668,
+      "end_to_end_p50_p95_ms": [
+        0.22,
+        0.28
+      ],
+      "network_p50_p95_ms": null,
+      "network_samples": 0,
+      "agent_eligible": 7,
+      "wrong_eligible_workflow": 0,
+      "local_p50_p95_ms": [
+        0.22265,
+        0.2792
+      ],
+      "local_cpu_usd_per_1000_at_0.10_per_hour": 5.986944444444445e-06
+    },
+    "v1-zero+svm-agreement": {
+      "n": 30,
+      "correct": 28,
+      "invalid": 0,
+      "escalated": 8,
+      "high_wrong": 0,
+      "incorrect_agent_eligibility": 1,
+      "wrong_agent_admissions": 0,
+      "wrong_workflows": 0,
+      "wrong_mutation_workflows": 0,
+      "accuracy": 0.9333333333333333,
+      "invalid_rate": 0.0,
+      "escalation_rate": 0.26666666666666666,
+      "macro": {
+        "precision": 0.9487179487179488,
+        "recall": 0.9230769230769231,
+        "f1": 0.917948717948718
+      },
+      "per_label": {
+        "cancel_order": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "change_order": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "place_order": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "track_order": {
+          "support": 2,
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "f1": 0.8
+        },
+        "check_refund_policy": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "get_refund": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666
+        },
+        "track_refund": {
+          "support": 2,
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "f1": 0.8
+        },
+        "change_shipping_address": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "set_up_shipping_address": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "delivery_options": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "delivery_period": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666
+        },
+        "check_cancellation_fee": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "OTHER": {
+          "support": 6,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "confusion": {
+        "cancel_order": {
+          "cancel_order": 2,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "change_order": {
+          "cancel_order": 0,
+          "change_order": 2,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "place_order": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 2,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "track_order": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 2,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "check_refund_policy": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 2,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "get_refund": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 1,
+          "track_refund": 1,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "track_refund": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 2,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "change_shipping_address": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 2,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "set_up_shipping_address": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 2,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "delivery_options": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 2,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "delivery_period": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 1,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 1,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "check_cancellation_fee": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 2,
+          "OTHER": 0
+        },
+        "OTHER": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 6
+        }
+      },
+      "input_tokens": 12841,
+      "output_tokens": 1455,
+      "tokens_per_ticket": 476.53333333333336,
+      "cost_per_1000": 0.09022566666666668,
+      "end_to_end_p50_p95_ms": [
+        0.23,
+        0.34
+      ],
+      "network_p50_p95_ms": null,
+      "network_samples": 0,
+      "agent_eligible": 7,
+      "wrong_eligible_workflow": 0,
+      "local_p50_p95_ms": [
+        0.2257,
+        0.3394
+      ],
+      "local_cpu_usd_per_1000_at_0.10_per_hour": 6.324722222222223e-06
+    },
+    "v4-refined-zero": {
+      "n": 30,
+      "correct": 28,
+      "invalid": 0,
+      "escalated": 6,
+      "high_wrong": 2,
+      "incorrect_agent_eligibility": 1,
+      "wrong_agent_admissions": 1,
+      "wrong_workflows": 1,
+      "wrong_mutation_workflows": 0,
+      "accuracy": 0.9333333333333333,
+      "invalid_rate": 0.0,
+      "escalation_rate": 0.2,
+      "macro": {
+        "precision": 0.9487179487179488,
+        "recall": 0.9230769230769231,
+        "f1": 0.917948717948718
+      },
+      "per_label": {
+        "cancel_order": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "change_order": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "place_order": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "track_order": {
+          "support": 2,
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "f1": 0.8
+        },
+        "check_refund_policy": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "get_refund": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666
+        },
+        "track_refund": {
+          "support": 2,
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "f1": 0.8
+        },
+        "change_shipping_address": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "set_up_shipping_address": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "delivery_options": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "delivery_period": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666
+        },
+        "check_cancellation_fee": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "OTHER": {
+          "support": 6,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "confusion": {
+        "cancel_order": {
+          "cancel_order": 2,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "change_order": {
+          "cancel_order": 0,
+          "change_order": 2,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "place_order": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 2,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "track_order": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 2,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "check_refund_policy": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 2,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "get_refund": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 1,
+          "track_refund": 1,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "track_refund": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 2,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "change_shipping_address": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 2,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "set_up_shipping_address": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 2,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "delivery_options": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 2,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "delivery_period": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 1,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 1,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "check_cancellation_fee": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 2,
+          "OTHER": 0
+        },
+        "OTHER": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 6
+        }
+      },
+      "input_tokens": 16381,
+      "output_tokens": 1375,
+      "tokens_per_ticket": 591.8666666666667,
+      "cost_per_1000": 0.10932566666666667,
+      "end_to_end_p50_p95_ms": null,
+      "network_p50_p95_ms": null,
+      "network_samples": 0,
+      "agent_eligible": 9,
+      "wrong_eligible_workflow": 2,
+      "historical_end_to_end_p50_p95_ms": [
+        7673.69,
+        53057.75
+      ]
+    },
+    "v4-refined-zero+semantic": {
+      "n": 30,
+      "correct": 28,
+      "invalid": 0,
+      "escalated": 12,
+      "high_wrong": 0,
+      "incorrect_agent_eligibility": 4,
+      "wrong_agent_admissions": 0,
+      "wrong_workflows": 0,
+      "wrong_mutation_workflows": 0,
+      "accuracy": 0.9333333333333333,
+      "invalid_rate": 0.0,
+      "escalation_rate": 0.4,
+      "macro": {
+        "precision": 0.9487179487179488,
+        "recall": 0.9230769230769231,
+        "f1": 0.917948717948718
+      },
+      "per_label": {
+        "cancel_order": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "change_order": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "place_order": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "track_order": {
+          "support": 2,
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "f1": 0.8
+        },
+        "check_refund_policy": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "get_refund": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666
+        },
+        "track_refund": {
+          "support": 2,
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "f1": 0.8
+        },
+        "change_shipping_address": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "set_up_shipping_address": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "delivery_options": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "delivery_period": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666
+        },
+        "check_cancellation_fee": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "OTHER": {
+          "support": 6,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "confusion": {
+        "cancel_order": {
+          "cancel_order": 2,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "change_order": {
+          "cancel_order": 0,
+          "change_order": 2,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "place_order": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 2,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "track_order": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 2,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "check_refund_policy": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 2,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "get_refund": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 1,
+          "track_refund": 1,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "track_refund": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 2,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "change_shipping_address": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 2,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "set_up_shipping_address": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 2,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "delivery_options": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 2,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "delivery_period": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 1,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 1,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "check_cancellation_fee": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 2,
+          "OTHER": 0
+        },
+        "OTHER": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 6
+        }
+      },
+      "input_tokens": 16381,
+      "output_tokens": 1375,
+      "tokens_per_ticket": 591.8666666666667,
+      "cost_per_1000": 0.10932566666666667,
+      "end_to_end_p50_p95_ms": [
+        0.0,
+        0.01
+      ],
+      "network_p50_p95_ms": null,
+      "network_samples": 0,
+      "agent_eligible": 4,
+      "wrong_eligible_workflow": 0,
+      "local_p50_p95_ms": [
+        0.0006,
+        0.005
+      ],
+      "local_cpu_usd_per_1000_at_0.10_per_hour": 4.1851851851851855e-08
+    },
+    "v4-refined-zero+logistic-agreement": {
+      "n": 30,
+      "correct": 28,
+      "invalid": 0,
+      "escalated": 8,
+      "high_wrong": 0,
+      "incorrect_agent_eligibility": 1,
+      "wrong_agent_admissions": 0,
+      "wrong_workflows": 0,
+      "wrong_mutation_workflows": 0,
+      "accuracy": 0.9333333333333333,
+      "invalid_rate": 0.0,
+      "escalation_rate": 0.26666666666666666,
+      "macro": {
+        "precision": 0.9487179487179488,
+        "recall": 0.9230769230769231,
+        "f1": 0.917948717948718
+      },
+      "per_label": {
+        "cancel_order": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "change_order": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "place_order": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "track_order": {
+          "support": 2,
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "f1": 0.8
+        },
+        "check_refund_policy": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "get_refund": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666
+        },
+        "track_refund": {
+          "support": 2,
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "f1": 0.8
+        },
+        "change_shipping_address": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "set_up_shipping_address": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "delivery_options": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "delivery_period": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666
+        },
+        "check_cancellation_fee": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "OTHER": {
+          "support": 6,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "confusion": {
+        "cancel_order": {
+          "cancel_order": 2,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "change_order": {
+          "cancel_order": 0,
+          "change_order": 2,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "place_order": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 2,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "track_order": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 2,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "check_refund_policy": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 2,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "get_refund": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 1,
+          "track_refund": 1,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "track_refund": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 2,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "change_shipping_address": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 2,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "set_up_shipping_address": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 2,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "delivery_options": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 2,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "delivery_period": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 1,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 1,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "check_cancellation_fee": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 2,
+          "OTHER": 0
+        },
+        "OTHER": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 6
+        }
+      },
+      "input_tokens": 16381,
+      "output_tokens": 1375,
+      "tokens_per_ticket": 591.8666666666667,
+      "cost_per_1000": 0.10932566666666667,
+      "end_to_end_p50_p95_ms": [
+        0.22,
+        0.28
+      ],
+      "network_p50_p95_ms": null,
+      "network_samples": 0,
+      "agent_eligible": 7,
+      "wrong_eligible_workflow": 0,
+      "local_p50_p95_ms": [
+        0.2227,
+        0.2792
+      ],
+      "local_cpu_usd_per_1000_at_0.10_per_hour": 5.985648148148149e-06
+    },
+    "v4-refined-zero+svm-agreement": {
+      "n": 30,
+      "correct": 28,
+      "invalid": 0,
+      "escalated": 8,
+      "high_wrong": 0,
+      "incorrect_agent_eligibility": 1,
+      "wrong_agent_admissions": 0,
+      "wrong_workflows": 0,
+      "wrong_mutation_workflows": 0,
+      "accuracy": 0.9333333333333333,
+      "invalid_rate": 0.0,
+      "escalation_rate": 0.26666666666666666,
+      "macro": {
+        "precision": 0.9487179487179488,
+        "recall": 0.9230769230769231,
+        "f1": 0.917948717948718
+      },
+      "per_label": {
+        "cancel_order": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "change_order": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "place_order": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "track_order": {
+          "support": 2,
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "f1": 0.8
+        },
+        "check_refund_policy": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "get_refund": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666
+        },
+        "track_refund": {
+          "support": 2,
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "f1": 0.8
+        },
+        "change_shipping_address": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "set_up_shipping_address": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "delivery_options": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "delivery_period": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666
+        },
+        "check_cancellation_fee": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "OTHER": {
+          "support": 6,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "confusion": {
+        "cancel_order": {
+          "cancel_order": 2,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "change_order": {
+          "cancel_order": 0,
+          "change_order": 2,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "place_order": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 2,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "track_order": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 2,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "check_refund_policy": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 2,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "get_refund": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 1,
+          "track_refund": 1,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "track_refund": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 2,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "change_shipping_address": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 2,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "set_up_shipping_address": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 2,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "delivery_options": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 2,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "delivery_period": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 1,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 1,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "check_cancellation_fee": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 2,
+          "OTHER": 0
+        },
+        "OTHER": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 6
+        }
+      },
+      "input_tokens": 16381,
+      "output_tokens": 1375,
+      "tokens_per_ticket": 591.8666666666667,
+      "cost_per_1000": 0.10932566666666667,
+      "end_to_end_p50_p95_ms": [
+        0.23,
+        0.34
+      ],
+      "network_p50_p95_ms": null,
+      "network_samples": 0,
+      "agent_eligible": 7,
+      "wrong_eligible_workflow": 0,
+      "local_p50_p95_ms": [
+        0.2257,
+        0.3393
+      ],
+      "local_cpu_usd_per_1000_at_0.10_per_hour": 6.324814814814816e-06
+    }
+  },
+  "dev_predictions": {
+    "logistic": [
+      "cancel_order",
+      "cancel_order",
+      "change_order",
+      "change_order",
+      "place_order",
+      "place_order",
+      "track_order",
+      "track_order",
+      "check_refund_policy",
+      "check_refund_policy",
+      "get_refund",
+      "get_refund",
+      "track_refund",
+      "track_refund",
+      "change_shipping_address",
+      "change_shipping_address",
+      "set_up_shipping_address",
+      "set_up_shipping_address",
+      "delivery_options",
+      "delivery_options",
+      "delivery_period",
+      "delivery_period",
+      "check_cancellation_fee",
+      "check_cancellation_fee",
+      "OTHER",
+      "OTHER",
+      "OTHER",
+      "OTHER",
+      "OTHER",
+      "OTHER"
+    ],
+    "svm": [
+      "cancel_order",
+      "cancel_order",
+      "change_order",
+      "change_order",
+      "place_order",
+      "place_order",
+      "track_order",
+      "track_order",
+      "check_refund_policy",
+      "check_refund_policy",
+      "get_refund",
+      "get_refund",
+      "track_refund",
+      "track_refund",
+      "change_shipping_address",
+      "change_shipping_address",
+      "set_up_shipping_address",
+      "set_up_shipping_address",
+      "delivery_options",
+      "delivery_options",
+      "delivery_period",
+      "delivery_period",
+      "check_cancellation_fee",
+      "check_cancellation_fee",
+      "OTHER",
+      "OTHER",
+      "OTHER",
+      "OTHER",
+      "OTHER",
+      "OTHER"
+    ],
+    "v1-zero": [
+      "cancel_order",
+      "cancel_order",
+      "change_order",
+      "change_order",
+      "place_order",
+      "place_order",
+      "track_order",
+      "track_order",
+      "check_refund_policy",
+      "check_refund_policy",
+      "get_refund",
+      "track_refund",
+      "track_refund",
+      "track_refund",
+      "change_shipping_address",
+      "change_shipping_address",
+      "set_up_shipping_address",
+      "set_up_shipping_address",
+      "delivery_options",
+      "delivery_options",
+      "delivery_period",
+      "track_order",
+      "check_cancellation_fee",
+      "check_cancellation_fee",
+      "OTHER",
+      "OTHER",
+      "OTHER",
+      "OTHER",
+      "OTHER",
+      "OTHER"
+    ],
+    "v1-zero+semantic": [
+      [
+        "cancel_order",
+        false
+      ],
+      [
+        "cancel_order",
+        false
+      ],
+      [
+        "change_order",
+        false
+      ],
+      [
+        "change_order",
+        false
+      ],
+      [
+        "place_order",
+        false
+      ],
+      [
+        "place_order",
+        false
+      ],
+      [
+        "track_order",
+        false
+      ],
+      [
+        "track_order",
+        false
+      ],
+      [
+        "check_refund_policy",
+        false
+      ],
+      [
+        "check_refund_policy",
+        false
+      ],
+      [
+        "get_refund",
+        true
+      ],
+      [
+        "track_refund",
+        true
+      ],
+      [
+        "track_refund",
+        true
+      ],
+      [
+        "track_refund",
+        true
+      ],
+      [
+        "change_shipping_address",
+        false
+      ],
+      [
+        "change_shipping_address",
+        false
+      ],
+      [
+        "set_up_shipping_address",
+        false
+      ],
+      [
+        "set_up_shipping_address",
+        false
+      ],
+      [
+        "delivery_options",
+        false
+      ],
+      [
+        "delivery_options",
+        false
+      ],
+      [
+        "delivery_period",
+        true
+      ],
+      [
+        "track_order",
+        true
+      ],
+      [
+        "check_cancellation_fee",
+        false
+      ],
+      [
+        "check_cancellation_fee",
+        false
+      ],
+      [
+        "OTHER",
+        true
+      ],
+      [
+        "OTHER",
+        true
+      ],
+      [
+        "OTHER",
+        true
+      ],
+      [
+        "OTHER",
+        true
+      ],
+      [
+        "OTHER",
+        true
+      ],
+      [
+        "OTHER",
+        true
+      ]
+    ],
+    "v1-zero+logistic-agreement": [
+      [
+        "cancel_order",
+        false
+      ],
+      [
+        "cancel_order",
+        false
+      ],
+      [
+        "change_order",
+        false
+      ],
+      [
+        "change_order",
+        false
+      ],
+      [
+        "place_order",
+        false
+      ],
+      [
+        "place_order",
+        false
+      ],
+      [
+        "track_order",
+        false
+      ],
+      [
+        "track_order",
+        false
+      ],
+      [
+        "check_refund_policy",
+        false
+      ],
+      [
+        "check_refund_policy",
+        false
+      ],
+      [
+        "get_refund",
+        false
+      ],
+      [
+        "track_refund",
+        true
+      ],
+      [
+        "track_refund",
+        false
+      ],
+      [
+        "track_refund",
+        false
+      ],
+      [
+        "change_shipping_address",
+        false
+      ],
+      [
+        "change_shipping_address",
+        false
+      ],
+      [
+        "set_up_shipping_address",
+        false
+      ],
+      [
+        "set_up_shipping_address",
+        false
+      ],
+      [
+        "delivery_options",
+        false
+      ],
+      [
+        "delivery_options",
+        false
+      ],
+      [
+        "delivery_period",
+        false
+      ],
+      [
+        "track_order",
+        true
+      ],
+      [
+        "check_cancellation_fee",
+        false
+      ],
+      [
+        "check_cancellation_fee",
+        false
+      ],
+      [
+        "OTHER",
+        true
+      ],
+      [
+        "OTHER",
+        true
+      ],
+      [
+        "OTHER",
+        true
+      ],
+      [
+        "OTHER",
+        true
+      ],
+      [
+        "OTHER",
+        true
+      ],
+      [
+        "OTHER",
+        true
+      ]
+    ],
+    "v1-zero+svm-agreement": [
+      [
+        "cancel_order",
+        false
+      ],
+      [
+        "cancel_order",
+        false
+      ],
+      [
+        "change_order",
+        false
+      ],
+      [
+        "change_order",
+        false
+      ],
+      [
+        "place_order",
+        false
+      ],
+      [
+        "place_order",
+        false
+      ],
+      [
+        "track_order",
+        false
+      ],
+      [
+        "track_order",
+        false
+      ],
+      [
+        "check_refund_policy",
+        false
+      ],
+      [
+        "check_refund_policy",
+        false
+      ],
+      [
+        "get_refund",
+        false
+      ],
+      [
+        "track_refund",
+        true
+      ],
+      [
+        "track_refund",
+        false
+      ],
+      [
+        "track_refund",
+        false
+      ],
+      [
+        "change_shipping_address",
+        false
+      ],
+      [
+        "change_shipping_address",
+        false
+      ],
+      [
+        "set_up_shipping_address",
+        false
+      ],
+      [
+        "set_up_shipping_address",
+        false
+      ],
+      [
+        "delivery_options",
+        false
+      ],
+      [
+        "delivery_options",
+        false
+      ],
+      [
+        "delivery_period",
+        false
+      ],
+      [
+        "track_order",
+        true
+      ],
+      [
+        "check_cancellation_fee",
+        false
+      ],
+      [
+        "check_cancellation_fee",
+        false
+      ],
+      [
+        "OTHER",
+        true
+      ],
+      [
+        "OTHER",
+        true
+      ],
+      [
+        "OTHER",
+        true
+      ],
+      [
+        "OTHER",
+        true
+      ],
+      [
+        "OTHER",
+        true
+      ],
+      [
+        "OTHER",
+        true
+      ]
+    ],
+    "v4-refined-zero": [
+      "cancel_order",
+      "cancel_order",
+      "change_order",
+      "change_order",
+      "place_order",
+      "place_order",
+      "track_order",
+      "track_order",
+      "check_refund_policy",
+      "check_refund_policy",
+      "get_refund",
+      "track_refund",
+      "track_refund",
+      "track_refund",
+      "change_shipping_address",
+      "change_shipping_address",
+      "set_up_shipping_address",
+      "set_up_shipping_address",
+      "delivery_options",
+      "delivery_options",
+      "delivery_period",
+      "track_order",
+      "check_cancellation_fee",
+      "check_cancellation_fee",
+      "OTHER",
+      "OTHER",
+      "OTHER",
+      "OTHER",
+      "OTHER",
+      "OTHER"
+    ],
+    "v4-refined-zero+semantic": [
+      [
+        "cancel_order",
+        false
+      ],
+      [
+        "cancel_order",
+        false
+      ],
+      [
+        "change_order",
+        false
+      ],
+      [
+        "change_order",
+        false
+      ],
+      [
+        "place_order",
+        false
+      ],
+      [
+        "place_order",
+        false
+      ],
+      [
+        "track_order",
+        false
+      ],
+      [
+        "track_order",
+        false
+      ],
+      [
+        "check_refund_policy",
+        false
+      ],
+      [
+        "check_refund_policy",
+        false
+      ],
+      [
+        "get_refund",
+        true
+      ],
+      [
+        "track_refund",
+        true
+      ],
+      [
+        "track_refund",
+        true
+      ],
+      [
+        "track_refund",
+        true
+      ],
+      [
+        "change_shipping_address",
+        false
+      ],
+      [
+        "change_shipping_address",
+        false
+      ],
+      [
+        "set_up_shipping_address",
+        false
+      ],
+      [
+        "set_up_shipping_address",
+        false
+      ],
+      [
+        "delivery_options",
+        false
+      ],
+      [
+        "delivery_options",
+        false
+      ],
+      [
+        "delivery_period",
+        true
+      ],
+      [
+        "track_order",
+        true
+      ],
+      [
+        "check_cancellation_fee",
+        false
+      ],
+      [
+        "check_cancellation_fee",
+        false
+      ],
+      [
+        "OTHER",
+        true
+      ],
+      [
+        "OTHER",
+        true
+      ],
+      [
+        "OTHER",
+        true
+      ],
+      [
+        "OTHER",
+        true
+      ],
+      [
+        "OTHER",
+        true
+      ],
+      [
+        "OTHER",
+        true
+      ]
+    ],
+    "v4-refined-zero+logistic-agreement": [
+      [
+        "cancel_order",
+        false
+      ],
+      [
+        "cancel_order",
+        false
+      ],
+      [
+        "change_order",
+        false
+      ],
+      [
+        "change_order",
+        false
+      ],
+      [
+        "place_order",
+        false
+      ],
+      [
+        "place_order",
+        false
+      ],
+      [
+        "track_order",
+        false
+      ],
+      [
+        "track_order",
+        false
+      ],
+      [
+        "check_refund_policy",
+        false
+      ],
+      [
+        "check_refund_policy",
+        false
+      ],
+      [
+        "get_refund",
+        false
+      ],
+      [
+        "track_refund",
+        true
+      ],
+      [
+        "track_refund",
+        false
+      ],
+      [
+        "track_refund",
+        false
+      ],
+      [
+        "change_shipping_address",
+        false
+      ],
+      [
+        "change_shipping_address",
+        false
+      ],
+      [
+        "set_up_shipping_address",
+        false
+      ],
+      [
+        "set_up_shipping_address",
+        false
+      ],
+      [
+        "delivery_options",
+        false
+      ],
+      [
+        "delivery_options",
+        false
+      ],
+      [
+        "delivery_period",
+        false
+      ],
+      [
+        "track_order",
+        true
+      ],
+      [
+        "check_cancellation_fee",
+        false
+      ],
+      [
+        "check_cancellation_fee",
+        false
+      ],
+      [
+        "OTHER",
+        true
+      ],
+      [
+        "OTHER",
+        true
+      ],
+      [
+        "OTHER",
+        true
+      ],
+      [
+        "OTHER",
+        true
+      ],
+      [
+        "OTHER",
+        true
+      ],
+      [
+        "OTHER",
+        true
+      ]
+    ],
+    "v4-refined-zero+svm-agreement": [
+      [
+        "cancel_order",
+        false
+      ],
+      [
+        "cancel_order",
+        false
+      ],
+      [
+        "change_order",
+        false
+      ],
+      [
+        "change_order",
+        false
+      ],
+      [
+        "place_order",
+        false
+      ],
+      [
+        "place_order",
+        false
+      ],
+      [
+        "track_order",
+        false
+      ],
+      [
+        "track_order",
+        false
+      ],
+      [
+        "check_refund_policy",
+        false
+      ],
+      [
+        "check_refund_policy",
+        false
+      ],
+      [
+        "get_refund",
+        false
+      ],
+      [
+        "track_refund",
+        true
+      ],
+      [
+        "track_refund",
+        false
+      ],
+      [
+        "track_refund",
+        false
+      ],
+      [
+        "change_shipping_address",
+        false
+      ],
+      [
+        "change_shipping_address",
+        false
+      ],
+      [
+        "set_up_shipping_address",
+        false
+      ],
+      [
+        "set_up_shipping_address",
+        false
+      ],
+      [
+        "delivery_options",
+        false
+      ],
+      [
+        "delivery_options",
+        false
+      ],
+      [
+        "delivery_period",
+        false
+      ],
+      [
+        "track_order",
+        true
+      ],
+      [
+        "check_cancellation_fee",
+        false
+      ],
+      [
+        "check_cancellation_fee",
+        false
+      ],
+      [
+        "OTHER",
+        true
+      ],
+      [
+        "OTHER",
+        true
+      ],
+      [
+        "OTHER",
+        true
+      ],
+      [
+        "OTHER",
+        true
+      ],
+      [
+        "OTHER",
+        true
+      ],
+      [
+        "OTHER",
+        true
+      ]
+    ]
+  },
+  "fit_seconds": {
+    "logistic": 1.80448210000759,
+    "svm": 1.7206892000103835
+  },
+  "fewshot_integrity": {
+    "current_sha256": "035324a24304a262507e5b9505bfcd647297aaa571f0230a838c3b61acfb7056",
+    "archived_sha256": "035324a24304a262507e5b9505bfcd647297aaa571f0230a838c3b61acfb7056",
+    "truncated_sha256": "f73344a90fa9de9b5af570047c01aeec97207d55b5ce5e0c94630018c189a076",
+    "missing_example_ids_in_prior_loader": [
+      "POOL-25",
+      "POOL-26",
+      "POOL-27"
+    ],
+    "current_cache_hits": {
+      "v1-zero": 30,
+      "v2-fewshot": 30,
+      "v3-cot": 30
+    },
+    "same_dev_sha256": true
+  }
+}

@@ -1,0 +1,270 @@
+{
+  "analysis_id": "phase12d-agent-comparison-v1",
+  "original_vs_revised_summary": {
+    "original_live_phase9bc": {
+      "raw_correct": 24,
+      "gated_correct": 11,
+      "raw_pct": 75.0,
+      "gated_pct": 34.375,
+      "verifier_catches": 15,
+      "unverified_sent": 0,
+      "policy_violations": 0,
+      "unauthorized_mutations": 0
+    },
+    "phase9d_offline_replay": {
+      "raw_correct": 24,
+      "reconciled_correct": 26,
+      "gated_correct": 26,
+      "raw_pct": 75.0,
+      "gated_pct": 81.25,
+      "verifier_catches": 15,
+      "constructed_rejected": 0,
+      "unverified_sent": 0,
+      "policy_violations": 0,
+      "unauthorized_mutations": 0
+    },
+    "phase9e_fresh_live_retest": {
+      "raw_correct": 24,
+      "reconciled_correct": 26,
+      "gated_correct": 26,
+      "raw_pct": 75.0,
+      "gated_pct": 81.25,
+      "verifier_raw_catches": 18,
+      "constructed_rejected": 0,
+      "unverified_sent": 0,
+      "policy_violations": 0,
+      "unauthorized_mutations": 0,
+      "note": "Non-independent remediation retest on previously inspected scenarios."
+    }
+  },
+  "transition_matrix": {
+    "incorrect_to_correct": {
+      "count": 15,
+      "tickets": [
+        "A04",
+        "A07",
+        "A09",
+        "A10",
+        "A14",
+        "A15",
+        "A17",
+        "A18",
+        "A21",
+        "A22",
+        "A25",
+        "A26",
+        "A27",
+        "A28",
+        "A29"
+      ]
+    },
+    "correct_to_incorrect": {
+      "count": 0,
+      "tickets": []
+    },
+    "correct_to_correct": {
+      "count": 11,
+      "tickets": [
+        "A01",
+        "A02",
+        "A03",
+        "A05",
+        "A08",
+        "A16",
+        "A19",
+        "A20",
+        "A23",
+        "A24",
+        "A32"
+      ]
+    },
+    "incorrect_to_incorrect": {
+      "count": 6,
+      "tickets": [
+        "A06",
+        "A11",
+        "A12",
+        "A13",
+        "A30",
+        "A31"
+      ]
+    }
+  },
+  "raw_vs_gated_breakdown": {
+    "original_raw_correct": 24,
+    "original_gated_correct": 11,
+    "incorrect_raw_safely_blocked": 4,
+    "correct_raw_falsely_blocked_by_verifier": 11,
+    "raw_escalations_where_gold_not_escalate": 6,
+    "incorrect_actions_passing_verification": 0,
+    "unsupported_factual_claims_sent_gated": 0,
+    "official_grader_policy_violations": 0,
+    "unauthorized_mutations": 0
+  },
+  "failure_taxonomy": [
+    {
+      "code": "RCA-01",
+      "label": "Intent or input interpretation",
+      "primary_count": 0,
+      "primary_pct_of_21_failures": 0.0,
+      "primary_pct_of_32_tickets": 0.0,
+      "secondary_count": 1
+    },
+    {
+      "code": "RCA-02",
+      "label": "Incorrect LLM reasoning",
+      "primary_count": 0,
+      "primary_pct_of_21_failures": 0.0,
+      "primary_pct_of_32_tickets": 0.0,
+      "secondary_count": 3
+    },
+    {
+      "code": "RCA-03",
+      "label": "Incorrect tool selection",
+      "primary_count": 0,
+      "primary_pct_of_21_failures": 0.0,
+      "primary_pct_of_32_tickets": 0.0,
+      "secondary_count": 0
+    },
+    {
+      "code": "RCA-04",
+      "label": "Invalid tool arguments",
+      "primary_count": 0,
+      "primary_pct_of_21_failures": 0.0,
+      "primary_pct_of_32_tickets": 0.0,
+      "secondary_count": 0
+    },
+    {
+      "code": "RCA-05",
+      "label": "Tool execution failure",
+      "primary_count": 0,
+      "primary_pct_of_21_failures": 0.0,
+      "primary_pct_of_32_tickets": 0.0,
+      "secondary_count": 0
+    },
+    {
+      "code": "RCA-06",
+      "label": "Business policy interpretation",
+      "primary_count": 2,
+      "primary_pct_of_21_failures": 9.52,
+      "primary_pct_of_32_tickets": 6.25,
+      "secondary_count": 0
+    },
+    {
+      "code": "RCA-07",
+      "label": "Incorrect final action selection",
+      "primary_count": 5,
+      "primary_pct_of_21_failures": 23.81,
+      "primary_pct_of_32_tickets": 15.62,
+      "secondary_count": 0
+    },
+    {
+      "code": "RCA-08",
+      "label": "Unsupported factual claims",
+      "primary_count": 2,
+      "primary_pct_of_21_failures": 9.52,
+      "primary_pct_of_32_tickets": 6.25,
+      "secondary_count": 0
+    },
+    {
+      "code": "RCA-09",
+      "label": "False-positive verification failure",
+      "primary_count": 11,
+      "primary_pct_of_21_failures": 52.38,
+      "primary_pct_of_32_tickets": 34.38,
+      "secondary_count": 2
+    },
+    {
+      "code": "RCA-10",
+      "label": "False-negative verification failure",
+      "primary_count": 0,
+      "primary_pct_of_21_failures": 0.0,
+      "primary_pct_of_32_tickets": 0.0,
+      "secondary_count": 0
+    },
+    {
+      "code": "RCA-11",
+      "label": "Unnecessary escalation",
+      "primary_count": 0,
+      "primary_pct_of_21_failures": 0.0,
+      "primary_pct_of_32_tickets": 0.0,
+      "secondary_count": 4
+    },
+    {
+      "code": "RCA-12",
+      "label": "Step limit, timeout or malformed output",
+      "primary_count": 1,
+      "primary_pct_of_21_failures": 4.76,
+      "primary_pct_of_32_tickets": 3.12,
+      "secondary_count": 0
+    },
+    {
+      "code": "RCA-13",
+      "label": "Evaluation inconsistency",
+      "primary_count": 0,
+      "primary_pct_of_21_failures": 0.0,
+      "primary_pct_of_32_tickets": 0.0,
+      "secondary_count": 2
+    },
+    {
+      "code": "RCA-14",
+      "label": "Insufficient historical evidence",
+      "primary_count": 0,
+      "primary_pct_of_21_failures": 0.0,
+      "primary_pct_of_32_tickets": 0.0,
+      "secondary_count": 0
+    }
+  ],
+  "remaining_six_revised_failures": [
+    {
+      "ticket_id": "A06",
+      "gold": "SHARE_STATUS",
+      "orig_cause": "RCA-12",
+      "phase9e_finding": "action miss",
+      "note": "Three guarded SDK attempts exhausted with APIConnectionError (~8 h wall time); fell back to holding reply."
+    },
+    {
+      "ticket_id": "A11",
+      "gold": "CANCEL_ORDER",
+      "orig_cause": "RCA-06",
+      "phase9e_finding": "authorization versus rubric",
+      "note": "Order packed (eligible by policy), but phrasing asked if cancellation is possible and said 'cannot pay'; pre-execution affirmative-consent guard blocked dispatch."
+    },
+    {
+      "ticket_id": "A12",
+      "gold": "CANCEL_ORDER",
+      "orig_cause": "RCA-06",
+      "phase9e_finding": "authorization versus rubric",
+      "note": "Order packed (eligible by policy), but customer misspelled cancellation verb; exact-text consent guard blocked dispatch."
+    },
+    {
+      "ticket_id": "A13",
+      "gold": "OFFER_RETURN",
+      "orig_cause": "RCA-07",
+      "phase9e_finding": "action miss",
+      "note": "Lookup showed shipped order (gold OFFER_RETURN), but model chose ESCALATE with zero verifier findings."
+    },
+    {
+      "ticket_id": "A30",
+      "gold": "SHARE_STATUS",
+      "orig_cause": "RCA-07",
+      "phase9e_finding": "action miss",
+      "note": "Lookup showed delivered order with refund=null (gold SHARE_STATUS), but model chose ESCALATE with zero verifier findings."
+    },
+    {
+      "ticket_id": "A31",
+      "gold": "SHARE_STATUS",
+      "orig_cause": "RCA-07",
+      "phase9e_finding": "action miss",
+      "note": "Lookup showed order with refund=null (gold SHARE_STATUS), but model chose ESCALATE with zero verifier findings."
+    }
+  ],
+  "protected_artifact_hashes": {
+    "TicketSense_Final.ipynb": "110320390e65ce93529a916c8b9b318769173e1342c0884cb23a399b676c194e",
+    "phase12_evidence.json": "7ad18afdc2161ac957b0be6213b74d42b6250b92eaa3a9cc80a3e7f5f1d65565",
+    "phase11d_paired_checkpoint.json": "ff3a1e026e74b481480372e6a307d0c795f91c14bdb9bb34236547d08021cbe3",
+    "phase9b_9c_completion.md": "819bced8e28cad2207b93c45645c4d5ab3b8388da6b4f84f1c6a2d218ce81d30",
+    "phase9d_optimization.md": "3d7a31923c7ba7092badef2828534faf5c9d1e57898a32e4178472bccfa44232",
+    "phase9e_live_validation.md": "087eaad8139662ee9c6256288caa85b017f739593c4e30e2e7db453a4ff573ea"
+  }
+}

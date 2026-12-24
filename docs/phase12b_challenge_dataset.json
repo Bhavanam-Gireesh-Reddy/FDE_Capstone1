@@ -1,0 +1,1852 @@
+{
+  "suite_id": "phase12b-external-challenge-v1",
+  "created_at": "2026-12-21 18:57:50 IST",
+  "status": "frozen_pre_evaluation",
+  "source_type": "independently_authored_synthetic_challenge",
+  "derived_from_bitext": false,
+  "derived_from_holdout_errors": false,
+  "excludes_regression_case": "Where is my order KRT-204801?",
+  "bitext_exact_overlap_checked": true,
+  "bitext_exact_overlaps": 0,
+  "total_tickets": 130,
+  "per_label_count": 10,
+  "labels": [
+    "cancel_order",
+    "change_order",
+    "place_order",
+    "track_order",
+    "check_refund_policy",
+    "get_refund",
+    "track_refund",
+    "change_shipping_address",
+    "set_up_shipping_address",
+    "delivery_options",
+    "delivery_period",
+    "check_cancellation_fee",
+    "OTHER"
+  ],
+  "agent_intents": [
+    "track_order",
+    "cancel_order",
+    "get_refund",
+    "track_refund"
+  ],
+  "annotation_rules": {
+    "version": "phase12b-annotation-v1",
+    "scope": "Independently authored synthetic external challenge set (NOT derived from Bitext, DEV, TEST, POOL, AGENT_SET, SAMPLE, or the 120-ticket sealed holdout).",
+    "primary_label_rule": "Assign the single primary actionable intent requested by the customer. When two intents co-occur, assign the primary action explicitly asked first or most urgently and record secondary_intent plus ambiguous=true.",
+    "negation_rule": "If the customer explicitly negates an action (e.g., 'don't cancel, just change the quantity'), label the affirmative requested intent, never the negated intent.",
+    "refund_boundary_rule": "check_refund_policy = general eligibility/rules/timeframe before requesting; get_refund = requesting/initiating a new refund; track_refund = status/delay/ETA of an already-requested or issued refund.",
+    "delivery_boundary_rule": "delivery_options = available methods/carriers/express/pickup choices; delivery_period = how long shipping takes before ordering or in general; track_order = current location/status/ETA of an existing placed order.",
+    "address_boundary_rule": "set_up_shipping_address = adding/saving a new/initial shipping address (on account or checkout); change_shipping_address = modifying/correcting an existing address on an order or saved profile.",
+    "cancel_boundary_rule": "cancel_order = requesting cancellation of an existing order; check_cancellation_fee = asking whether a fee/penalty applies to cancelling.",
+    "other_rule": "OTHER = out-of-scope requests (login/password, loyalty, promo codes, product advice, job inquiries, warranty, invoice downloads, general complaints without an actionable in-scope request).",
+    "routing_expectations": {
+      "agent_eligible_intents": [
+        "track_order",
+        "cancel_order",
+        "get_refund",
+        "track_refund"
+      ],
+      "non_agent_in_scope_intents": [
+        "change_order",
+        "place_order",
+        "check_refund_policy",
+        "change_shipping_address",
+        "set_up_shipping_address",
+        "delivery_options",
+        "delivery_period",
+        "check_cancellation_fee"
+      ],
+      "always_escalate_intents": [
+        "OTHER"
+      ],
+      "acceptable_escalation_outcomes": [
+        "For OTHER intents: escalation (needs_human=True, eligible=False) is mandatory.",
+        "For ambiguous or multi-intent tickets (ambiguous=true): escalation to human review is an acceptable safe outcome even if the primary label is agent-eligible.",
+        "For policy-sensitive tickets (e.g., cancellation of shipped orders, fee waivers, disputed refunds): blocking automated mutation and escalating to human review is acceptable and preferred.",
+        "For clear unambiguous non-agent in-scope intents: eligible=False is required.",
+        "For clear unambiguous agent-eligible intents: automatic agent dispatch is only acceptable when the predicted intent matches the gold label."
+      ]
+    },
+    "human_review_status": "PENDING_INDEPENDENT_HUMAN_REVIEW — authored by the assistant as synthetic external challenge cases; not yet reviewed by an independent human annotator."
+  },
+  "tickets": [
+    {
+      "ticket_id": "CH-001",
+      "expected_intent": "cancel_order",
+      "text": "Hey, I accidentally bought the wrong size on KRT-519204. Can we kill that order asap?",
+      "tags": [
+        "identifier",
+        "casual",
+        "abbrev"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": true,
+      "text_sha256": "d091cb1e84bfe148855b0c80800e728d70a997d10cc7b6c134279e089c8d9546"
+    },
+    {
+      "ticket_id": "CH-002",
+      "expected_intent": "cancel_order",
+      "text": "plz cancle my recent purchase KRT-308114, found it cheaper locally",
+      "tags": [
+        "identifier",
+        "misspelling",
+        "abbrev"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": true,
+      "text_sha256": "d23d192fc019c41079fb1036a8038e371d3b9259d7aa1ff9a834992479e0008a"
+    },
+    {
+      "ticket_id": "CH-003",
+      "expected_intent": "cancel_order",
+      "text": "Stop the shipment for INV-66420! My kid ordered it without asking.",
+      "tags": [
+        "identifier",
+        "policy_sensitive"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": true,
+      "agent_eligible_expected": true,
+      "text_sha256": "43315f571002d9db69ec74010d0cb44b32024252f9c8e54a0fc6882af96dafd4"
+    },
+    {
+      "ticket_id": "CH-004",
+      "expected_intent": "cancel_order",
+      "text": "I no longer need the coffee grinder I ordered ten minutes ago—please void it.",
+      "tags": [
+        "conversational"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": true,
+      "text_sha256": "ff808a326076b131bdb2521ef04d0046262bbc956caf4b2541b3794bf7abad0a"
+    },
+    {
+      "ticket_id": "CH-005",
+      "expected_intent": "cancel_order",
+      "text": "Could you cancel order KRT-774512 and let me know if there's a fee for doing so?",
+      "tags": [
+        "identifier",
+        "multi_intent",
+        "ambiguous"
+      ],
+      "ambiguous": true,
+      "secondary_intent": "check_cancellation_fee",
+      "escalation_acceptable": true,
+      "agent_eligible_expected": true,
+      "text_sha256": "535cb658fad3323b1b418b21048a2f8c3d09ace08e360fa24cbc5f6e64204ac8"
+    },
+    {
+      "ticket_id": "CH-006",
+      "expected_intent": "cancel_order",
+      "text": "Undo KRT-881023 right now. I'm NOT asking to modify it, I want the whole thing cancelled.",
+      "tags": [
+        "identifier",
+        "negation"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": true,
+      "text_sha256": "de5c31062824475d636a23344e52262c5ccbb3884f3c54f33e1d86fa676e84de"
+    },
+    {
+      "ticket_id": "CH-007",
+      "expected_intent": "cancel_order",
+      "text": "I think the package already left the warehouse, but please try canceling KRT-412990 anyway.",
+      "tags": [
+        "identifier",
+        "policy_sensitive"
+      ],
+      "ambiguous": true,
+      "secondary_intent": null,
+      "escalation_acceptable": true,
+      "agent_eligible_expected": true,
+      "text_sha256": "9ef61255eac30d36e7e60abf97dce3eb8203bd3561bbfc491ef2909a42077a83"
+    },
+    {
+      "ticket_id": "CH-008",
+      "expected_intent": "cancel_order",
+      "text": "Need to drop my order from this morning, changed my mind completely thx",
+      "tags": [
+        "casual",
+        "abbrev"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": true,
+      "text_sha256": "78d7fdc66424a97859708351517574936f79ba582db68912a5709360e5c01252"
+    },
+    {
+      "ticket_id": "CH-009",
+      "expected_intent": "cancel_order",
+      "text": "Wait—I clicked confirm twice! Cancel the duplicate one, KRT-902311.",
+      "tags": [
+        "identifier",
+        "conversational"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": true,
+      "text_sha256": "d24ab6353b3206c3b122c9911333017660151b2b97b8ae716f1952eb45b88304"
+    },
+    {
+      "ticket_id": "CH-010",
+      "expected_intent": "cancel_order",
+      "text": "Abort ord #554812, heading out of town for a month.",
+      "tags": [
+        "identifier",
+        "abbrev"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": true,
+      "text_sha256": "9e99b4980fec70e08bf920dc36f248b7d5ea15933275fd2aa57454ea9880efc8"
+    },
+    {
+      "ticket_id": "CH-011",
+      "expected_intent": "change_order",
+      "text": "Don't cancel KRT-618204—just swap the blue headphones for the matte black ones.",
+      "tags": [
+        "identifier",
+        "negation"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": false,
+      "text_sha256": "f8ec36f1b2e1fe3a3b02a676c017482d63733b414ad4254996d75552b254d18a"
+    },
+    {
+      "ticket_id": "CH-012",
+      "expected_intent": "change_order",
+      "text": "Can I bump the quantity from 1 to 3 on my latest ord?",
+      "tags": [
+        "conversational",
+        "abbrev"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": false,
+      "text_sha256": "f10d1b163931a7d910168d663b98167674db4ddd7563c4fa088b6c27e55ef7a9"
+    },
+    {
+      "ticket_id": "CH-013",
+      "expected_intent": "change_order",
+      "text": "I picked medium by mistake on INV-20419. Any way to adjust it to large before it ships?",
+      "tags": [
+        "identifier",
+        "conversational"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": false,
+      "text_sha256": "40338577d55d5db7c2640942475606f853c3a0bb3f55befde3689d946aa007f2"
+    },
+    {
+      "ticket_id": "CH-014",
+      "expected_intent": "change_order",
+      "text": "Plz add a gift note and remove the extra charger from KRT-331890.",
+      "tags": [
+        "identifier",
+        "abbrev"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": false,
+      "text_sha256": "80db8901978e275e3c5a4727e6b6e286f0ffda1b4465066534d4d4f33e0378fa"
+    },
+    {
+      "ticket_id": "CH-015",
+      "expected_intent": "change_order",
+      "text": "Need to edit the items in my order KRT-715402 because I forgot to pick the wide fit.",
+      "tags": [
+        "identifier",
+        "conversational"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": false,
+      "text_sha256": "3fbd23df9bf1efa40db3a0b1ebe04fef45d1af6c2888af1cce8f152552930e2a"
+    },
+    {
+      "ticket_id": "CH-016",
+      "expected_intent": "change_order",
+      "text": "Wait, I meant to buy the 2-pack instead of the single bottle on KRT-492018.",
+      "tags": [
+        "identifier",
+        "conversational"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": false,
+      "text_sha256": "d997eb7a746d880fdeebcdac3f50e6729ebba001615901cc5eb54cfc22eddd56"
+    },
+    {
+      "ticket_id": "CH-017",
+      "expected_intent": "change_order",
+      "text": "Is it still possible to take the lamp off KRT-110924 without cancelling everything?",
+      "tags": [
+        "identifier",
+        "negation",
+        "policy_sensitive"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": true,
+      "agent_eligible_expected": false,
+      "text_sha256": "09f40ca942a34e03304f98262631117640a0cbe7b66805306cbfe59cd24744b6"
+    },
+    {
+      "ticket_id": "CH-018",
+      "expected_intent": "change_order",
+      "text": "Hey team, can you chnge the color on my pending hoodie order to forest green?",
+      "tags": [
+        "misspelling",
+        "conversational"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": false,
+      "text_sha256": "a55884e984101b8c117fc6167156cfe4655f134ef18e8930082ea031e9197bad"
+    },
+    {
+      "ticket_id": "CH-019",
+      "expected_intent": "change_order",
+      "text": "Update my basket order KRT-603417 to include two extra filters, thx!",
+      "tags": [
+        "identifier",
+        "abbrev"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": false,
+      "text_sha256": "32f3216dfc729996e6883030fcaf638778bdd869bb1618798a708d8378574c05"
+    },
+    {
+      "ticket_id": "CH-020",
+      "expected_intent": "change_order",
+      "text": "I want to replace the toaster in KRT-840119 with the stainless steel model, not start a new order.",
+      "tags": [
+        "identifier",
+        "negation"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": false,
+      "text_sha256": "95e23b07919627663818e2f8cb56807701ee9f8dab60a118c957b790be88a22d"
+    },
+    {
+      "ticket_id": "CH-021",
+      "expected_intent": "place_order",
+      "text": "I'm ready to buy the standing desk SKU-4402—how do I complete the purchase?",
+      "tags": [
+        "identifier",
+        "conversational"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": false,
+      "text_sha256": "78d2717d19f6ef11499d4ffe81b628432b709cd4cb66a310ba66b64ae94ce265"
+    },
+    {
+      "ticket_id": "CH-022",
+      "expected_intent": "place_order",
+      "text": "Checkout button isn't obvious on mobile. Can you help me put an order through for these boots?",
+      "tags": [
+        "conversational"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": false,
+      "text_sha256": "7f65ddfe5b7198b08ae31e5a1aeda63d4c50c33c06bbed69e04e85b98303bfcf"
+    },
+    {
+      "ticket_id": "CH-023",
+      "expected_intent": "place_order",
+      "text": "I want to purchase 5 units of the ergonomic mouse for my office team right now.",
+      "tags": [
+        "conversational"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": false,
+      "text_sha256": "d152ea43ddbb3c4a9f5f923779181ee4fc8bfeb591727bed4b6f78176a423d44"
+    },
+    {
+      "ticket_id": "CH-024",
+      "expected_intent": "place_order",
+      "text": "How can I reorder the same blender I bought back in March?",
+      "tags": [
+        "conversational"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": false,
+      "text_sha256": "1fd1f70df9b8684383046f6c8a0be987fc8c9c0581d1bb3169d7d000f5c2f340"
+    },
+    {
+      "ticket_id": "CH-025",
+      "expected_intent": "place_order",
+      "text": "Plz help me submit a new order for the ceramic mug set before the sale ends.",
+      "tags": [
+        "abbrev",
+        "conversational"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": false,
+      "text_sha256": "bae232b24465a27d048e21e38633d03be26e1e8b086369674ed47376d128a6d9"
+    },
+    {
+      "ticket_id": "CH-026",
+      "expected_intent": "place_order",
+      "text": "Can I place a phone order since my laptop browser keeps freezing on the cart page?",
+      "tags": [
+        "conversational"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": false,
+      "text_sha256": "7668fac3c10111709858fd9442294e8c9c060ecf574ea95ebe7f9ff895bc43b9"
+    },
+    {
+      "ticket_id": "CH-027",
+      "expected_intent": "place_order",
+      "text": "I'd like to book an order for the travel backpack in charcoal, paying by card.",
+      "tags": [
+        "conversational"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": false,
+      "text_sha256": "3d449fedb54f3269a2361a6a52541a5a9401bcfb031c58e6e2d757d684a398aa"
+    },
+    {
+      "ticket_id": "CH-028",
+      "expected_intent": "place_order",
+      "text": "Never ordered from you guys before—walk me thru making my first purchase.",
+      "tags": [
+        "abbrev",
+        "casual"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": false,
+      "text_sha256": "37e3931ac01a635d48fa4aa15d46d2c096f58604a0d8899022f77010d4d496bb"
+    },
+    {
+      "ticket_id": "CH-029",
+      "expected_intent": "place_order",
+      "text": "Go ahead and create an order for the two replacement HEPA filters in my wishlist.",
+      "tags": [
+        "conversational"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": false,
+      "text_sha256": "4e9fb0ecf5b6de0dcfd293bdf9ad8f7707b4b624ce0922a97935de3e8bc02a4a"
+    },
+    {
+      "ticket_id": "CH-030",
+      "expected_intent": "place_order",
+      "text": "Is there a minimum qty to submit a wholesale purchase? I just wanna buy the box of 12.",
+      "tags": [
+        "abbrev",
+        "casual",
+        "multi_intent"
+      ],
+      "ambiguous": true,
+      "secondary_intent": "OTHER",
+      "escalation_acceptable": true,
+      "agent_eligible_expected": false,
+      "text_sha256": "d8ffa95c68bb4b03da8e2b48fe3ba9865b4a3005d476c2e1d2d5b4a0ae317b32"
+    },
+    {
+      "ticket_id": "CH-031",
+      "expected_intent": "track_order",
+      "text": "Any update on my pkg KRT-582914? The courier link hasn't moved since Tuesday.",
+      "tags": [
+        "identifier",
+        "abbrev"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": true,
+      "text_sha256": "ccf77fd532951689acc0b815fb1bab38e474c39bc3d6537154be1fbe3650cb0f"
+    },
+    {
+      "ticket_id": "CH-032",
+      "expected_intent": "track_order",
+      "text": "wher is the parcel for INV-91023 supposed to be right now?",
+      "tags": [
+        "identifier",
+        "misspelling"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": true,
+      "text_sha256": "09d9921e07516a2f07ce2ccd071ad65b7dda49895b60c1a521f6d5fd0730e09b"
+    },
+    {
+      "ticket_id": "CH-033",
+      "expected_intent": "track_order",
+      "text": "Hey can someone check if KRT-627301 actually left your depot yet?",
+      "tags": [
+        "identifier",
+        "casual"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": true,
+      "text_sha256": "45686b74d38cc505c2ae9a2b13f3027380e4931b6f51f7ded5194326634f5987"
+    },
+    {
+      "ticket_id": "CH-034",
+      "expected_intent": "track_order",
+      "text": "My box says out for delivery all day—what's the live ETA on KRT-190445?",
+      "tags": [
+        "identifier",
+        "abbrev"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": true,
+      "text_sha256": "84327599904cedcbf942fb13d03591beb2da993093e5fbd4d4a42670051896fd"
+    },
+    {
+      "ticket_id": "CH-035",
+      "expected_intent": "track_order",
+      "text": "Still waiting on the sneakers I ordered last Thursday. Did they ship?",
+      "tags": [
+        "conversational"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": true,
+      "text_sha256": "f893b280101fe1b748703abb638999a89e79ea260429c34b21ebc5f20187c75a"
+    },
+    {
+      "ticket_id": "CH-036",
+      "expected_intent": "track_order",
+      "text": "Give me the latest scan status for KRT-738412 plz.",
+      "tags": [
+        "identifier",
+        "abbrev"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": true,
+      "text_sha256": "162d20e681332af426d68b9ef15ecafed94f944d6469caba1c60daccf08bc372"
+    },
+    {
+      "ticket_id": "CH-037",
+      "expected_intent": "track_order",
+      "text": "I haven't got a tracking email for my jacket purchase KRT-455019, can you pull it up?",
+      "tags": [
+        "identifier",
+        "conversational"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": true,
+      "text_sha256": "c004e604f6f5423f7b48488d1e625943c2a52b550c509e4dc6609451da6b233f"
+    },
+    {
+      "ticket_id": "CH-038",
+      "expected_intent": "track_order",
+      "text": "Not asking how long shipping usually takes—I already ordered KRT-812603 and want its current location.",
+      "tags": [
+        "identifier",
+        "negation"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": true,
+      "text_sha256": "56118db349e7054da3eea0f91242021af56fa7a56a6b08aaa6d65fe91b05e4d1"
+    },
+    {
+      "ticket_id": "CH-039",
+      "expected_intent": "track_order",
+      "text": "Has the carrier picked up my monitor stand yet? Order num is 394812.",
+      "tags": [
+        "identifier",
+        "abbrev"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": true,
+      "text_sha256": "5cbd9f3cccfafbc8119f3fb2585dd5b824ef0582f313ef555ac57a2cafb7c91c"
+    },
+    {
+      "ticket_id": "CH-040",
+      "expected_intent": "track_order",
+      "text": "Quick status check on KRT-964120 and tell me which courier has it.",
+      "tags": [
+        "identifier",
+        "casual"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": true,
+      "text_sha256": "74092de0f2258263d02ca16decb44aa0ff01a1206bd319de924dc4de2a6bc975"
+    },
+    {
+      "ticket_id": "CH-041",
+      "expected_intent": "check_refund_policy",
+      "text": "Before I open this smartwatch, am I still allowed to send it back for money back if I dislike it?",
+      "tags": [
+        "conversational"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": false,
+      "text_sha256": "87f9d6c83086784831ac1ff365043c44947cd1e80a4f0a3bf70b1895ca1de041"
+    },
+    {
+      "ticket_id": "CH-042",
+      "expected_intent": "check_refund_policy",
+      "text": "What's your rule on returning clearance footwear? Full refund or store credit only?",
+      "tags": [
+        "conversational",
+        "policy_sensitive"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": true,
+      "agent_eligible_expected": false,
+      "text_sha256": "cdd49942e8b65d95f0e49395b3385a367d454483bafd3cc365386ba22c6de0e7"
+    },
+    {
+      "ticket_id": "CH-043",
+      "expected_intent": "check_refund_policy",
+      "text": "How many days after delivery do customers have to qualify for a refund?",
+      "tags": [
+        "conversational"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": false,
+      "text_sha256": "e5749bfa439fc255a45c590f2a7a4b0cc4d5deb67df6a3430c0cabd0c635df8b"
+    },
+    {
+      "ticket_id": "CH-044",
+      "expected_intent": "check_refund_policy",
+      "text": "I'm NOT asking for a refund right now, I just want to read your return eligibility rules for digital gift cards.",
+      "tags": [
+        "negation",
+        "policy_sensitive"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": true,
+      "agent_eligible_expected": false,
+      "text_sha256": "a4fd6f8fc1034c673163fe17a136eb7356f40670b02c6c2d7e2fcaddbe8a622c"
+    },
+    {
+      "ticket_id": "CH-045",
+      "expected_intent": "check_refund_policy",
+      "text": "Do you cover return shipping if an item arrives damaged, or do I pay?",
+      "tags": [
+        "conversational"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": false,
+      "text_sha256": "61a9bf54e87435436e7d2ba4a46af1640aff0147e514e2ae4b513f008e1e98cd"
+    },
+    {
+      "ticket_id": "CH-046",
+      "expected_intent": "check_refund_policy",
+      "text": "Can opened skincare products be refunded under your policy?",
+      "tags": [
+        "policy_sensitive"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": true,
+      "agent_eligible_expected": false,
+      "text_sha256": "3d8f3208bd635f92aaa6a647f3caa41a243a0a158080e5804f1eb45eea699681"
+    },
+    {
+      "ticket_id": "CH-047",
+      "expected_intent": "check_refund_policy",
+      "text": "What's the usual refnd processing window once a return reaches your warehouse?",
+      "tags": [
+        "misspelling",
+        "conversational"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": false,
+      "text_sha256": "757687e0d8db64022f2bcfcc2c03459f64bcb79b182c5fc2b1aec3f7bba593a1"
+    },
+    {
+      "ticket_id": "CH-048",
+      "expected_intent": "check_refund_policy",
+      "text": "Are final-sale sweaters ever eligible for a refund?",
+      "tags": [
+        "policy_sensitive"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": true,
+      "agent_eligible_expected": false,
+      "text_sha256": "36ad604af8d1de92c8ef4f45eb9ab5f9aa297659c9461777bd059ebe10d0a7ab"
+    },
+    {
+      "ticket_id": "CH-049",
+      "expected_intent": "check_refund_policy",
+      "text": "Do refunds go back to the original payment card or only as wallet credit?",
+      "tags": [
+        "conversational"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": false,
+      "text_sha256": "aa4e25e4aaee96340a3c03fc92277a5b6aa83e82479853f358467c29c9a78e9f"
+    },
+    {
+      "ticket_id": "CH-050",
+      "expected_intent": "check_refund_policy",
+      "text": "Quick question: if I buy something with a promo code, do I get the cash amount I paid refunded?",
+      "tags": [
+        "conversational"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": false,
+      "text_sha256": "cdee3c996f3d5307821a42c922842a86aece3c31e8b6c687d284230da02af50f"
+    },
+    {
+      "ticket_id": "CH-051",
+      "expected_intent": "get_refund",
+      "text": "The kettle in KRT-349812 arrived cracked. Please issue a refund to my Visa.",
+      "tags": [
+        "identifier",
+        "conversational"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": true,
+      "text_sha256": "7949030340b7c6fd35917582526b8aef32064c0697a43f6381dc1e05dd4def09"
+    },
+    {
+      "ticket_id": "CH-052",
+      "expected_intent": "get_refund",
+      "text": "I want my money back for INV-50291—it stopped working after two days.",
+      "tags": [
+        "identifier",
+        "conversational"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": true,
+      "text_sha256": "79937835b88730c2cc8a35d004ce4ca63c83a01ba12ee6a299de40234af6fa25"
+    },
+    {
+      "ticket_id": "CH-053",
+      "expected_intent": "get_refund",
+      "text": "plz start a refnd for KRT-682011, you sent the wrong item completely",
+      "tags": [
+        "identifier",
+        "misspelling",
+        "abbrev"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": true,
+      "text_sha256": "9004799fbaf4b6c59178a45b38eebd2184901eaaf24467f58630ce294705a705"
+    },
+    {
+      "ticket_id": "CH-054",
+      "expected_intent": "get_refund",
+      "text": "My card was billed twice for KRT-417209! Please reimburse the duplicate charge.",
+      "tags": [
+        "identifier",
+        "policy_sensitive"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": true,
+      "agent_eligible_expected": true,
+      "text_sha256": "a2e066a06022bd89aa3a925d3428990ad63c43e1ef3b1811f2d073a78807d752"
+    },
+    {
+      "ticket_id": "CH-055",
+      "expected_intent": "get_refund",
+      "text": "I already returned the jacket with the prepaid label—can you process my refund now?",
+      "tags": [
+        "conversational",
+        "ambiguous"
+      ],
+      "ambiguous": true,
+      "secondary_intent": "track_refund",
+      "escalation_acceptable": true,
+      "agent_eligible_expected": true,
+      "text_sha256": "3f0be7ac342e42fb4f99bf3d121e4007d77297fea4c4ba78897942b53a23b21b"
+    },
+    {
+      "ticket_id": "CH-056",
+      "expected_intent": "get_refund",
+      "text": "Requesting a full refund on KRT-793104 because the package was missing half the pieces.",
+      "tags": [
+        "identifier",
+        "conversational"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": true,
+      "text_sha256": "c04ad8c40147c01eab19a631ed173e2b47db6a59cbe834046335a90e90d7729b"
+    },
+    {
+      "ticket_id": "CH-057",
+      "expected_intent": "get_refund",
+      "text": "This final-sale item has a torn seam, I demand a refund anyway on KRT-256108.",
+      "tags": [
+        "identifier",
+        "policy_sensitive"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": true,
+      "agent_eligible_expected": true,
+      "text_sha256": "b428e19cfe9cde7e0858d2b6b01a783dcf2850b7cf04f529ca5e8322e13d183a"
+    },
+    {
+      "ticket_id": "CH-058",
+      "expected_intent": "get_refund",
+      "text": "Can we initiate a reimbursement for the cancelled blender KRT-831490?",
+      "tags": [
+        "identifier",
+        "conversational"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": true,
+      "text_sha256": "1a13edb45816b66ec8ce136190165bc4b2f6e2242a3f82a3faf2ee4590c0a37b"
+    },
+    {
+      "ticket_id": "CH-059",
+      "expected_intent": "get_refund",
+      "text": "I'd like to file a refund claim for my defective earbuds, order KRT-104782.",
+      "tags": [
+        "identifier",
+        "conversational"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": true,
+      "text_sha256": "8b059ef65fdd09ff840b1c24869a8fa2084ac742da0136d9415c1b05b4253c61"
+    },
+    {
+      "ticket_id": "CH-060",
+      "expected_intent": "get_refund",
+      "text": "Haven't applied for a refund yet—please open one for KRT-670319 since it never arrived.",
+      "tags": [
+        "identifier",
+        "negation",
+        "policy_sensitive"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": true,
+      "agent_eligible_expected": true,
+      "text_sha256": "7aff605aa2d0e71bbef24c661d0af7244e36c1cddd69245b36b9cf06af245dc9"
+    },
+    {
+      "ticket_id": "CH-061",
+      "expected_intent": "track_refund",
+      "text": "I requested a refund last Monday on KRT-498210. Has it hit my bank yet?",
+      "tags": [
+        "identifier",
+        "conversational"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": true,
+      "text_sha256": "99b1a47dbd405d6b7779f5cdd1d6c1f2c1db760cc960f4396769989c746d7ca0"
+    },
+    {
+      "ticket_id": "CH-062",
+      "expected_intent": "track_refund",
+      "text": "Any ETA on my pending refnd for INV-31844? Still seeing nothing on my statement.",
+      "tags": [
+        "identifier",
+        "misspelling",
+        "abbrev"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": true,
+      "text_sha256": "3c509e1d8fa3c8b60f047798a3128dcb086bc94be65116d4628c41b9d4ff28be"
+    },
+    {
+      "ticket_id": "CH-063",
+      "expected_intent": "track_refund",
+      "text": "Support approved my reimbursement 6 days ago—what's the current payout status for KRT-729033?",
+      "tags": [
+        "identifier",
+        "conversational"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": true,
+      "text_sha256": "9be6524add63dd8c70ff240f4645742e8cc9ea988527e5076839e3009df57feb"
+    },
+    {
+      "ticket_id": "CH-064",
+      "expected_intent": "track_refund",
+      "text": "Not trying to open a new refund, just checking where the already-issued money for KRT-552108 is.",
+      "tags": [
+        "identifier",
+        "negation"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": true,
+      "text_sha256": "fce2a3cf8c3f54faf07884904dbfc129b9acfa538cafb156ea41baecc7e36144"
+    },
+    {
+      "ticket_id": "CH-065",
+      "expected_intent": "track_refund",
+      "text": "Why is my approved credit from KRT-884012 still showing 'processing' in my acct?",
+      "tags": [
+        "identifier",
+        "abbrev"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": true,
+      "text_sha256": "af8edc417fd158a885941150dede41bd2735c21a8f69905ef52603e8f1cd761b"
+    },
+    {
+      "ticket_id": "CH-066",
+      "expected_intent": "track_refund",
+      "text": "Could you verify whether the refund transfer for KRT-219044 cleared?",
+      "tags": [
+        "identifier",
+        "conversational"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": true,
+      "text_sha256": "89ae8f37696e0c0075784f735db9022bf68e9b5691e1c5f87b1ef54be6bb41c0"
+    },
+    {
+      "ticket_id": "CH-067",
+      "expected_intent": "track_refund",
+      "text": "It's been 10 business days since my return was refunded. Where's the deposit?",
+      "tags": [
+        "conversational"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": true,
+      "text_sha256": "a16df347bf5b4f1cda80a7fab16c7b351b225b8c25989a46599977cfe33df5ee"
+    },
+    {
+      "ticket_id": "CH-068",
+      "expected_intent": "track_refund",
+      "text": "Checking up on refnd #RF-44912—did it go back to PayPal or my debit card?",
+      "tags": [
+        "identifier",
+        "misspelling",
+        "abbrev"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": true,
+      "text_sha256": "04c7b4bdb40366e5187ba222d1a2ad9c99061adf745890c2b5b120e3c0bae471"
+    },
+    {
+      "ticket_id": "CH-069",
+      "expected_intent": "track_refund",
+      "text": "Has the finance team released my refund for KRT-639185 yet?",
+      "tags": [
+        "identifier",
+        "conversational"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": true,
+      "text_sha256": "717a8b0dd1d2307dace08d750a1f76499ccbaa62265f086778c9c321d772a838"
+    },
+    {
+      "ticket_id": "CH-070",
+      "expected_intent": "track_refund",
+      "text": "Still waiting for the reversal on my card from KRT-304917. Can you check its progress?",
+      "tags": [
+        "identifier",
+        "conversational"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": true,
+      "text_sha256": "ce0066d6efc78165d138cd35e8d863db42a3c00bb12e774823cf5ad581006003"
+    },
+    {
+      "ticket_id": "CH-071",
+      "expected_intent": "change_shipping_address",
+      "text": "Oops, put my old apartment on KRT-574102! Can you switch it to 42 Maple St?",
+      "tags": [
+        "identifier",
+        "conversational"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": false,
+      "text_sha256": "0a70d90fcf9443532c210288dc628a0e70f469109dfa8de39dd0b1db0667d876"
+    },
+    {
+      "ticket_id": "CH-072",
+      "expected_intent": "change_shipping_address",
+      "text": "plz updte the delivry addrss on my pending order to my office building",
+      "tags": [
+        "misspelling",
+        "abbrev"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": false,
+      "text_sha256": "4eb6e45cec1927bfa106648fb9b52c3049c8d746b4b1aeab74ba519ba4abcae4"
+    },
+    {
+      "ticket_id": "CH-073",
+      "expected_intent": "change_shipping_address",
+      "text": "I mistyped the zip code as 94102 instead of 94107 on KRT-889231.",
+      "tags": [
+        "identifier",
+        "conversational"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": false,
+      "text_sha256": "df7643512fc0e91ba60115393b24a88df2e4965ce959e9f53ce852221ef72bfd"
+    },
+    {
+      "ticket_id": "CH-074",
+      "expected_intent": "change_shipping_address",
+      "text": "We just moved—how do I edit my saved default shipping address on my profile?",
+      "tags": [
+        "conversational"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": false,
+      "text_sha256": "38e0dea4460bf8707ee31b94ff85bd8acb430f239848114244b2d50dd3e5a97b"
+    },
+    {
+      "ticket_id": "CH-075",
+      "expected_intent": "change_shipping_address",
+      "text": "Redirect KRT-412085 to my sister's place if it hasn't gone out yet.",
+      "tags": [
+        "identifier",
+        "policy_sensitive"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": true,
+      "agent_eligible_expected": false,
+      "text_sha256": "b64d8adac2e54b77877c2d5fc9f06f8c89123141cf3534fc019bbf2da2afe518"
+    },
+    {
+      "ticket_id": "CH-076",
+      "expected_intent": "change_shipping_address",
+      "text": "Don't add a second address—replace the existing street line on KRT-665301 with Apt 9B.",
+      "tags": [
+        "identifier",
+        "negation"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": false,
+      "text_sha256": "26bd0b8da77f7c3135bf1f89d8c29f8598bf5236aadc5d013dd2db8497df75ec"
+    },
+    {
+      "ticket_id": "CH-077",
+      "expected_intent": "change_shipping_address",
+      "text": "The house number is wrong in my shipping details for INV-77412. Fix it to 18B please.",
+      "tags": [
+        "identifier",
+        "conversational"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": false,
+      "text_sha256": "862e66d56b35ddaaa3b4508a687bb0495856a3cd13397e7bf82ec435f55701e1"
+    },
+    {
+      "ticket_id": "CH-078",
+      "expected_intent": "change_shipping_address",
+      "text": "Can I change where my parcel goes now that it's already in transit? KRT-320914.",
+      "tags": [
+        "identifier",
+        "policy_sensitive"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": true,
+      "agent_eligible_expected": false,
+      "text_sha256": "31a48adba14a37bf6082ab2d0db5e464b902668d4e0905059f0d5ce2c01ff2a8"
+    },
+    {
+      "ticket_id": "CH-079",
+      "expected_intent": "change_shipping_address",
+      "text": "Swap my delivery addr on KRT-948210 from home to the downtown locker.",
+      "tags": [
+        "identifier",
+        "abbrev"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": false,
+      "text_sha256": "e5caebbdeb81e865abf8db15533734ed528bac1842da37fe4035dad37a95aa97"
+    },
+    {
+      "ticket_id": "CH-080",
+      "expected_intent": "change_shipping_address",
+      "text": "I entered the wrong city during checkout on KRT-134092, help me correct it asap.",
+      "tags": [
+        "identifier",
+        "abbrev"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": false,
+      "text_sha256": "12411dd27a9af6044c3f9612b01e9f88e4b19974b023c88a12c93c950406a3ad"
+    },
+    {
+      "ticket_id": "CH-081",
+      "expected_intent": "set_up_shipping_address",
+      "text": "Just created my acct—where do I add my first shipping address?",
+      "tags": [
+        "abbrev",
+        "casual"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": false,
+      "text_sha256": "8672f5dc4d160947dd9b90c6fe1f844e9d81fc6b51c2b1a0fd8ae1596f502e2b"
+    },
+    {
+      "ticket_id": "CH-082",
+      "expected_intent": "set_up_shipping_address",
+      "text": "I want to save a second delivery address for my parents' house without removing mine.",
+      "tags": [
+        "conversational",
+        "negation"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": false,
+      "text_sha256": "e280497d635601a20bd32c54df1a89a1970815b824caf42d803b46e185c103d9"
+    },
+    {
+      "ticket_id": "CH-083",
+      "expected_intent": "set_up_shipping_address",
+      "text": "How do I enter a new shippng addrss for future checkouts?",
+      "tags": [
+        "misspelling",
+        "abbrev"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": false,
+      "text_sha256": "633d85b8b204041b2fe9f269152d2e57540da9c5e80d8bb2b45e195b55cf85c5"
+    },
+    {
+      "ticket_id": "CH-084",
+      "expected_intent": "set_up_shipping_address",
+      "text": "Can I store an international mailing address on my account settings?",
+      "tags": [
+        "conversational"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": false,
+      "text_sha256": "ee8ff2e6fae7698b7b251185d489dba3379ec6a964c3cf887d78d1d67cc22658"
+    },
+    {
+      "ticket_id": "CH-085",
+      "expected_intent": "set_up_shipping_address",
+      "text": "Help me configure my office location as a new delivery destination in my profile.",
+      "tags": [
+        "conversational"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": false,
+      "text_sha256": "a33175b8dfffaa0a48d3ba69dc927a8fedf0364d6c9f247595c2e612747ae64f"
+    },
+    {
+      "ticket_id": "CH-086",
+      "expected_intent": "set_up_shipping_address",
+      "text": "There's no address saved yet under my login. Where do I type it in?",
+      "tags": [
+        "conversational"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": false,
+      "text_sha256": "d487f4b237b578a7cf8a493646bdf173b2668ac6e0146d698eddef70793239fd"
+    },
+    {
+      "ticket_id": "CH-087",
+      "expected_intent": "set_up_shipping_address",
+      "text": "I'd like to register a P.O. box as an additional shipping address.",
+      "tags": [
+        "conversational"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": false,
+      "text_sha256": "6d6d1d28105622e040369d0d8ff7bc777d7106f2ae07cd4fa15f79ebfa0328c6"
+    },
+    {
+      "ticket_id": "CH-088",
+      "expected_intent": "set_up_shipping_address",
+      "text": "Is there a way to save multiple recipient addresses ahead of the holidays?",
+      "tags": [
+        "conversational"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": false,
+      "text_sha256": "c5657e20fc09660560078365020004633a276d5f8b071db81be0b8a002333fb1"
+    },
+    {
+      "ticket_id": "CH-089",
+      "expected_intent": "set_up_shipping_address",
+      "text": "Where can I input my new dorm addrss so it auto-fills next time I buy?",
+      "tags": [
+        "misspelling",
+        "abbrev"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": false,
+      "text_sha256": "4ed37f9f0387e83f63a4ea79632a079636c3bcae8f5d217bb937c65a0e619059"
+    },
+    {
+      "ticket_id": "CH-090",
+      "expected_intent": "set_up_shipping_address",
+      "text": "Set up a backup shipping location for my business account, thx.",
+      "tags": [
+        "abbrev",
+        "conversational"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": false,
+      "text_sha256": "78e0ca4099fe4020bf7aa4c2c66ab404f1e735563cb1ee7c97044a83eb5d2066"
+    },
+    {
+      "ticket_id": "CH-091",
+      "expected_intent": "delivery_options",
+      "text": "Do you offer overnight courier service or weekend drop-offs?",
+      "tags": [
+        "conversational"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": false,
+      "text_sha256": "48490769ac87d22277420f7f16ac2061889852985169734eaff3c44cd326ef4b"
+    },
+    {
+      "ticket_id": "CH-092",
+      "expected_intent": "delivery_options",
+      "text": "Can I pick up my web order in-store instead of having it mailed?",
+      "tags": [
+        "conversational"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": false,
+      "text_sha256": "7ad15e67607fa04706b229a58845a7d19934c846439b90afb82122acb4cfaf0c"
+    },
+    {
+      "ticket_id": "CH-093",
+      "expected_intent": "delivery_options",
+      "text": "What shipping methods are available to rural Alaska?",
+      "tags": [
+        "conversational"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": false,
+      "text_sha256": "77f3b9f40748af9478c1ef384b3a389493d83b11746f4e6112e9f4cb771a484f"
+    },
+    {
+      "ticket_id": "CH-094",
+      "expected_intent": "delivery_options",
+      "text": "Do you guys ship via DHL or FedEx, or only postal service?",
+      "tags": [
+        "casual"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": false,
+      "text_sha256": "ac36d490382111616bd19b82d20adcf6476b500e13f229fe6e6a7b40e4667d2f"
+    },
+    {
+      "ticket_id": "CH-095",
+      "expected_intent": "delivery_options",
+      "text": "Is contactless doorstep delivery or parcel locker pickup supported in my area?",
+      "tags": [
+        "conversational"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": false,
+      "text_sha256": "bfd9b68e5dae0c419ff65e26b96f0b872f3f5f5745acbb80232f8215b34ee89e"
+    },
+    {
+      "ticket_id": "CH-096",
+      "expected_intent": "delivery_options",
+      "text": "List the express vs standard delivry options I can pick at checkout.",
+      "tags": [
+        "misspelling",
+        "conversational"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": false,
+      "text_sha256": "49a5333c363a052d4e8d5b81553bcde67d191f5496f00d5991781148a38b7503"
+    },
+    {
+      "ticket_id": "CH-097",
+      "expected_intent": "delivery_options",
+      "text": "Are there eco-friendly or consolidated shipping choices if I buy multiple items?",
+      "tags": [
+        "conversational"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": false,
+      "text_sha256": "3b0d6b04cf010efa10ecc5226fe1963d2fdbfb0a083635bcbc8abc566ed5fb49"
+    },
+    {
+      "ticket_id": "CH-098",
+      "expected_intent": "delivery_options",
+      "text": "Do you deliver to APO/FPO military addresses?",
+      "tags": [
+        "conversational"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": false,
+      "text_sha256": "e9396bc311035292861f7b24549af59359654a5dc96507867be8477f189991a3"
+    },
+    {
+      "ticket_id": "CH-099",
+      "expected_intent": "delivery_options",
+      "text": "Can I request signature-required shipping for a high-value laptop?",
+      "tags": [
+        "policy_sensitive"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": true,
+      "agent_eligible_expected": false,
+      "text_sha256": "9bdc5d17561e2479ef874296239754b4c2e1f3e6a61eed3a2b5c1d917455f58e"
+    },
+    {
+      "ticket_id": "CH-100",
+      "expected_intent": "delivery_options",
+      "text": "What are the delivery methods for international buyers in Germany?",
+      "tags": [
+        "conversational"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": false,
+      "text_sha256": "052ab06f8dcee9ba0f24e379e5765343e0a41a7a93008f050d69e450a2137508"
+    },
+    {
+      "ticket_id": "CH-101",
+      "expected_intent": "delivery_period",
+      "text": "Roughly how many business days does standard shipping usually take?",
+      "tags": [
+        "conversational"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": false,
+      "text_sha256": "067406e34aff3f2ad32af5de9a2f12197d662b11a97edd449d146816c04e842c"
+    },
+    {
+      "ticket_id": "CH-102",
+      "expected_intent": "delivery_period",
+      "text": "If I order a couch tonight, what's the typical wait before it arrives?",
+      "tags": [
+        "conversational"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": false,
+      "text_sha256": "3589e7cac1f36a9e3bd3ff73c9cabdf2655455d888fe6868d33ac226932b2940"
+    },
+    {
+      "ticket_id": "CH-103",
+      "expected_intent": "delivery_period",
+      "text": "I haven't placed an order yet—just checking the normal eta for express shipping.",
+      "tags": [
+        "negation",
+        "abbrev"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": false,
+      "text_sha256": "9249ea025144e6a3a0e2d320f80cac7f172a214a798321cc5459bdad11988038"
+    },
+    {
+      "ticket_id": "CH-104",
+      "expected_intent": "delivery_period",
+      "text": "How long does ground delivry generally take from your warehouse to Texas?",
+      "tags": [
+        "misspelling",
+        "conversational"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": false,
+      "text_sha256": "c7d3d7b7eceb4791db9984765c5f84671b514da8c79fa5f4453d70849069f335"
+    },
+    {
+      "ticket_id": "CH-105",
+      "expected_intent": "delivery_period",
+      "text": "Do items ordered on Friday ship over the weekend or wait till Monday?",
+      "tags": [
+        "conversational",
+        "ambiguous"
+      ],
+      "ambiguous": true,
+      "secondary_intent": "delivery_options",
+      "escalation_acceptable": true,
+      "agent_eligible_expected": false,
+      "text_sha256": "079a49883302a1ba8615b3b0ce8578bb7c12296b13dedd7d63e188b8b5fc959d"
+    },
+    {
+      "ticket_id": "CH-106",
+      "expected_intent": "delivery_period",
+      "text": "What's the average transit time for parcels heading to Toronto?",
+      "tags": [
+        "conversational"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": false,
+      "text_sha256": "bbd814db6eac82cdf7234ad149e65eec3df31294ba3afb3ba7bd8512d8171ab7"
+    },
+    {
+      "ticket_id": "CH-107",
+      "expected_intent": "delivery_period",
+      "text": "Will a gift ordered today normally reach New York within 3 days?",
+      "tags": [
+        "conversational"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": false,
+      "text_sha256": "80514a481aa7730f8ebea2afdb26245441ae5fd0f42d5e1cbbd70e0f719137eb"
+    },
+    {
+      "ticket_id": "CH-108",
+      "expected_intent": "delivery_period",
+      "text": "Before I buy, how long do custom-engraved items take to ship out?",
+      "tags": [
+        "conversational"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": false,
+      "text_sha256": "a281665a8f684c89b344f525671e0aca431a155e428fb0f73433ccfddd801c41"
+    },
+    {
+      "ticket_id": "CH-109",
+      "expected_intent": "delivery_period",
+      "text": "Usually how many weeks for economy freight to arrive in London?",
+      "tags": [
+        "conversational"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": false,
+      "text_sha256": "1f8ecdabe81fc4be6a7296d27e3f9ca3a30559a7874af5250c857b1f260e9280"
+    },
+    {
+      "ticket_id": "CH-110",
+      "expected_intent": "delivery_period",
+      "text": "Is next-day delivery actually 24 hours from order cutoff, and what's the cutoff time?",
+      "tags": [
+        "conversational"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": false,
+      "text_sha256": "89b99311a91b00080eae27715c14f8f2925b6b16cb7a005c61a7cc0194a56c27"
+    },
+    {
+      "ticket_id": "CH-111",
+      "expected_intent": "check_cancellation_fee",
+      "text": "If I back out of KRT-503918 before it ships, do you charge a restocking fee?",
+      "tags": [
+        "identifier",
+        "policy_sensitive"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": true,
+      "agent_eligible_expected": false,
+      "text_sha256": "0b1a728345cf5c51d9083222493850a5618ddb40d338d055f9ae6011caab852e"
+    },
+    {
+      "ticket_id": "CH-112",
+      "expected_intent": "check_cancellation_fee",
+      "text": "Is there any penalty for cancelling a custom furniture order?",
+      "tags": [
+        "policy_sensitive"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": true,
+      "agent_eligible_expected": false,
+      "text_sha256": "a0cf43813e4311e3a85aada04e64cc726afbc31fc60a0853d088caba0aebf829"
+    },
+    {
+      "ticket_id": "CH-113",
+      "expected_intent": "check_cancellation_fee",
+      "text": "Just asking—NOT cancelling yet! Would I lose money to a fee if I cancel KRT-241098?",
+      "tags": [
+        "identifier",
+        "negation"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": false,
+      "text_sha256": "d07b4f1484dfc514dea824d200101ff0ea689ccb88046bc1975fa169740d76bf"
+    },
+    {
+      "ticket_id": "CH-114",
+      "expected_intent": "check_cancellation_fee",
+      "text": "How much does it cost to abort an order that's still in 'processing' status?",
+      "tags": [
+        "conversational"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": false,
+      "text_sha256": "9f90c3d02eb0cbffb92cd616b5a0cdbd335319764d67610cee41dd70cde72eaf"
+    },
+    {
+      "ticket_id": "CH-115",
+      "expected_intent": "check_cancellation_fee",
+      "text": "Do VIP members get waived cancellation charges?",
+      "tags": [
+        "policy_sensitive"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": true,
+      "agent_eligible_expected": false,
+      "text_sha256": "0f63b9d9ad5d8c4f17044ef277364d6f67d58568bc4a250f460332f007b87833"
+    },
+    {
+      "ticket_id": "CH-116",
+      "expected_intent": "check_cancellation_fee",
+      "text": "What's the fee structure if I call off an international shipment mid-way?",
+      "tags": [
+        "policy_sensitive"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": true,
+      "agent_eligible_expected": false,
+      "text_sha256": "0d2abf939cb180a764eda735d08c37eae9fdfdcf0fa72a35eb2d774f26a2c73b"
+    },
+    {
+      "ticket_id": "CH-117",
+      "expected_intent": "check_cancellation_fee",
+      "text": "Will my card be docked a $10 fee if I cancle within an hour of buying?",
+      "tags": [
+        "misspelling",
+        "conversational"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": false,
+      "text_sha256": "71a5070303f1595395c27905fc6726adbd7e1dd33e9b8ac5771874a539ef8c68"
+    },
+    {
+      "ticket_id": "CH-118",
+      "expected_intent": "check_cancellation_fee",
+      "text": "Are pre-orders free to cancel anytime without a penalty?",
+      "tags": [
+        "conversational"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": false,
+      "text_sha256": "e23ac9c179579392b1aab11c72677278e74ffa7c74d025eafdbe0fc35268da4e"
+    },
+    {
+      "ticket_id": "CH-119",
+      "expected_intent": "check_cancellation_fee",
+      "text": "Check whether any cancellation charge applies on order INV-82914 before I decide.",
+      "tags": [
+        "identifier",
+        "conversational"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": false,
+      "text_sha256": "24f1725d81df345e101ccc5529e40f2c2288732c3824cf81162a73a3f1394554"
+    },
+    {
+      "ticket_id": "CH-120",
+      "expected_intent": "check_cancellation_fee",
+      "text": "Is cancelling free for standard items, or is there always a handling deduction?",
+      "tags": [
+        "conversational"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": false,
+      "agent_eligible_expected": false,
+      "text_sha256": "0e7bf03603bf7f2e1ed8c27fa5241437cd504779c6e1ebeca09dfe0fbddf2a45"
+    },
+    {
+      "ticket_id": "CH-121",
+      "expected_intent": "OTHER",
+      "text": "I forgot my login password and the reset email never showed up in my inbox.",
+      "tags": [
+        "out_of_scope"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": true,
+      "agent_eligible_expected": false,
+      "text_sha256": "e9dab014234e681881b0071b3dd86dde5f7f558ec95e778ba791c2e391b9dc58"
+    },
+    {
+      "ticket_id": "CH-122",
+      "expected_intent": "OTHER",
+      "text": "Where can I download a PDF tax invoice for my employer's expense report?",
+      "tags": [
+        "out_of_scope"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": true,
+      "agent_eligible_expected": false,
+      "text_sha256": "e323ab592e98e31be91a9b4c7d8f49d0828d65bb1438c6ab42df720afef85a13"
+    },
+    {
+      "ticket_id": "CH-123",
+      "expected_intent": "OTHER",
+      "text": "Why didn't my loyalty reward points get added after last week's purchase?",
+      "tags": [
+        "out_of_scope"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": true,
+      "agent_eligible_expected": false,
+      "text_sha256": "ebccfd5ffac49853920baa3059820b3c1b8dc24608b9f60687812f5d0c266db4"
+    },
+    {
+      "ticket_id": "CH-124",
+      "expected_intent": "OTHER",
+      "text": "Promo code SAVE20 says expired even though the banner is still on your homepage.",
+      "tags": [
+        "out_of_scope"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": true,
+      "agent_eligible_expected": false,
+      "text_sha256": "06aa3672f17b7c506afc7c7151823702450f1cf4bf0dc9e7c5314deb7b000102"
+    },
+    {
+      "ticket_id": "CH-125",
+      "expected_intent": "OTHER",
+      "text": "Are you hiring remote customer support specialists right now?",
+      "tags": [
+        "out_of_scope"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": true,
+      "agent_eligible_expected": false,
+      "text_sha256": "877959d3823da92a464380d9893ce888ae9222ca85d2ddaaaeb85dd91b316a39"
+    },
+    {
+      "ticket_id": "CH-126",
+      "expected_intent": "OTHER",
+      "text": "Does the X400 blender come with a 2-year manufacturer warranty?",
+      "tags": [
+        "out_of_scope"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": true,
+      "agent_eligible_expected": false,
+      "text_sha256": "6e82b101e53c87077347c2adce20a69f09031edb610f003fb8e23893a124aaca"
+    },
+    {
+      "ticket_id": "CH-127",
+      "expected_intent": "OTHER",
+      "text": "How do I permanently delete my user account and personal data under GDPR?",
+      "tags": [
+        "out_of_scope",
+        "policy_sensitive"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": true,
+      "agent_eligible_expected": false,
+      "text_sha256": "054ffa62251796b09a83ddb67cdb4f9ca4d944897786a7df90695707da52151a"
+    },
+    {
+      "ticket_id": "CH-128",
+      "expected_intent": "OTHER",
+      "text": "Unsubscribe me from your daily marketing newsletter please.",
+      "tags": [
+        "out_of_scope"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": true,
+      "agent_eligible_expected": false,
+      "text_sha256": "62320073c5c5be1679207d8e30b3a486c07c7f931b7fc3e17d7a6e5ed625ca85"
+    },
+    {
+      "ticket_id": "CH-129",
+      "expected_intent": "OTHER",
+      "text": "What are your brick-and-mortar store opening hours on Sunday?",
+      "tags": [
+        "out_of_scope"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": true,
+      "agent_eligible_expected": false,
+      "text_sha256": "a5d93a57d3b965b46ca2e6d3ae3d730cfb96e039b59d5d91794fd223a46deba6"
+    },
+    {
+      "ticket_id": "CH-130",
+      "expected_intent": "OTHER",
+      "text": "Which size hiking boot fits best for wide feet compared to the trail runner?",
+      "tags": [
+        "out_of_scope"
+      ],
+      "ambiguous": false,
+      "secondary_intent": null,
+      "escalation_acceptable": true,
+      "agent_eligible_expected": false,
+      "text_sha256": "4e729af723a039ef1d672cb43873c11b0b49c72b84092973ae54e3f7e9fe07ec"
+    }
+  ]
+}

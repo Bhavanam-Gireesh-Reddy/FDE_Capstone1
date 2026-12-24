@@ -1,0 +1,22 @@
+{
+  "protocol_id": "phase12b-frozen-svm-external-eval-v1",
+  "frozen_at": "2026-12-21 18:57:50 IST",
+  "challenge_dataset_file": "phase12b_challenge_dataset.json",
+  "challenge_dataset_sha256": "c1104a87b624ecfedb63177b2640d69016a165d1f6dccc356acfe5224bf8fb38",
+  "challenge_labels_sha256": "0cb71b2490f5dfcb8f2b40f8f8048e86ae9950d3ceada8380691aa6926221c30",
+  "adversarial_suite_file": "phase12b_adversarial_suite.json",
+  "adversarial_suite_sha256": "2e6e2d1ec0bbadddd38a5d8057ba5f89fbb68fa90eb3844ee07a26f7888a0857",
+  "frozen_svm_model_file": "phase11d_grouped_svm.npz",
+  "frozen_svm_model_sha256": "1980efbd4552cfd8480f43e2c34e32a355cc698d7a359da5a703307f36f34ff9",
+  "frozen_svm_manifest_sha256": "2169d28dd776d8a7633036ecc2c56dc76b66b6ceacd29445170ad53e4086489d",
+  "single_pass_only": true,
+  "no_refitting": true,
+  "no_threshold_tuning": true,
+  "no_live_llm_requests": true,
+  "confidence_note": "Frozen SVM predict() assigns fixed confidence='high' unconditionally; raw hinge decision margins are uncalibrated scores, NOT probabilities.",
+  "ambiguous_count": 5,
+  "policy_sensitive_count": 18,
+  "escalation_acceptable_count": 31,
+  "bitext_exact_overlap_checked": true,
+  "bitext_exact_overlaps": 0
+}

@@ -1,0 +1,57 @@
+# Phase 13F.1 | December submission decision
+
+**Recommend Plan C. Live evaluation remains NO-GO.** December 23, 2026 at **18:00 IST** is the evaluation readiness decision, not a booking or automatic launch. Protect December 28 and 29 for academic validation and packaging. Internal completion and upload target December 29. Official deadline December 30. Confirm the LMS time and timezone in writing.
+
+- [Academic audit and exact outstanding items](phase13f1_academic_audit.md)
+- [Draft amendment and implementation guide](../experiments/phase13f1/README.md) · [Machine-readable draft](../experiments/phase13f1/amendment.json)
+- [Original protocol](../experiments/phase13/evaluation/protocol.json) · [Prior feasibility analysis](phase13f0_readiness.md)
+
+## Decision at the checkpoint
+
+Choose C if **any** prerequisite is missing. Require a resolved academic evidence plan first. Require written study and live authorization, a chosen non-gold signal, a locked size and comparison family, independent authorship and screening, two reviewers, an adjudicator, signed custody and review commitments, a tested secure live runner with quota integration, predeclared incomplete-pair handling, fresh provider-aware admission and enough time to finish review before December 28. Neither this draft nor a calendar date confers permission.
+
+Today the approval, custody, independent set, secure live transport and verified provider capacity are missing. The protocol document is a draft. No approved study or external messages exist. A0 and B0 each allowed three unsafe mock cancellations on prior adversarial probes. A real stop can end a pilot before it yields any usable paired estimate. The original frozen protocol is still unchanged.
+
+## Capacity model
+
+One LARGE dispatch per approximately 60.1 seconds under the conservative byte reservation, serial transport, 8 RPM, minimum 7.5 s, 7,000 TPM, 90 attempts and 180,000 settled tokens per rolling 24 h per model. Hold two extra requests and matching maximum reservations for retries before each uncached admission. Actual transient retries consume slots. A real 429 stops execution immediately. Nominal first-attempt capacity is at most 88 per otherwise empty window. Provider headers, failed attempts, other usage and reservation sizes can reduce it. Unknown usage retains the reservation. No relaxed quota path.
+
+Local snapshot December 22 at 18:54 IST showed LARGE 0 active daily events, 90 slots and 180,000 tokens free. SMALL had 34 active, 56 slots and 163,766 tokens free. SMALL's last 34 attempts roll off individually around December 23 18:18–18:35 IST if no intervening traffic. At the 18:00 decision an end-to-end full batch of 57 plus two reserves may still miss local admission. The previous LARGE header dates to December 20. The latest SMALL observation comes from the completed paired run. Neither verifies current provider availability. Recheck both models independently before any later authorized dispatch.
+
+LARGE projections scale the recorded logical call counts (68 or 70 per 32 cases), priced input and output tokens and instruction-length estimates from Phase 13F.0. The model settings and mock order tool histories can materially change actual costs. SMALL projections scale the completed v1-zero pairing (57,526 tokens and USD 0.01094944 over 120). One first-attempt classifier call per case, shared across all arms, only in the end-to-end design. About 479 tokens consumed per classification on average. At the historical ~2,614 reservation units each, allow about two per minute. Reserve using actual serialized shapes. Estimate active dispatch time without sign-off, independent review, outages or retry overhead. No numbers below are live measurements of the proposed study.
+
+| Choice | Expected new LARGE calls / tokens / list cost | LARGE rolling windows / active pacing | Approximate schedule and academic impact |
+|---|---|---|---|
+| **A · full 57 × four** | 492 / 557,169 / USD 0.197 | 6 / 8.2 h | Starting Dec 23 at 18:00 gives about Dec 28 at 19:00 **at best under the expected workload**, before review. Invades the reserved validation period. Defer extended research. |
+| **B · 12 × A0 and A1 first** | 51 / 51,972 / USD 0.0185 | 1 / 51 min | If fully ready, Dec 24 collection and Dec 25 blinded review. Only exploratory information about the academic track. |
+| **B · add B0 and B1.1 on the same 12** | Additional ~53 / 65,327 / USD 0.0230. Total ~104 / 117,299 / USD 0.0415 | 2 shared / ~104 min | Register before first exposure. Run second pair after capacity returns, finish review by Dec 27. No changes to the assignment, no new official result. |
+| **C · academic submission** | 0 new research or planned live classification requests, 0 new research tokens, USD 0 | 0 research windows | Dec 23–27 approved submission work. Dec 28–29 final QA, package, upload and receipt. Existing evidence needs repairs and permission for how it is presented. |
+
+Supplied-intake mode adds no SMALL calls. End-to-end adds 57 SMALL requests (~27,325 tokens, USD 0.00520, about 29 min, one empty window) for A or 12 (~5,753 tokens, USD 0.001095, about six minutes, one window) for either B variant. Actual agent usage can fall when SMALL withholds cases, but do not count on it to make a deadline. Do not run both designs and then choose a result. Running both would require a new schedule, hypotheses and prior approval.
+
+**Upper limits and risk.** Each assigned agent case allows six turns × three attempts. A has 228 assigned cases and at most 1,368 logical turns or 4,104 attempts. B A-only has 24 cases and 144 turns or 432 attempts. B both pairs has 48 cases and 288 turns or 864 attempts. Request-only stress at 88/window implies 47, 5 and 10 windows respectively. Retaining 14,000 retry token units leaves capacity for only 23 attempts at the full 7,000 reservation if unknown usage persists. Corresponding worst reservation envelopes are 28.728M, 3.024M and 6.048M units, or 179, 19 and 38 such windows. They are stress estimates, not consumption forecasts. SMALL can require up to 171 or 36 attempts with three-attempt exhaustion. A structural refusal, safety issue or real 429 can stop earlier. Each dispatched retry needs its own admission. A hard stop applies before December 28 even for an incomplete study.
+
+## Plan C · submission workback, contingent on approval
+
+**December 22–23.** Preserve the current ZIP, notebook, manifests and raw evidence. Obtain rulings on cached clean-kernel execution, multi-session evidence, version alignment, Task 8a, Task 10 concurrency and genuine API output. Request explicit permission for a separate submission-candidate copy. Establish required LMS naming and receipt procedures. No teacher contact has been made.
+
+**December 23 at 18:00 IST.** Log a decision owner, plan, outstanding dependencies and signed permissions. Default to C. If there is no ruling, keep pursuing the academic questions and do not infer a waiver. No automatic study start.
+
+**December 24–25.** In a separately authorized copy, resolve the cold-start migration assumption, preserve the quota guard and separate approved historical replay from live dispatch. Ensure authentic outputs are produced by code, missing demos are properly shown and no code silently assigns grades. Reconcile task versions and maintain the first official report unchanged. Clarify whether an unchanged-pass gate and new aligned evidence are required. No edits to the frozen research implementations. Require an explicit new decision for any benchmark or provider call.
+
+**December 26–27.** Confirm exact cache and provenance coverage privately and rehearse the approved evidence path without fresh calls if permitted. Check versions, full answer prompts, API response detail availability, token scopes, two missed targets and remediation note. Produce a new private candidate only after approval. Never manufacture missing historical outputs. If replay is not accepted, allocate time for the course team's alternative early, or request written guidance on incomplete evidence. No independent study should compete with this work.
+
+**December 28.** Clean-kernel validation of the approved copy in the correct environment. Verify a fresh installation path separately from an existing private-cache session. Check execution order, saved tables, all 12 task outputs, W1, W2, all five API assertions, logs, summary and actual final-run budget. No secret exposure, cache publication or unauthorized network access. A missing permission or cache receipt is a blocker, not a reason to make an unapproved call.
+
+**December 29.** Reopen and visually review the exact saved notebook and archive. Compare hashes, output completeness, privacy, version labels, included README, dependency manifest and allowed contents. Submit by the internal target via the authorized LMS channel and retain confirmation. December 30 is contingency time, subject to the confirmed cut-off. This plan schedules no automatic action.
+
+**Cold-run contingency.** Plan C's zero-call target depends on explicit acceptance of a full authentic replay and verified receipt availability. A fresh uncached execution is outside this authorization. The reference cell 13 estimates ~110k SMALL and ~120k LARGE tokens. Even before extra API work, budgeting 20 SAMPLE + 90 DEV + 60 TEST gives about 170 SMALL logical classifications and ~70 agent + 60 TEST gives ~130 LARGE calls. At least two request windows per model are needed at those volumes. Assume roughly 85 active minutes for SMALL and 70 agent plus 30 LARGE classification minutes under typical reservations, serial across models, before setup, failures, demonstrations and guards. Actual costs and completion are uncertain. The current cold-start code and approval restrictions preclude simply pressing Run All. If fresh execution is mandatory, make the decision by December 23 and reserve capacity for the academic work, never as an automatic research or benchmark rerun.
+
+## Rehearsal evidence
+
+All 14 isolated tests in [test_runner.py](../experiments/phase13f1/test_runner.py) passed using disposable synthetic controls and blocked sockets. Cases cover byte accounting and reserve limits, all four arms' structural rejection, exact boundary and later overflow, pending prefix recovery, 429 stop and drift, label and duplicate rejection, shared abstention and review stop, interrupted marker and corruption, post-write quarantine, receipt projection, blind structural scoring the six-turn limit, changed jobs during a pause and structural refusal after resumption. These are infrastructure tests, not candidate accuracy or independent study results.
+
+**Next action requested:** authorize a submission-only remediation draft and the instructor clarification list. Maintain the live NO-GO and do not replace the academic record.
+
+
+**Final protected-state check.** The Phase 13F.0 verifier passed before and after this work. Completion seal SHA-256 remained `58fde6a16540c82488ab4dbb69e47ae541ee0ff1b840c37fcec8a5701e027f3d`. All five architecture identities, historical safety probes, the official and supplementary evidence, 63 byte-identical historical files plus three previously authorized advances, 18 foundation files, 120 pairs, 553 cache entries and 559 ledger events reconciled. The 46/130 external SVM challenge and 120/120 same-corpus SVM result remain separate. No new inference, holdout evaluation, official benchmark rerun, agent edits, package changes or submission edits occurred.

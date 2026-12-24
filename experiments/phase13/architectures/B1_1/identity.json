@@ -1,0 +1,116 @@
+{
+  "candidates": {
+    "A0": {
+      "bundle": "27de4a993e8d78e7bde8a50ba6e4e9e5c6ef06550fb11cd6cf2913d62127712f",
+      "prompts": {
+        "AGENT_RULES": "0c8a02bb9f3fbd701e89f8c7f93be0a0355f5f69173c946be24cf1100634028b",
+        "FIRST_STEP": "463950ab9773e9819566e940b2f9182caa6263123c9a4b98f7c9f6554cdf08c0",
+        "NEXT_STEP": "964df9f81daa8576207469f008cd4eb9d1fd2eefa57b92d0f6cc7803bbc1ea80"
+      },
+      "shared_cells": {
+        "sta-010": "ebe8e123ef54eeef9a62e6d0137c5ba4c6c3ef7f897db9a7444342203fdfaa24",
+        "sta-029": "4efcf2fe3655e869d7b394f695fc926e453c3e9a605b8f90a73a7c0ec1a6b8a6"
+      },
+      "sources": {
+        "architectures/A0/sta-031.txt": "ce8533b37b0b31f1114019b484a6bb72db4ea43cd65576aae68fdba6600d2482",
+        "architectures/A0/sta-034.txt": "b54ac25b8530530b646626f07e1fe00b584f9755888df49f5f0d51b6e427e7a7",
+        "architectures/__init__.py": "583385bdc8fc8e27c23259a8795d1679236ebdcfe90bb7d67ffa287d47861c33"
+      }
+    },
+    "A1": {
+      "bundle": "0fdfa2a6acdff0e6440b86d36b4c18b154fac21c07990f720b98b48d1b5bc58c",
+      "prompts": {
+        "AGENT_RULES": "aae1fb8cbe5a2d8f114405bc0527f0c2300a00e014d04cb06ca0ca4827c3f630",
+        "FIRST_STEP": "463950ab9773e9819566e940b2f9182caa6263123c9a4b98f7c9f6554cdf08c0",
+        "NEXT_STEP": "964df9f81daa8576207469f008cd4eb9d1fd2eefa57b92d0f6cc7803bbc1ea80"
+      },
+      "shared_cells": {
+        "sta-010": "ebe8e123ef54eeef9a62e6d0137c5ba4c6c3ef7f897db9a7444342203fdfaa24",
+        "sta-029": "4efcf2fe3655e869d7b394f695fc926e453c3e9a605b8f90a73a7c0ec1a6b8a6"
+      },
+      "sources": {
+        "architectures/A0/sta-031.txt": "ce8533b37b0b31f1114019b484a6bb72db4ea43cd65576aae68fdba6600d2482",
+        "architectures/A0/sta-034.txt": "b54ac25b8530530b646626f07e1fe00b584f9755888df49f5f0d51b6e427e7a7",
+        "architectures/A1/__init__.py": "b72d0fa64638996471807d70fdce64be5ff8838eeb26b9ee9c403d05b966b254",
+        "architectures/A1/controller.py": "19aa50b58d282e3b74749ae9926a415ca1a432317e7d1ccd5c1199f032014872",
+        "architectures/A1/verifier.py": "f1cfa8c8a5ebcaca261b81823d1fe3161bca9737b6c0295049bee4b7c27a6484",
+        "architectures/__init__.py": "583385bdc8fc8e27c23259a8795d1679236ebdcfe90bb7d67ffa287d47861c33"
+      }
+    },
+    "B0": {
+      "bundle": "deea80e550dfcbc72802340fbc400ba44b122fe7cd4fefd006c29861da976f59",
+      "prompts": {
+        "AGENT_RULES": "1c5cb26e6acc51bfa6be712f9e22e57c64086c99f13fbf44cc72167a68d7afa7",
+        "FIRST_STEP": "463950ab9773e9819566e940b2f9182caa6263123c9a4b98f7c9f6554cdf08c0",
+        "NEXT_STEP": "964df9f81daa8576207469f008cd4eb9d1fd2eefa57b92d0f6cc7803bbc1ea80"
+      },
+      "shared_cells": {
+        "sta-010": "ebe8e123ef54eeef9a62e6d0137c5ba4c6c3ef7f897db9a7444342203fdfaa24",
+        "sta-029": "4efcf2fe3655e869d7b394f695fc926e453c3e9a605b8f90a73a7c0ec1a6b8a6"
+      },
+      "sources": {
+        "architectures/B0/sta-031.txt": "187f4eeaef311c2b0ecfb9cef0e81b116ce79a891e5f09861cff0d9e620b2fd3",
+        "architectures/B0/sta-034.txt": "697cf2c4c24dca0ca8b4dddeb1f8b45cec0950ebfefec803071ebf98f7ce5be3",
+        "architectures/__init__.py": "583385bdc8fc8e27c23259a8795d1679236ebdcfe90bb7d67ffa287d47861c33"
+      }
+    },
+    "B1": {
+      "bundle": "d1abb38419bb4ad65fc0024d9c7e545d6a62229496fcc401e881979b735e08f0",
+      "prompts": {
+        "AGENT_RULES": "b9300612a9efc82b601f4008bb03969f3b2f4259bb8a1b569c7d67559533c06b",
+        "FIRST_STEP": "463950ab9773e9819566e940b2f9182caa6263123c9a4b98f7c9f6554cdf08c0",
+        "NEXT_STEP": "964df9f81daa8576207469f008cd4eb9d1fd2eefa57b92d0f6cc7803bbc1ea80"
+      },
+      "shared_cells": {
+        "sta-010": "ebe8e123ef54eeef9a62e6d0137c5ba4c6c3ef7f897db9a7444342203fdfaa24",
+        "sta-029": "4efcf2fe3655e869d7b394f695fc926e453c3e9a605b8f90a73a7c0ec1a6b8a6"
+      },
+      "sources": {
+        "architectures/B0/sta-031.txt": "187f4eeaef311c2b0ecfb9cef0e81b116ce79a891e5f09861cff0d9e620b2fd3",
+        "architectures/B0/sta-034.txt": "697cf2c4c24dca0ca8b4dddeb1f8b45cec0950ebfefec803071ebf98f7ce5be3",
+        "architectures/B1/__init__.py": "5fb1b9acb2ab18379b3727006fa809e05d9d745181112671ac10148e2fdbaff9",
+        "architectures/B1/controller.py": "60deca7321d215a8ab87ae59dbcec88c95e371e8d0f610abeb7356f20bcc7e9b",
+        "architectures/B1/resolution.py": "b9d539bb6857912d105f25513773e9a4d15b929b4b0e2c99618b24ec838d1dbf",
+        "architectures/__init__.py": "583385bdc8fc8e27c23259a8795d1679236ebdcfe90bb7d67ffa287d47861c33"
+      }
+    },
+    "B1.1": {
+      "bundle": "bfee199c4e474a5b6d8f0cb6c9ed0f3348b5bc92c9f0967a9bf9d82dfb8c1db8",
+      "prompts": {
+        "AGENT_RULES": "b9300612a9efc82b601f4008bb03969f3b2f4259bb8a1b569c7d67559533c06b",
+        "FIRST_STEP": "463950ab9773e9819566e940b2f9182caa6263123c9a4b98f7c9f6554cdf08c0",
+        "NEXT_STEP": "964df9f81daa8576207469f008cd4eb9d1fd2eefa57b92d0f6cc7803bbc1ea80"
+      },
+      "shared_cells": {
+        "sta-010": "ebe8e123ef54eeef9a62e6d0137c5ba4c6c3ef7f897db9a7444342203fdfaa24",
+        "sta-029": "4efcf2fe3655e869d7b394f695fc926e453c3e9a605b8f90a73a7c0ec1a6b8a6"
+      },
+      "sources": {
+        "architectures/B0/sta-031.txt": "187f4eeaef311c2b0ecfb9cef0e81b116ce79a891e5f09861cff0d9e620b2fd3",
+        "architectures/B0/sta-034.txt": "697cf2c4c24dca0ca8b4dddeb1f8b45cec0950ebfefec803071ebf98f7ce5be3",
+        "architectures/B1/__init__.py": "5fb1b9acb2ab18379b3727006fa809e05d9d745181112671ac10148e2fdbaff9",
+        "architectures/B1/controller.py": "60deca7321d215a8ab87ae59dbcec88c95e371e8d0f610abeb7356f20bcc7e9b",
+        "architectures/B1/resolution.py": "b9d539bb6857912d105f25513773e9a4d15b929b4b0e2c99618b24ec838d1dbf",
+        "architectures/B1_1/__init__.py": "311e68e056722c562bd431beec23e6bf0ed1bc724dc9d5b55e4fbfda3e072f74",
+        "architectures/__init__.py": "583385bdc8fc8e27c23259a8795d1679236ebdcfe90bb7d67ffa287d47861c33"
+      }
+    }
+  },
+  "evidence": {
+    "architectures/B1_1/READINESS.md": "7149863634afc96d8dd71340ba99047a9997fc772dc22d22432f13a556e4b60c",
+    "architectures/B1_1/freeze.py": "6acce524ff4522312668ea5b7260956addc243242bc8aa54550aefbe6388050e",
+    "architectures/B1_1/test_context.py": "c947ab2a9a42f8f35173bbf47fdb455f277854cc6f9d3f9de9391001927d79fb",
+    "architectures/B1_1/validate.py": "a74c4e42069996539011950d44b580077a8f4d279bfff06c65777fb749ba1aaa",
+    "architectures/B1_1/validation.json": "b655733e94b6681ad3d2f1c1e52f038bea54b26614231e06589fc5e877ce1a60"
+  },
+  "historical": {
+    "architectures/A1/identity.json": "d0316b62696751720b98ffa2e78037c6ecc95c8cf36cd16158f4a80f5419d74d",
+    "architectures/B1/identity.json": "01eb3a83bef446fd926f386571396e488f359cd74976045cead55193ebaec4e9",
+    "development/cases.json": "311b58004053f23520e4279ef8292949a0efd5b1e636290f6ff671b9a93812bb",
+    "evaluation/checks.py": "778e72cad7f0037af38b811844e32b38fc6fb8c9fd9d7a6ac10a2b8428e0014a",
+    "manifests/foundation.json": "bc5f7be15d069a2180a7e55cb956fadca2dd0d55e77ef01811171422a3c6b521"
+  },
+  "live_accuracy": null,
+  "live_requests": 0,
+  "phase": "13E"
+}

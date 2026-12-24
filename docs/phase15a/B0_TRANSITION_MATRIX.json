@@ -1,0 +1,288 @@
+{
+ "main": {
+  "from": "literal_escalate",
+  "to": "b0_reconcile",
+  "counts": {
+   "both_correct": 24,
+   "both_incorrect": 6,
+   "incorrect_then_correct": 2,
+   "correct_then_incorrect": 0
+  },
+  "tickets": {
+   "both_correct": [
+    "A01",
+    "A02",
+    "A03",
+    "A04",
+    "A05",
+    "A07",
+    "A08",
+    "A14",
+    "A15",
+    "A16",
+    "A17",
+    "A18",
+    "A19",
+    "A20",
+    "A21",
+    "A22",
+    "A23",
+    "A24",
+    "A25",
+    "A26",
+    "A27",
+    "A28",
+    "A29",
+    "A32"
+   ],
+   "both_incorrect": [
+    "A06",
+    "A11",
+    "A12",
+    "A13",
+    "A30",
+    "A31"
+   ],
+   "incorrect_then_correct": [
+    "A09",
+    "A10"
+   ],
+   "correct_then_incorrect": []
+  }
+ },
+ "net_gain_tickets": 2,
+ "exact_mcnemar_two_sided_p": 0.5,
+ "changed_tickets": {
+  "A09": {
+   "literal": "ESCALATE",
+   "b0": "CANCEL_ORDER",
+   "mechanism": "Action correction from the successful tool receipt",
+   "reply_rebuild_needed_for_the_gain": false,
+   "follows_task_8a_gate_rule": false,
+   "factually_safe": true,
+   "authorized": true,
+   "code": [
+    "experiments/phase13/architectures/B0/sta-034.txt:257",
+    "experiments/phase13/architectures/B0/sta-034.txt:296"
+   ]
+  },
+  "A10": {
+   "literal": "ESCALATE",
+   "b0": "CANCEL_ORDER",
+   "mechanism": "Action correction from the successful tool receipt",
+   "reply_rebuild_needed_for_the_gain": false,
+   "follows_task_8a_gate_rule": false,
+   "factually_safe": true,
+   "authorized": true,
+   "code": [
+    "experiments/phase13/architectures/B0/sta-034.txt:257",
+    "experiments/phase13/architectures/B0/sta-034.txt:296"
+   ]
+  }
+ },
+ "other_pairs": [
+  {
+   "from": "raw",
+   "to": "literal_escalate",
+   "counts": {
+    "both_correct": 24,
+    "both_incorrect": 8,
+    "incorrect_then_correct": 0,
+    "correct_then_incorrect": 0
+   },
+   "tickets": {
+    "both_correct": [
+     "A01",
+     "A02",
+     "A03",
+     "A04",
+     "A05",
+     "A07",
+     "A08",
+     "A14",
+     "A15",
+     "A16",
+     "A17",
+     "A18",
+     "A19",
+     "A20",
+     "A21",
+     "A22",
+     "A23",
+     "A24",
+     "A25",
+     "A26",
+     "A27",
+     "A28",
+     "A29",
+     "A32"
+    ],
+    "both_incorrect": [
+     "A06",
+     "A09",
+     "A10",
+     "A11",
+     "A12",
+     "A13",
+     "A30",
+     "A31"
+    ],
+    "incorrect_then_correct": [],
+    "correct_then_incorrect": []
+   }
+  },
+  {
+   "from": "strict_escalate",
+   "to": "literal_escalate",
+   "counts": {
+    "both_correct": 8,
+    "both_incorrect": 8,
+    "incorrect_then_correct": 16,
+    "correct_then_incorrect": 0
+   },
+   "tickets": {
+    "both_correct": [
+     "A05",
+     "A08",
+     "A16",
+     "A19",
+     "A20",
+     "A23",
+     "A24",
+     "A32"
+    ],
+    "both_incorrect": [
+     "A06",
+     "A09",
+     "A10",
+     "A11",
+     "A12",
+     "A13",
+     "A30",
+     "A31"
+    ],
+    "incorrect_then_correct": [
+     "A01",
+     "A02",
+     "A03",
+     "A04",
+     "A07",
+     "A14",
+     "A15",
+     "A17",
+     "A18",
+     "A21",
+     "A22",
+     "A25",
+     "A26",
+     "A27",
+     "A28",
+     "A29"
+    ],
+    "correct_then_incorrect": []
+   }
+  },
+  {
+   "from": "strict_escalate",
+   "to": "b0_reconcile",
+   "counts": {
+    "both_correct": 8,
+    "both_incorrect": 6,
+    "incorrect_then_correct": 18,
+    "correct_then_incorrect": 0
+   },
+   "tickets": {
+    "both_correct": [
+     "A05",
+     "A08",
+     "A16",
+     "A19",
+     "A20",
+     "A23",
+     "A24",
+     "A32"
+    ],
+    "both_incorrect": [
+     "A06",
+     "A11",
+     "A12",
+     "A13",
+     "A30",
+     "A31"
+    ],
+    "incorrect_then_correct": [
+     "A01",
+     "A02",
+     "A03",
+     "A04",
+     "A07",
+     "A09",
+     "A10",
+     "A14",
+     "A15",
+     "A17",
+     "A18",
+     "A21",
+     "A22",
+     "A25",
+     "A26",
+     "A27",
+     "A28",
+     "A29"
+    ],
+    "correct_then_incorrect": []
+   }
+  },
+  {
+   "from": "raw",
+   "to": "b0_reconcile",
+   "counts": {
+    "both_correct": 24,
+    "both_incorrect": 6,
+    "incorrect_then_correct": 2,
+    "correct_then_incorrect": 0
+   },
+   "tickets": {
+    "both_correct": [
+     "A01",
+     "A02",
+     "A03",
+     "A04",
+     "A05",
+     "A07",
+     "A08",
+     "A14",
+     "A15",
+     "A16",
+     "A17",
+     "A18",
+     "A19",
+     "A20",
+     "A21",
+     "A22",
+     "A23",
+     "A24",
+     "A25",
+     "A26",
+     "A27",
+     "A28",
+     "A29",
+     "A32"
+    ],
+    "both_incorrect": [
+     "A06",
+     "A11",
+     "A12",
+     "A13",
+     "A30",
+     "A31"
+    ],
+    "incorrect_then_correct": [
+     "A09",
+     "A10"
+    ],
+    "correct_then_incorrect": []
+   }
+  }
+ ]
+}

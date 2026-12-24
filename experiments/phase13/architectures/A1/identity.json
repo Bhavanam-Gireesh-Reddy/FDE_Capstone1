@@ -1,0 +1,22 @@
+{
+  "files": {
+    "PHASE13C.md": "d408d7c19a3c6bce55bb8b52f5773116e149ccf4b91e5408053b734f88cb3026",
+    "__init__.py": "b72d0fa64638996471807d70fdce64be5ff8838eeb26b9ee9c403d05b966b254",
+    "compare.py": "c8bccb80b2aeb564dfead856c9a72821f9870d442db69f462f763210db50064d",
+    "comparison.json": "f74ee08176abf6798a1e1fb381a512b148c24cba68b65aa5339f85a66dcd2de6",
+    "controller.py": "19aa50b58d282e3b74749ae9926a415ca1a432317e7d1ccd5c1199f032014872",
+    "test_a1.py": "306f9d48b1b1f5aa2ca1fe628a8efac814f83c4a149b48962a01670de92c14fe",
+    "verifier.py": "f1cfa8c8a5ebcaca261b81823d1fe3161bca9737b6c0295049bee4b7c27a6484"
+  },
+  "foundation": "bc5f7be15d069a2180a7e55cb956fadca2dd0d55e77ef01811171422a3c6b521",
+  "gate_same_as_A0": true,
+  "live_accuracy": null,
+  "live_requests": 0,
+  "prompts": {
+    "AGENT_RULES": "aae1fb8cbe5a2d8f114405bc0527f0c2300a00e014d04cb06ca0ca4827c3f630",
+    "FIRST_STEP": "463950ab9773e9819566e940b2f9182caa6263123c9a4b98f7c9f6554cdf08c0",
+    "NEXT_STEP": "964df9f81daa8576207469f008cd4eb9d1fd2eefa57b92d0f6cc7803bbc1ea80"
+  },
+  "source": "scripted_offline",
+  "version": "13C-A1"
+}

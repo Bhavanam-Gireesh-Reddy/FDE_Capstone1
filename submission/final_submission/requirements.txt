@@ -1,0 +1,10 @@
+# Tested direct dependencies with Python 3.13.7. Transitive dependencies are not locked.
+openai==3.69.1
+datasets==5.2.0
+fastapi==0.168.1
+httpx==0.29.0
+httpx2==2.18.1
+pydantic==2.14.4
+python-dotenv==1.2.4
+ipykernel==7.4.0
+nbformat==5.11.1

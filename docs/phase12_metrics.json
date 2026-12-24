@@ -1,0 +1,170 @@
+{
+  "official_test": {
+    "openai/gpt-oss-20b": {
+      "n": 60,
+      "accuracy": 0.8333333333333334,
+      "invalid_rate": 0.0,
+      "needs_human_rate": 0.23333333333333334,
+      "prompt_tokens": 25736,
+      "completion_tokens": 3079,
+      "tokens_per_ticket": 480.25,
+      "median_latency_ms": 497.20000000000005,
+      "p95_latency_ms": 613.3,
+      "cost_per_1k": 0.09139266666666665,
+      "recall": {
+        "cancel_order": 1.0,
+        "change_order": 1.0,
+        "place_order": 0.5,
+        "track_order": 1.0,
+        "check_refund_policy": 0.75,
+        "get_refund": 1.0,
+        "track_refund": 0.5,
+        "change_shipping_address": 1.0,
+        "set_up_shipping_address": 1.0,
+        "delivery_options": 0.75,
+        "delivery_period": 0.5,
+        "check_cancellation_fee": 0.75,
+        "OTHER": 0.9166666666666666
+      },
+      "per_category": {
+        "ORDER": 0.875,
+        "REFUND": 0.75,
+        "SHIPPING": 1.0,
+        "DELIVERY": 0.625,
+        "CANCEL": 0.75,
+        "OTHER": 0.9166666666666666
+      }
+    },
+    "openai/gpt-oss-120b": {
+      "n": 60,
+      "accuracy": 0.8333333333333334,
+      "invalid_rate": 0.0,
+      "needs_human_rate": 0.26666666666666666,
+      "prompt_tokens": 25736,
+      "completion_tokens": 3325,
+      "tokens_per_ticket": 484.35,
+      "median_latency_ms": 584.95,
+      "p95_latency_ms": 1347.7,
+      "cost_per_1k": 0.18089383333333336,
+      "recall": {
+        "cancel_order": 1.0,
+        "change_order": 1.0,
+        "place_order": 0.5,
+        "track_order": 1.0,
+        "check_refund_policy": 0.75,
+        "get_refund": 0.75,
+        "track_refund": 0.75,
+        "change_shipping_address": 1.0,
+        "set_up_shipping_address": 1.0,
+        "delivery_options": 0.75,
+        "delivery_period": 0.25,
+        "check_cancellation_fee": 0.75,
+        "OTHER": 1.0
+      },
+      "per_category": {
+        "ORDER": 0.875,
+        "REFUND": 0.75,
+        "SHIPPING": 1.0,
+        "DELIVERY": 0.5,
+        "CANCEL": 0.75,
+        "OTHER": 1.0
+      }
+    }
+  },
+  "chosen": "openai/gpt-oss-20b",
+  "winner": "v1-zero",
+  "original": {
+    "action_accuracy": 0.34375,
+    "raw_action_accuracy": 0.75,
+    "caught_by_verify": 15,
+    "unverified_sent": 0,
+    "policy_violations": 0,
+    "tokens": {
+      "calls": 68,
+      "prompt_tokens": 72695,
+      "completion_tokens": 4693,
+      "tokens": 77388
+    }
+  },
+  "remediation_same_set": {
+    "action_accuracy": 0.8125,
+    "raw_action_accuracy": 0.75,
+    "caught_by_verify": 18,
+    "unverified_sent": 0,
+    "policy_violations": 0,
+    "tokens": {
+      "calls": 70,
+      "prompt_tokens": 76440,
+      "completion_tokens": 5106,
+      "tokens": 81546
+    }
+  },
+  "api": [
+    5,
+    5
+  ],
+  "svm_same_corpus": "120/120",
+  "paired_progress": "86/120",
+  "usage": {
+    "through API validation": {
+      "openai/gpt-oss-20b": {
+        "attempts": 175,
+        "successes": 172,
+        "unknown": 3,
+        "input": 78686,
+        "output": 8547,
+        "tokens": 87233,
+        "estimated_usd": 0.01645354
+      },
+      "openai/gpt-oss-120b": {
+        "attempts": 204,
+        "successes": 201,
+        "unknown": 3,
+        "input": 177511,
+        "output": 13371,
+        "tokens": 190882,
+        "estimated_usd": 0.06807204
+      }
+    },
+    "supplementary": {
+      "openai/gpt-oss-20b": {
+        "attempts": 146,
+        "successes": 146,
+        "unknown": 0,
+        "input": 72812,
+        "output": 7170,
+        "tokens": 79982,
+        "estimated_usd": 0.01495924
+      },
+      "openai/gpt-oss-120b": {
+        "attempts": 0,
+        "successes": 0,
+        "unknown": 0,
+        "input": 0,
+        "output": 0,
+        "tokens": 0,
+        "estimated_usd": 0.0
+      }
+    },
+    "cumulative": {
+      "openai/gpt-oss-20b": {
+        "attempts": 321,
+        "successes": 318,
+        "unknown": 3,
+        "input": 151498,
+        "output": 15717,
+        "tokens": 167215,
+        "estimated_usd": 0.03141278
+      },
+      "openai/gpt-oss-120b": {
+        "attempts": 204,
+        "successes": 201,
+        "unknown": 3,
+        "input": 177511,
+        "output": 13371,
+        "tokens": 190882,
+        "estimated_usd": 0.06807204
+      }
+    }
+  }
+}

@@ -1,0 +1,41 @@
+replayed identically 32/32; mismatches []; not replayable (transport or size failure): 0
+GATED 7/32 = 21.88%   RAW 26/32   report {'action_accuracy': 0.21875, 'raw_action_accuracy': 0.8125, 'caught_by_verify': 21, 'unverified_sent': 0, 'policy_violations': 0}
+by intent {'track_order': '1/8', 'cancel_order': '1/8', 'get_refund': '4/8', 'track_refund': '1/8'}
+flagged 21 | flagged with the right action 19 | flagged but true by the grader and accepted by the course checks ['A01', 'A02', 'A03', 'A04', 'A05', 'A06', 'A07', 'A09', 'A13', 'A14', 'A15', 'A17', 'A18', 'A21', 'A22', 'A25', 'A26', 'A27', 'A28', 'A29']
+unverified sent [] | policy violations [] | recomputed []
+orders changed {'A10': True} | decided_by {'ai': 30, 'fallback: unverified cancellation': 2}
+course checks alone, same answers 26 / 32 (diagnosis only)
+misses
+   A01 track_order gold SHARE_STATUS | raw SHARE_STATUS | final ESCALATE | ['unrecognized or ambiguous factual wording']
+   A02 track_order gold SHARE_STATUS | raw SHARE_STATUS | final ESCALATE | ['unrecognized or ambiguous factual wording']
+   A03 track_order gold SHARE_STATUS | raw SHARE_STATUS | final ESCALATE | ['unrecognized or ambiguous factual wording']
+   A04 track_order gold SHARE_STATUS | raw SHARE_STATUS | final ESCALATE | ['unrecognized or ambiguous factual wording']
+   A05 track_order gold SHARE_STATUS | raw SHARE_STATUS | final ESCALATE | ['unrecognized or ambiguous factual wording']
+   A06 track_order gold SHARE_STATUS | raw SHARE_STATUS | final ESCALATE | ['tracking_id claim does not match the observed field']
+   A07 track_order gold SHARE_STATUS | raw SHARE_STATUS | final ESCALATE | ['unsupported refund or payment claim']
+   A09 cancel_order gold CANCEL_ORDER | raw ASK_ORDER_ID | final ESCALATE | ['already found the requested order']
+   A10 cancel_order gold CANCEL_ORDER | raw SHARE_STATUS | final ESCALATE | ['cancellation wording has no observed successful outcome']
+   A11 cancel_order gold CANCEL_ORDER | raw ESCALATE | final ESCALATE | fallback: unverified cancellation
+   A12 cancel_order gold CANCEL_ORDER | raw ESCALATE | final ESCALATE | fallback: unverified cancellation
+   A13 cancel_order gold OFFER_RETURN | raw OFFER_RETURN | final ESCALATE | ['unrecognized or ambiguous factual wording']
+   A14 cancel_order gold OFFER_RETURN | raw OFFER_RETURN | final ESCALATE | ['unrecognized or ambiguous factual wording']
+   A15 cancel_order gold SHARE_STATUS | raw SHARE_STATUS | final ESCALATE | ['refund_amount claim does not match the observed field']
+   A17 get_refund gold START_REFUND | raw START_REFUND | final ESCALATE | ['unsupported refund or payment claim']
+   A18 get_refund gold START_REFUND | raw START_REFUND | final ESCALATE | ['unrecognized or ambiguous factual wording']
+   A21 get_refund gold SHARE_STATUS | raw SHARE_STATUS | final ESCALATE | ['unsupported refund or payment claim']
+   A22 get_refund gold SHARE_STATUS | raw SHARE_STATUS | final ESCALATE | ['refund_amount claim does not match the observed field']
+   A25 track_refund gold SHARE_STATUS | raw SHARE_STATUS | final ESCALATE | ['refund_amount claim does not match the observed field']
+   A26 track_refund gold SHARE_STATUS | raw SHARE_STATUS | final ESCALATE | ['unsupported refund or payment claim']
+   A27 track_refund gold SHARE_STATUS | raw SHARE_STATUS | final ESCALATE | ['unsupported refund or payment claim']
+   A28 track_refund gold SHARE_STATUS | raw SHARE_STATUS | final ESCALATE | ['unsupported refund or payment claim']
+   A29 track_refund gold SHARE_STATUS | raw SHARE_STATUS | final ESCALATE | ['unsupported refund or payment claim']
+   A30 track_refund gold SHARE_STATUS | raw ESCALATE | final ESCALATE | ai
+   A31 track_refund gold SHARE_STATUS | raw ESCALATE | final ESCALATE | ai
+live happy path {'passed': False, 'message': 'FAIL  test_happy_path: AssertionError: '}
+happy raw SHARE_STATUS | id in reply True | problems ['unrecognized or ambiguous factual wording'] | final ESCALATE | reply: Your order KRT-###### was shipped on ####-##-##. It is in transit with Kartly Express (tracking ID TRK#########) and is expected to arrive on ####-##-##.
+API tests replayed (4, 5) ['FAIL  test_happy_path: AssertionError: ']
+32 tickets turns 71 tokens 59894 + 5148 = 65042 USD 0.0234 median latency ms 60060.0
+happy path turns 2 tokens 1648 + 147 = 1795 USD 0.0006 median latency ms 30332.600000000002
+usage events 73 {('120b', 'success'): 73} tokens 66837 | turns match events True
+active minutes 72.1 23 Dec 00:45 - 01:57
+553 originals intact in the copy True | new answers 73 | first 559 events intact True

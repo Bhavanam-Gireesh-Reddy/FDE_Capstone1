@@ -1,0 +1,119 @@
+{
+  "candidate": "phase11d-grouped-tfidf-svm-v1",
+  "model_sha256": "1980efbd4552cfd8480f43e2c34e32a355cc698d7a359da5a703307f36f34ff9",
+  "numpy": "2.5.5",
+  "dataset_sha256": "25cc13de375b3c04e1926bb42452f718c6ca941ca869497cdafba582ed682e2b",
+  "holdout_sha256": "7c45dd26ff154d3733ea79907191b5d9f7b680da45cded3f522b504aea9750c0",
+  "historical_checkpoint_sha256": "ef14e8e3e0eb56e1cc8a05058918dc4682bd4147b93ea60dada1f4f8384b5d19",
+  "code_sha256": {
+    "run_phase11d_dev.py": "45c1f6f210330e099790d5a1d808e7b84d1f74928de4b8d0f649eb1527232072",
+    "run_phase11d_hybrid_offline.py": "e258451719bc66df65a831f69fc386854316deeea4a94fcbbebfaad984c690ee",
+    "run_phase11d_independent.py": "6c76b76d22ece8089af1b13e86175cb92e9897f3e4097b928b427684c9fd1f27"
+  },
+  "grouping_sha256": "5d2499aea6cf7ad8ffe68da90ff1b011f8ef8b553a0f59e941b1424d50ada836",
+  "evaluation_script_sha256": "755cb36da6ec85be78ffe453941320878d8ef1e0f134d9f87c00293a5dfa3306",
+  "split_seed": "ticketsense-phase11d-grouped-v1",
+  "partitions": {
+    "train": {
+      "records": 17990,
+      "families": 12975,
+      "labels": {
+        "OTHER": 10736,
+        "cancel_order": 213,
+        "change_order": 664,
+        "change_shipping_address": 734,
+        "check_cancellation_fee": 679,
+        "check_refund_policy": 563,
+        "delivery_options": 493,
+        "delivery_period": 698,
+        "get_refund": 687,
+        "place_order": 776,
+        "set_up_shipping_address": 741,
+        "track_order": 491,
+        "track_refund": 515
+      },
+      "sha256": "3b338f098cc1ebe2e72e863068662ad6761f71f598f6028ab44dc1142c80ccee"
+    },
+    "validation": {
+      "records": 4499,
+      "families": 3425,
+      "labels": {
+        "OTHER": 2684,
+        "cancel_order": 53,
+        "change_order": 166,
+        "change_shipping_address": 183,
+        "check_cancellation_fee": 170,
+        "check_refund_policy": 141,
+        "delivery_options": 123,
+        "delivery_period": 175,
+        "get_refund": 172,
+        "place_order": 194,
+        "set_up_shipping_address": 186,
+        "track_order": 123,
+        "track_refund": 129
+      },
+      "sha256": "f41e6bfb3d16ed15cc5f46d4059c51f6f45e0cc60c315446c0872077e2f19fdb"
+    }
+  },
+  "family_sha256": "f2dea2706b3312ba7d8b1344723d7afbba1b72651f1d94ce18b97d4abf0a2a95",
+  "hyperparameters": {
+    "rng_seed": 14511,
+    "batch_size": 96,
+    "epochs": 100,
+    "l2": 0.00025
+  },
+  "learning_rate": "1/(1+epoch/40)",
+  "objective": "one-vs-rest linear hinge with L2 weights and unregularized intercept",
+  "labels": [
+    "cancel_order",
+    "change_order",
+    "place_order",
+    "track_order",
+    "check_refund_policy",
+    "get_refund",
+    "track_refund",
+    "change_shipping_address",
+    "set_up_shipping_address",
+    "delivery_options",
+    "delivery_period",
+    "check_cancellation_fee",
+    "OTHER"
+  ],
+  "label_sha256": "2de43f526bbf395e0919deab13665c099d39e07735bdd05fb2ed8b84d0893910",
+  "agent_intents": [
+    "track_order",
+    "cancel_order",
+    "get_refund",
+    "track_refund"
+  ],
+  "vocabulary_sha256": "bfeb02957b7eaee457d9e24ef0dd5cd72a560984dd55d6fafa81db5b47ad0ce8",
+  "idf_sha256": "a4d5a8616c702578f03de5ae07a18f10a23479357740732cf2c7cb1a3e8020a5",
+  "weights_sha256": "07ae4e23376a85dd30090eb12c5daa1c209a4412c4997f5f4147f42eb2a13e3a",
+  "intercept_sha256": "0b64b27496a1d21e4b4a22c2abeea38f49a235bf7085015eb68f08b2bb1f8363",
+  "validation_predictions_sha256": "aa13fdbc5d236878f67dafab1c3b375b8bc1f320c0c6cca71708fc67df99e855",
+  "decision": "First argmax in label order. Fixed high confidence. OTHER escalates. Only four agent intents can enter agent routing.",
+  "hybrid": {
+    "id": "phase11d-v1-zero-svm-agreement-v1",
+    "rule_sha256": "b70d9dcc7b5e23c41e76b5b8b6abb3ea29b591bfe24107eb4122c608dd6ab0ea",
+    "llm_model": "openai/gpt-oss-20b",
+    "llm_prompt_sha256": "46767e65b2bda3ee8ce35930e5c3440a5025e757cde960d5b56e6d4bf4f6a9d4",
+    "policy": "Retain the LLM label. If either classifier abstains or labels differ, escalate; otherwise preserve existing routing."
+  },
+  "thresholds": {
+    "minimum_correct": 103,
+    "engineering_correct": 108,
+    "stretch_correct": 114,
+    "comparative_gain_requires_paired_baseline": true
+  },
+  "safety": "No increase in wrong admissions, wrong eligible workflows or invalids. Zero new incorrect cancellation or refund initiation routes. Review coverage loss over five percentage points.",
+  "one_authorized_refit_verified": true,
+  "overlap_audit": {
+    "exact_canonical_edges_crossing_partitions": 0,
+    "near_template_edges_crossing_partitions": 0,
+    "protected_components_assigned": 0,
+    "train_families_checked": 12975,
+    "edge_pairs_rechecked": 11084,
+    "cv_family_overlap": 0
+  },
+  "identity_sha256": "9d5688998b53121f3d7752f37eeaeae4970cdb918020ad16b0f6d69cdc34676b"
+}

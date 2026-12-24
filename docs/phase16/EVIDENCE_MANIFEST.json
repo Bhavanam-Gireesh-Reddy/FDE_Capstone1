@@ -1,0 +1,1314 @@
+{
+ "note": "Hashes and sizes only.",
+ "files": [
+  {
+   "path": "submission/phase14c/ticketsense_cache/inference_usage.json",
+   "group": "Saved answers and usage records, original copy",
+   "private": true,
+   "bytes": 216245,
+   "sha256": "efe025dc8fa8d79e55194ed219b2c5a181275252f2dd674ffd3fc12bc1afaae8"
+  },
+  {
+   "path": "submission/phase14c/ticketsense_cache/llm_cache.json",
+   "group": "Saved answers and usage records, original copy",
+   "private": true,
+   "bytes": 170717,
+   "sha256": "d9de799f086fa1802f89e3fc6fa1d9ba6937b12e5a1312aa3e091793fdb64a63"
+  },
+  {
+   "path": "submission/phase14c/ticketsense_cache/original_backup/inference_usage.json",
+   "group": "Saved answers and usage records, original copy",
+   "private": true,
+   "bytes": 216245,
+   "sha256": "efe025dc8fa8d79e55194ed219b2c5a181275252f2dd674ffd3fc12bc1afaae8"
+  },
+  {
+   "path": "submission/phase14c/ticketsense_cache/original_backup/llm_cache.json",
+   "group": "Saved answers and usage records, original copy",
+   "private": true,
+   "bytes": 153652,
+   "sha256": "369fdec5784b7bac67224b6b7463f8d2ffd27ba1df2631afa52ed1273b36a080"
+  },
+  {
+   "path": "submission/phase14c/ticketsense_cache/original_backup/phase3_dev_progress.json",
+   "group": "Saved answers and usage records, original copy",
+   "private": true,
+   "bytes": 73004,
+   "sha256": "be7b28b1534023f1eb51be8c14f3bc9da509279f9ce711447f257c01e6f90cd7"
+  },
+  {
+   "path": "submission/phase14d/ticketsense_cache/a1_checkpoint.json",
+   "group": "A1 live run",
+   "private": true,
+   "bytes": 47064,
+   "sha256": "3a8559887676297620270f6d16238898f4cd67b1d4484a313815152f1a04a675"
+  },
+  {
+   "path": "submission/phase14d/ticketsense_cache/a1_result.json",
+   "group": "A1 live run",
+   "private": true,
+   "bytes": 100087,
+   "sha256": "28ca5821bd4639c2e595d5b8757d634359002983a76479ed1f00d3808785d154"
+  },
+  {
+   "path": "submission/phase14d/ticketsense_cache/inference_usage.json",
+   "group": "A1 live run",
+   "private": true,
+   "bytes": 245590,
+   "sha256": "a29a7dd40b855f8120ba07637381884bda70eb572191dcca07759cc03d28ad04"
+  },
+  {
+   "path": "submission/phase14d/ticketsense_cache/llm_cache.json",
+   "group": "A1 live run",
+   "private": true,
+   "bytes": 175355,
+   "sha256": "f776791e054dd1c24f961af1b184f5e436b50ec5589ee1efdc9705cc830b2b3b"
+  },
+  {
+   "path": "submission/phase14d/ticketsense_cache/phase3_dev_progress.json",
+   "group": "A1 live run",
+   "private": true,
+   "bytes": 73004,
+   "sha256": "be7b28b1534023f1eb51be8c14f3bc9da509279f9ce711447f257c01e6f90cd7"
+  },
+  {
+   "path": "docs/phase11d_grouped_svm.npz",
+   "group": "SVM model file",
+   "private": true,
+   "bytes": 641466,
+   "sha256": "1980efbd4552cfd8480f43e2c34e32a355cc698d7a359da5a703307f36f34ff9"
+  },
+  {
+   "path": "ReferenceNotebookForTicketsense.ipynb",
+   "group": "Course files",
+   "private": true,
+   "bytes": 103720,
+   "sha256": "e92ac4f003945988f71ff5487b3f13b27b9b107413112c834803cc3306ae5ee8"
+  },
+  {
+   "path": "references/FDE Capstone Project_261212_115212.pdf",
+   "group": "Course files",
+   "private": true,
+   "bytes": 1471845,
+   "sha256": "467650f781ec715ff0e57b2d668025b404fa87b617b5f46022e90c1b253093f1"
+  },
+  {
+   "path": "references/MINI-CAPSTONE 1_ Guide Playbook.pdf",
+   "group": "Course files",
+   "private": true,
+   "bytes": 761687,
+   "sha256": "182dcb6d454d3666dd06e727b5dcf90491b8d8591e3eaa0f46ecdeb5394a0b53"
+  },
+  {
+   "path": "references/TicketSense_Capstone.pdf",
+   "group": "Course files",
+   "private": true,
+   "bytes": 959584,
+   "sha256": "530b6975789d851fec5b451b477d2dbe8703158e2b187362fcf29ac6d9540528"
+  },
+  {
+   "path": "submission/final_submission/README.md",
+   "group": "Submission",
+   "private": false,
+   "bytes": 4873,
+   "sha256": "a2431a7c8da621fdfe6eefb6d84f811225033e726836d0e59bc7dd3e0649fdf3"
+  },
+  {
+   "path": "submission/final_submission/requirements.txt",
+   "group": "Submission",
+   "private": false,
+   "bytes": 238,
+   "sha256": "301e444b284d48ec0e4fd61e4793335a3738e42c2d95abe8cf59fd895e8eddf4"
+  },
+  {
+   "path": "submission/final_submission/TicketSense_Final.ipynb",
+   "group": "Submission",
+   "private": false,
+   "bytes": 390392,
+   "sha256": "c3a0de3ad54a0b6813ea1fe34bb55f08872987ad2834dcf0ca59d2a1b8b17406"
+  },
+  {
+   "path": "submission/TicketSense_Final_Submission_Gireesh_Reddy_Bhavanam.zip",
+   "group": "Submission",
+   "private": false,
+   "bytes": 96796,
+   "sha256": "c06f20c9533ca969183c8b3cd12c1a0c2acb8983bde47dc67f5dd930ccb10911"
+  },
+  {
+   "path": "submission/phase14_candidate/TicketSense_Phase14A.ipynb",
+   "group": "Development and earlier notebooks",
+   "private": false,
+   "bytes": 296893,
+   "sha256": "e52694a604b21ce27131441a7e8ad8b65e0b3baf71e7728007fc30e08dd6280b"
+  },
+  {
+   "path": "submission/phase14c/earlier/TicketSense_v1_real_model_listing.ipynb",
+   "group": "Development and earlier notebooks",
+   "private": false,
+   "bytes": 344242,
+   "sha256": "8b89ed2731c384473fd049beed6ac0e6ca5b8ee0fb66b8da3b836474c4c6df32"
+  },
+  {
+   "path": "submission/phase14c/earlier/TicketSense_v2_before_A1_note.ipynb",
+   "group": "Development and earlier notebooks",
+   "private": false,
+   "bytes": 389690,
+   "sha256": "daa63d85a0b2a1e80ca6d79e5ff438e1e8881a60cd79608f18d5b4860cf8240b"
+  },
+  {
+   "path": "submission/phase14c/earlier/TicketSense_v3_simulated_listing.ipynb",
+   "group": "Development and earlier notebooks",
+   "private": false,
+   "bytes": 390636,
+   "sha256": "9c9a50d1aff704d400e1049b28e827b37c763b8cf774c1648d80717eb762b2d3"
+  },
+  {
+   "path": "submission/phase14c/TicketSense_Final.ipynb",
+   "group": "Development and earlier notebooks",
+   "private": false,
+   "bytes": 390476,
+   "sha256": "8264c3a74dc2d0a57e74d1219d0eeeac24003102815b2e1b4fed8b07446ad277"
+  },
+  {
+   "path": "submission/TicketSense_Final.ipynb",
+   "group": "Development and earlier notebooks",
+   "private": false,
+   "bytes": 445775,
+   "sha256": "302973889f308cead6e646b39347eba2b7e0d5c8edda9bd16c4bad84d9e130a1"
+  },
+  {
+   "path": "TicketSense_Final.ipynb",
+   "group": "Development and earlier notebooks",
+   "private": false,
+   "bytes": 399997,
+   "sha256": "110320390e65ce93529a916c8b9b318769173e1342c0884cb23a399b676c194e"
+  },
+  {
+   "path": "submission/phase14_candidate/baseline.json",
+   "group": "Run reports and records",
+   "private": false,
+   "bytes": 39737,
+   "sha256": "bd061dc936d121b36258c9be9f320d90c72efe24fc7c2cdf50c66cbd333b4add"
+  },
+  {
+   "path": "submission/phase14_candidate/CHANGES.md",
+   "group": "Run reports and records",
+   "private": false,
+   "bytes": 2429,
+   "sha256": "976695a1d728a11ed81d4171b78453522ee19a12812d3f16187a7701d352c447"
+  },
+  {
+   "path": "submission/phase14_candidate/MANIFEST.json",
+   "group": "Run reports and records",
+   "private": false,
+   "bytes": 2524,
+   "sha256": "25b001585a3328e5506ec447a3d41d9047b89172083ddedaffa8199340c4abff"
+  },
+  {
+   "path": "submission/phase14_candidate/PHASE14A_REPORT.md",
+   "group": "Run reports and records",
+   "private": false,
+   "bytes": 16767,
+   "sha256": "e1252588fd9790782d4fe5f1d1a60e714c66802ac2051c8598d525a3ae7e6a4a"
+  },
+  {
+   "path": "submission/phase14_candidate/README.md",
+   "group": "Run reports and records",
+   "private": false,
+   "bytes": 5556,
+   "sha256": "27fa157bc159a6f4b29752b5296453344d9dc0eced3ea04eb969023f066d1005"
+  },
+  {
+   "path": "submission/phase14_candidate/requirements.txt",
+   "group": "Run reports and records",
+   "private": false,
+   "bytes": 233,
+   "sha256": "3618e4d77792d94aeeb11467e77c7f389c907c317caa7bfa7215710ffa610a47"
+  },
+  {
+   "path": "submission/phase14_candidate/TRACEABILITY.md",
+   "group": "Run reports and records",
+   "private": false,
+   "bytes": 7184,
+   "sha256": "61a0109351e8d1d3377dcd6519c80f00248668251f57da8812ac9a5cbec288c4"
+  },
+  {
+   "path": "submission/phase14c/MANIFEST_PROPOSED.md",
+   "group": "Run reports and records",
+   "private": false,
+   "bytes": 2207,
+   "sha256": "d155b87118bc3e735dddafe2ce8ce9e900e050f05b3902fb2a1094e6678637fb"
+  },
+  {
+   "path": "submission/phase14c/PHASE14C_REPORT.md",
+   "group": "Run reports and records",
+   "private": false,
+   "bytes": 14426,
+   "sha256": "899ae1127ab5dacd9762c5dbe9e4b198a31cc709146cf709415a9d1e66d3ea09"
+  },
+  {
+   "path": "submission/phase14c/provenance.json",
+   "group": "Run reports and records",
+   "private": false,
+   "bytes": 50621,
+   "sha256": "8631b924114e592ba19dd1b6a5b3d47f9b89f601c41a717cb17f206962275b5a"
+  },
+  {
+   "path": "submission/phase14c/README.md",
+   "group": "Run reports and records",
+   "private": false,
+   "bytes": 2021,
+   "sha256": "d11fff82db72907b5df28ff798089aa169fe2a25ce59c66245280853dc2373d2"
+  },
+  {
+   "path": "submission/phase14c/run_record.json",
+   "group": "Run reports and records",
+   "private": false,
+   "bytes": 325,
+   "sha256": "efae6b5158c78c8bbd825a547c2c080f161529703d7e5811121b6dad3c18755a"
+  },
+  {
+   "path": "submission/phase14c/tools/a1_rejections.py",
+   "group": "Run reports and records",
+   "private": false,
+   "bytes": 1100,
+   "sha256": "5d6057068310a36f46352f81056a2135ffb57b673dccb40d0bd4955931e3d2c0"
+  },
+  {
+   "path": "submission/phase14c/tools/b0_literal.py",
+   "group": "Run reports and records",
+   "private": false,
+   "bytes": 2256,
+   "sha256": "1a44337858bb43888f4123da48c0c5c2b6a4d978a597abe804d160c5159e7934"
+  },
+  {
+   "path": "submission/phase14c/tools/build_notebook.py",
+   "group": "Run reports and records",
+   "private": false,
+   "bytes": 17076,
+   "sha256": "ed8200d7d96589100aabea387a4d2ef04bf056986a256afcf06fbc24c34d31fa"
+  },
+  {
+   "path": "submission/phase14c/tools/check_notebook.py",
+   "group": "Run reports and records",
+   "private": false,
+   "bytes": 7132,
+   "sha256": "f652be5d5f0e3de18476add84f8344451b5b1990756cbd95728e0e7dd0be54f7"
+  },
+  {
+   "path": "submission/phase14c/tools/make_bundle.py",
+   "group": "Run reports and records",
+   "private": false,
+   "bytes": 1592,
+   "sha256": "44add23ef2dddf546cadeabdf1a228534bf32aee7f29121717bb70d95a49d184"
+  },
+  {
+   "path": "submission/phase14c/tools/prepare_cache.py",
+   "group": "Run reports and records",
+   "private": false,
+   "bytes": 2694,
+   "sha256": "d1211f22737fb9fa8622d87418924ea1a626c3da47f4f67703157c1abe65e428"
+  },
+  {
+   "path": "submission/phase14c/tools/provenance.py",
+   "group": "Run reports and records",
+   "private": false,
+   "bytes": 7242,
+   "sha256": "9a0b29f89769e28e1d85df7ab3c3cdfb7a779b9d1a7be0fe137bee01a04766ec"
+  },
+  {
+   "path": "submission/phase14c/tools/run_notebook.py",
+   "group": "Run reports and records",
+   "private": false,
+   "bytes": 7257,
+   "sha256": "939c3cb6becfed041d187cd0a72417400ea5ade4a3103aa770d0aaa732a2649d"
+  },
+  {
+   "path": "submission/phase14c/tools/simulate_fresh.py",
+   "group": "Run reports and records",
+   "private": false,
+   "bytes": 4193,
+   "sha256": "99995ad7ad7e19d98a548bcd3e7a91561b9451e38159b3b9ffb3f73c54096b64"
+  },
+  {
+   "path": "submission/phase14d/A1_REPORT.md",
+   "group": "Run reports and records",
+   "private": false,
+   "bytes": 3543,
+   "sha256": "82c2bd4fb0ac1fe9d3170015b62c22fdab4234c2536c42e8a265b60502569b8f"
+  },
+  {
+   "path": "submission/phase14d/pre_run_hashes.txt",
+   "group": "Run reports and records",
+   "private": false,
+   "bytes": 305,
+   "sha256": "1a0b5af8affc7d120132364d132880fae9b9c588e36c77192b4a1d9f00fa9a8a"
+  },
+  {
+   "path": "submission/phase14d/PROTOCOL.md",
+   "group": "Run reports and records",
+   "private": false,
+   "bytes": 1623,
+   "sha256": "d474781abe66c7ce1e1d5ebafb9993e25a1c9bd1d95ecd3d1809a2bd711565fd"
+  },
+  {
+   "path": "submission/phase14d/run_log.txt",
+   "group": "Run reports and records",
+   "private": false,
+   "bytes": 1357,
+   "sha256": "904c937b49a5a50e0300402161dd619d45ea19b647debabf1009f95753248707"
+  },
+  {
+   "path": "submission/phase14d/tools/run_a1.py",
+   "group": "Run reports and records",
+   "private": false,
+   "bytes": 8972,
+   "sha256": "cf957cc8c8161f470a7765632ddff1e8b1c3beec636367a4dd8d437d3eba21aa"
+  },
+  {
+   "path": "submission/phase14d/tools/verify_a1.py",
+   "group": "Run reports and records",
+   "private": false,
+   "bytes": 6838,
+   "sha256": "71353d15b17781536c3be15852d981391e69539f78909e9b5d5e66e92190b7f7"
+  },
+  {
+   "path": "submission/phase14d/verification.txt",
+   "group": "Run reports and records",
+   "private": false,
+   "bytes": 4613,
+   "sha256": "1c4c31677970dcbac9c909d9ccd49d47d44edfab4acc899013c8d6a3c367f844"
+  },
+  {
+   "path": "experiments/phase13/architectures/__init__.py",
+   "group": "Agent versions and scripted tests",
+   "private": false,
+   "bytes": 2452,
+   "sha256": "583385bdc8fc8e27c23259a8795d1679236ebdcfe90bb7d67ffa287d47861c33"
+  },
+  {
+   "path": "experiments/phase13/architectures/A0/sta-031.txt",
+   "group": "Agent versions and scripted tests",
+   "private": false,
+   "bytes": 15744,
+   "sha256": "ce8533b37b0b31f1114019b484a6bb72db4ea43cd65576aae68fdba6600d2482"
+  },
+  {
+   "path": "experiments/phase13/architectures/A0/sta-034.txt",
+   "group": "Agent versions and scripted tests",
+   "private": false,
+   "bytes": 11936,
+   "sha256": "b54ac25b8530530b646626f07e1fe00b584f9755888df49f5f0d51b6e427e7a7"
+  },
+  {
+   "path": "experiments/phase13/architectures/A1/__init__.py",
+   "group": "Agent versions and scripted tests",
+   "private": false,
+   "bytes": 490,
+   "sha256": "b72d0fa64638996471807d70fdce64be5ff8838eeb26b9ee9c403d05b966b254"
+  },
+  {
+   "path": "experiments/phase13/architectures/A1/compare.py",
+   "group": "Agent versions and scripted tests",
+   "private": false,
+   "bytes": 3210,
+   "sha256": "c8bccb80b2aeb564dfead856c9a72821f9870d442db69f462f763210db50064d"
+  },
+  {
+   "path": "experiments/phase13/architectures/A1/comparison.json",
+   "group": "Agent versions and scripted tests",
+   "private": false,
+   "bytes": 72680,
+   "sha256": "f74ee08176abf6798a1e1fb381a512b148c24cba68b65aa5339f85a66dcd2de6"
+  },
+  {
+   "path": "experiments/phase13/architectures/A1/controller.py",
+   "group": "Agent versions and scripted tests",
+   "private": false,
+   "bytes": 19206,
+   "sha256": "19aa50b58d282e3b74749ae9926a415ca1a432317e7d1ccd5c1199f032014872"
+  },
+  {
+   "path": "experiments/phase13/architectures/A1/identity.json",
+   "group": "Agent versions and scripted tests",
+   "private": false,
+   "bytes": 1143,
+   "sha256": "d0316b62696751720b98ffa2e78037c6ecc95c8cf36cd16158f4a80f5419d74d"
+  },
+  {
+   "path": "experiments/phase13/architectures/A1/PHASE13C.md",
+   "group": "Agent versions and scripted tests",
+   "private": false,
+   "bytes": 12580,
+   "sha256": "d408d7c19a3c6bce55bb8b52f5773116e149ccf4b91e5408053b734f88cb3026"
+  },
+  {
+   "path": "experiments/phase13/architectures/A1/README.md",
+   "group": "Agent versions and scripted tests",
+   "private": false,
+   "bytes": 232,
+   "sha256": "53792d79514ae19f7d87e78c04a24c2c04d8b5990a212fb99aaf0358dc5293b2"
+  },
+  {
+   "path": "experiments/phase13/architectures/A1/test_a1.py",
+   "group": "Agent versions and scripted tests",
+   "private": false,
+   "bytes": 11654,
+   "sha256": "306f9d48b1b1f5aa2ca1fe628a8efac814f83c4a149b48962a01670de92c14fe"
+  },
+  {
+   "path": "experiments/phase13/architectures/A1/verifier.py",
+   "group": "Agent versions and scripted tests",
+   "private": false,
+   "bytes": 18409,
+   "sha256": "f1cfa8c8a5ebcaca261b81823d1fe3161bca9737b6c0295049bee4b7c27a6484"
+  },
+  {
+   "path": "experiments/phase13/architectures/B0/sta-031.txt",
+   "group": "Agent versions and scripted tests",
+   "private": false,
+   "bytes": 16284,
+   "sha256": "187f4eeaef311c2b0ecfb9cef0e81b116ce79a891e5f09861cff0d9e620b2fd3"
+  },
+  {
+   "path": "experiments/phase13/architectures/B0/sta-034.txt",
+   "group": "Agent versions and scripted tests",
+   "private": false,
+   "bytes": 16888,
+   "sha256": "697cf2c4c24dca0ca8b4dddeb1f8b45cec0950ebfefec803071ebf98f7ce5be3"
+  },
+  {
+   "path": "experiments/phase13/architectures/B1/__init__.py",
+   "group": "Agent versions and scripted tests",
+   "private": false,
+   "bytes": 576,
+   "sha256": "5fb1b9acb2ab18379b3727006fa809e05d9d745181112671ac10148e2fdbaff9"
+  },
+  {
+   "path": "experiments/phase13/architectures/B1/compare.py",
+   "group": "Agent versions and scripted tests",
+   "private": false,
+   "bytes": 2781,
+   "sha256": "dfd7f4c51b1b28885dcd209a6b5b42460def67c32cfc817ad94c02c30d09a488"
+  },
+  {
+   "path": "experiments/phase13/architectures/B1/comparison.json",
+   "group": "Agent versions and scripted tests",
+   "private": false,
+   "bytes": 79448,
+   "sha256": "ed775e4f125d4dd1580065550a162b261ed429fac756aaa15886c1e702d86482"
+  },
+  {
+   "path": "experiments/phase13/architectures/B1/controller.py",
+   "group": "Agent versions and scripted tests",
+   "private": false,
+   "bytes": 18103,
+   "sha256": "60deca7321d215a8ab87ae59dbcec88c95e371e8d0f610abeb7356f20bcc7e9b"
+  },
+  {
+   "path": "experiments/phase13/architectures/B1/identity.json",
+   "group": "Agent versions and scripted tests",
+   "private": false,
+   "bytes": 1641,
+   "sha256": "01eb3a83bef446fd926f386571396e488f359cd74976045cead55193ebaec4e9"
+  },
+  {
+   "path": "experiments/phase13/architectures/B1/PHASE13D.md",
+   "group": "Agent versions and scripted tests",
+   "private": false,
+   "bytes": 11973,
+   "sha256": "b2cadc4c43fa4ca2b2d0b9184dae0e3fa4c4fcde82b0c99202728fc23695345a"
+  },
+  {
+   "path": "experiments/phase13/architectures/B1/README.md",
+   "group": "Agent versions and scripted tests",
+   "private": false,
+   "bytes": 206,
+   "sha256": "8672158269cfeb2a2aff8320ff592bd2376a546c42e8fa82a1911b1af631fc75"
+  },
+  {
+   "path": "experiments/phase13/architectures/B1/resolution.py",
+   "group": "Agent versions and scripted tests",
+   "private": false,
+   "bytes": 10025,
+   "sha256": "b9d539bb6857912d105f25513773e9a4d15b929b4b0e2c99618b24ec838d1dbf"
+  },
+  {
+   "path": "experiments/phase13/architectures/B1/test_b1.py",
+   "group": "Agent versions and scripted tests",
+   "private": false,
+   "bytes": 9326,
+   "sha256": "447de2184ebd65273e2f8940c5678590ef569dc99119002a23a482ee933e44c6"
+  },
+  {
+   "path": "experiments/phase13/architectures/B1_1/__init__.py",
+   "group": "Agent versions and scripted tests",
+   "private": false,
+   "bytes": 2026,
+   "sha256": "311e68e056722c562bd431beec23e6bf0ed1bc724dc9d5b55e4fbfda3e072f74"
+  },
+  {
+   "path": "experiments/phase13/architectures/B1_1/freeze.py",
+   "group": "Agent versions and scripted tests",
+   "private": false,
+   "bytes": 2262,
+   "sha256": "6acce524ff4522312668ea5b7260956addc243242bc8aa54550aefbe6388050e"
+  },
+  {
+   "path": "experiments/phase13/architectures/B1_1/identity.json",
+   "group": "Agent versions and scripted tests",
+   "private": false,
+   "bytes": 7149,
+   "sha256": "f1bea1421334da6cde04cbd14114cde12fccbb0b0207c497cdac20803f16031b"
+  },
+  {
+   "path": "experiments/phase13/architectures/B1_1/READINESS.md",
+   "group": "Agent versions and scripted tests",
+   "private": false,
+   "bytes": 10634,
+   "sha256": "7149863634afc96d8dd71340ba99047a9997fc772dc22d22432f13a556e4b60c"
+  },
+  {
+   "path": "experiments/phase13/architectures/B1_1/test_context.py",
+   "group": "Agent versions and scripted tests",
+   "private": false,
+   "bytes": 2346,
+   "sha256": "c947ab2a9a42f8f35173bbf47fdb455f277854cc6f9d3f9de9391001927d79fb"
+  },
+  {
+   "path": "experiments/phase13/architectures/B1_1/validate.py",
+   "group": "Agent versions and scripted tests",
+   "private": false,
+   "bytes": 3867,
+   "sha256": "a74c4e42069996539011950d44b580077a8f4d279bfff06c65777fb749ba1aaa"
+  },
+  {
+   "path": "experiments/phase13/architectures/B1_1/validation.json",
+   "group": "Agent versions and scripted tests",
+   "private": false,
+   "bytes": 463339,
+   "sha256": "b655733e94b6681ad3d2f1c1e52f038bea54b26614231e06589fc5e877ce1a60"
+  },
+  {
+   "path": "experiments/phase13/development/cases.json",
+   "group": "Agent versions and scripted tests",
+   "private": false,
+   "bytes": 47520,
+   "sha256": "311b58004053f23520e4279ef8292949a0efd5b1e636290f6ff671b9a93812bb"
+  },
+  {
+   "path": "experiments/phase13/development/tapes.py",
+   "group": "Agent versions and scripted tests",
+   "private": false,
+   "bytes": 3246,
+   "sha256": "caa09c05afa2ba9c086f89d429b5c2f9534bb81aab4735687a34086748fc49cc"
+  },
+  {
+   "path": "experiments/phase13/evaluation/checks.py",
+   "group": "Agent versions and scripted tests",
+   "private": false,
+   "bytes": 5638,
+   "sha256": "778e72cad7f0037af38b811844e32b38fc6fb8c9fd9d7a6ac10a2b8428e0014a"
+  },
+  {
+   "path": "experiments/phase13/evaluation/holdout.md",
+   "group": "Agent versions and scripted tests",
+   "private": false,
+   "bytes": 7921,
+   "sha256": "470b4369156f7a734444c445f5c6dc1c4415461188f5815d145bf4d19b4a431f"
+  },
+  {
+   "path": "experiments/phase13/evaluation/protocol.json",
+   "group": "Agent versions and scripted tests",
+   "private": false,
+   "bytes": 1184,
+   "sha256": "21e87815531fe2c72c9a25e737da11bb5015511508e6e54d3f41e6523a6e72ab"
+  },
+  {
+   "path": "experiments/phase13/evaluation/scripted_results.json",
+   "group": "Agent versions and scripted tests",
+   "private": false,
+   "bytes": 189778,
+   "sha256": "229471cb7b3808ae71ac54fb9de4462cb5a7d6a0b33f0036e1b08532a94f9853"
+  },
+  {
+   "path": "experiments/phase13/harness.py",
+   "group": "Agent versions and scripted tests",
+   "private": false,
+   "bytes": 8270,
+   "sha256": "cac99de49db7a749db2a863f58452fa1ffd6ab8a6e02e68af2b041c110979a09"
+  },
+  {
+   "path": "experiments/phase13/integrity.py",
+   "group": "Agent versions and scripted tests",
+   "private": false,
+   "bytes": 2209,
+   "sha256": "9ed16bd6acd52f9f105ee4294b14a15b240ccadc8c802e617f52f4d8393090c4"
+  },
+  {
+   "path": "experiments/phase13/manifests/foundation.json",
+   "group": "Agent versions and scripted tests",
+   "private": false,
+   "bytes": 5133,
+   "sha256": "bc5f7be15d069a2180a7e55cb956fadca2dd0d55e77ef01811171422a3c6b521"
+  },
+  {
+   "path": "experiments/phase13/README.md",
+   "group": "Agent versions and scripted tests",
+   "private": false,
+   "bytes": 9142,
+   "sha256": "0213c3b2b07126b6821bae99ef64cc5a292df8e5b01c4fdd501cedbaf08369e2"
+  },
+  {
+   "path": "experiments/phase13/tests/screen.py",
+   "group": "Agent versions and scripted tests",
+   "private": false,
+   "bytes": 1908,
+   "sha256": "f8acabc3c218c7c5c88daaf0aa42ad0e173e7fe2b5df2f14ff61dc47cd367763"
+  },
+  {
+   "path": "experiments/phase13/tests/test_foundation.py",
+   "group": "Agent versions and scripted tests",
+   "private": false,
+   "bytes": 5986,
+   "sha256": "e782b8f39f9436509e3a08719792053c1908d05fc575c706ff48f3de29d0c62e"
+  },
+  {
+   "path": "experiments/phase13f1/amendment.json",
+   "group": "Agent versions and scripted tests",
+   "private": false,
+   "bytes": 1935,
+   "sha256": "a221f0df92067edc7a3aa37f816e3294d169e0f27d1ca5cd4fd653412ad90e02"
+  },
+  {
+   "path": "experiments/phase13f1/custody.template.json",
+   "group": "Agent versions and scripted tests",
+   "private": false,
+   "bytes": 1280,
+   "sha256": "66c8c5e23c99ccf12057761e1e58822a280b0dc0360430d6a666d7ee2f82e3d3"
+  },
+  {
+   "path": "experiments/phase13f1/README.md",
+   "group": "Agent versions and scripted tests",
+   "private": false,
+   "bytes": 14189,
+   "sha256": "ea1a19a10d685fa33130440c345bc5606aa069f2292bd0bdca0b1c840a117bf3"
+  },
+  {
+   "path": "experiments/phase13f1/runner.py",
+   "group": "Agent versions and scripted tests",
+   "private": false,
+   "bytes": 11905,
+   "sha256": "7279c49b95c4b33f8f0df34672c908a757eb06e568e72dbea324245c30b3b2e7"
+  },
+  {
+   "path": "experiments/phase13f1/schemas.py",
+   "group": "Agent versions and scripted tests",
+   "private": false,
+   "bytes": 3573,
+   "sha256": "e2c78f3bcebf0c6d6e1ce715a86eefa1740f1d86bb996688d1ed0b7d5e4e4846"
+  },
+  {
+   "path": "experiments/phase13f1/scoring.py",
+   "group": "Agent versions and scripted tests",
+   "private": false,
+   "bytes": 1685,
+   "sha256": "befb9a9f6bbe46b8f1a81002299c08026fb2626b21220945194ccdb51c8d43de"
+  },
+  {
+   "path": "experiments/phase13f1/test_runner.py",
+   "group": "Agent versions and scripted tests",
+   "private": false,
+   "bytes": 9245,
+   "sha256": "4105c45bd2333aef45d0df621856a3a06c64f9043cb0bf97eb889e86ac67691a"
+  },
+  {
+   "path": "docs/architecture_decisions.md",
+   "group": "Evidence and design documents",
+   "private": false,
+   "bytes": 13888,
+   "sha256": "37c53cae67942cc5248a68bab1b3259f419c6d2d746d225f06c10839579b368b"
+  },
+  {
+   "path": "docs/data_contracts.md",
+   "group": "Evidence and design documents",
+   "private": false,
+   "bytes": 15533,
+   "sha256": "0c860e33c7eab04b46e5e702b7ff30a45761f55d5668835259d593fef50f7bde"
+  },
+  {
+   "path": "docs/dev_accounting_recovery.md",
+   "group": "Evidence and design documents",
+   "private": false,
+   "bytes": 11350,
+   "sha256": "aababc2c2f21771c65ac675db7cf532e6c8d45b392c2ce5e3e657ed5c18027aa"
+  },
+  {
+   "path": "docs/final_execution_plan.md",
+   "group": "Evidence and design documents",
+   "private": false,
+   "bytes": 12999,
+   "sha256": "03a05b0bfc7b724209f20f64b7b680fa605731f2c682900f301b2a0acbd33c4b"
+  },
+  {
+   "path": "docs/final_project_closure.md",
+   "group": "Evidence and design documents",
+   "private": false,
+   "bytes": 11588,
+   "sha256": "ecbf709c76305bc4ef82f1ec998d5d0729f9ce4bca5b564be6a283f5e98740ae"
+  },
+  {
+   "path": "docs/HLD.md",
+   "group": "Evidence and design documents",
+   "private": false,
+   "bytes": 11002,
+   "sha256": "9b02f63491b911a48b0e4fcf781813af34b969326231207b892913aa243f54b4"
+  },
+  {
+   "path": "docs/implementation_plan.md",
+   "group": "Evidence and design documents",
+   "private": false,
+   "bytes": 10012,
+   "sha256": "4dfc0602ba36518ff63ba7ee0b5012559a35641cb002b195454e024bd7d8bb4b"
+  },
+  {
+   "path": "docs/inference_budget.md",
+   "group": "Evidence and design documents",
+   "private": false,
+   "bytes": 19244,
+   "sha256": "3d4fe001a6bd28836e9c8869d3a9ec02b73b576171d00f3033665773692b8f0b"
+  },
+  {
+   "path": "docs/LLD.md",
+   "group": "Evidence and design documents",
+   "private": false,
+   "bytes": 24067,
+   "sha256": "e8fd61eb354ea50e768f621b21b4d3b3cd5db53ead278c824ed8dffe1ccfc56d"
+  },
+  {
+   "path": "docs/phase10a_small_benchmark.md",
+   "group": "Evidence and design documents",
+   "private": false,
+   "bytes": 9898,
+   "sha256": "236e2cab410c798e5cf377bea7496b0ad778bec131ba45962703a076555c52d0"
+  },
+  {
+   "path": "docs/phase10a_small_checkpoint.json",
+   "group": "Evidence and design documents",
+   "private": false,
+   "bytes": 26178,
+   "sha256": "dc14e944d4dbeb4ddd8ac0ebf79d1fb5d803eb995f8a9943c11a084dddfee112"
+  },
+  {
+   "path": "docs/phase10b_large_benchmark.md",
+   "group": "Evidence and design documents",
+   "private": false,
+   "bytes": 7935,
+   "sha256": "748cbba3251e21331066ea4639fe3b07ecee159c2bc8c4a8d71d0d387dbfe985"
+  },
+  {
+   "path": "docs/phase10b_large_checkpoint.json",
+   "group": "Evidence and design documents",
+   "private": false,
+   "bytes": 52176,
+   "sha256": "5b85cdc1c7fd2fd92d5c9cd913fe1e522a1c5ff847cb023a5fcd4b120a41d2f1"
+  },
+  {
+   "path": "docs/phase11_api_checkpoint.json",
+   "group": "Evidence and design documents",
+   "private": false,
+   "bytes": 4134,
+   "sha256": "6a14eac5e3ede1396851926a18078d8ee42ea366b5180f73f872171b2ed600c4"
+  },
+  {
+   "path": "docs/phase11_live_validation.md",
+   "group": "Evidence and design documents",
+   "private": false,
+   "bytes": 3441,
+   "sha256": "c70d20a4d962363d66c0a3a826e4ccb2bac56d3a32527da1d82fc6c41183ffd4"
+  },
+  {
+   "path": "docs/phase11a_readiness.md",
+   "group": "Evidence and design documents",
+   "private": false,
+   "bytes": 13202,
+   "sha256": "0c25bb14077cf9027bb2f6fb9ea3978be80ee3c2375bd6a4409e10882a6038fa"
+  },
+  {
+   "path": "docs/phase11d_classification_optimization.md",
+   "group": "Evidence and design documents",
+   "private": false,
+   "bytes": 29713,
+   "sha256": "3d914a122e08b090d9ebbb62347671fe397b8f538d3ffcb7af0dac86e3e8636a"
+  },
+  {
+   "path": "docs/phase11d_dev_checkpoint.json",
+   "group": "Evidence and design documents",
+   "private": false,
+   "bytes": 87762,
+   "sha256": "802f8f146829fa21653afadefbcd8f9c40932b9a62cd5cb384d4c01f8d02afff"
+  },
+  {
+   "path": "docs/phase11d_grouped_independent_checkpoint.json",
+   "group": "Evidence and design documents",
+   "private": false,
+   "bytes": 52359,
+   "sha256": "f3f0885fbf497d6efd129760c8e5d9ed8fbadf9c30a6b122e26daa179128b403"
+  },
+  {
+   "path": "docs/phase11d_grouped_remediation_checkpoint.json",
+   "group": "Evidence and design documents",
+   "private": false,
+   "bytes": 2390447,
+   "sha256": "ef14e8e3e0eb56e1cc8a05058918dc4682bd4147b93ea60dada1f4f8384b5d19"
+  },
+  {
+   "path": "docs/phase11d_grouped_svm_manifest.json",
+   "group": "Evidence and design documents",
+   "private": false,
+   "bytes": 4920,
+   "sha256": "2169d28dd776d8a7633036ecc2c56dc76b66b6ceacd29445170ad53e4086489d"
+  },
+  {
+   "path": "docs/phase11d_hybrid_investigation.md",
+   "group": "Evidence and design documents",
+   "private": false,
+   "bytes": 12115,
+   "sha256": "af0ccaa836f60522e906d316a6956de8689db234bd1193f7a0351a74ff3321dc"
+  },
+  {
+   "path": "docs/phase11d_hybrid_results.json",
+   "group": "Evidence and design documents",
+   "private": false,
+   "bytes": 124709,
+   "sha256": "6cc8015bc24357b08f799bd1fe4d111f279bc8e1cf52e6bc7a45972796255f5f"
+  },
+  {
+   "path": "docs/phase11d_independent_checkpoint.json",
+   "group": "Evidence and design documents",
+   "private": false,
+   "bytes": 34264,
+   "sha256": "4791707865c0b844b820a6c3da4c4501b849d9d0705321c9ab8972d48126688e"
+  },
+  {
+   "path": "docs/phase11d_independent_validation.md",
+   "group": "Evidence and design documents",
+   "private": false,
+   "bytes": 26584,
+   "sha256": "1765580cd15c3ae31c62e1eb2cbd3dde49724d5a2b4fabddf66b12aa2a8d98b7"
+  },
+  {
+   "path": "docs/phase11d_paired_checkpoint.json",
+   "group": "Evidence and design documents",
+   "private": false,
+   "bytes": 123311,
+   "sha256": "8cacc73695c24e483d7c1ae7bfb413d43b290e06cff7e97e3ada877457132ac1"
+  },
+  {
+   "path": "docs/phase11d_paired_evaluation.md",
+   "group": "Evidence and design documents",
+   "private": false,
+   "bytes": 17099,
+   "sha256": "d7b97fca62a673c943ddcd23244094741be0a9c91c2ec1b34708d0b875097bbf"
+  },
+  {
+   "path": "docs/phase12_evidence.json",
+   "group": "Evidence and design documents",
+   "private": false,
+   "bytes": 3274,
+   "sha256": "7ad18afdc2161ac957b0be6213b74d42b6250b92eaa3a9cc80a3e7f5f1d65565"
+  },
+  {
+   "path": "docs/phase12_metrics.json",
+   "group": "Evidence and design documents",
+   "private": false,
+   "bytes": 4387,
+   "sha256": "61b8105543d960e8b2722b2836cb895edcbc1ada78bbe03a635ebeddbbc2ed33"
+  },
+  {
+   "path": "docs/phase12_readiness.md",
+   "group": "Evidence and design documents",
+   "private": false,
+   "bytes": 9534,
+   "sha256": "5733cc38b6af0c46951ceff1841f828e1c8fe8b905c606148491fbf2229060a5"
+  },
+  {
+   "path": "docs/phase12b_adversarial_suite.json",
+   "group": "Evidence and design documents",
+   "private": false,
+   "bytes": 9768,
+   "sha256": "2e6e2d1ec0bbadddd38a5d8057ba5f89fbb68fa90eb3844ee07a26f7888a0857"
+  },
+  {
+   "path": "docs/phase12b_challenge_checkpoint.json",
+   "group": "Evidence and design documents",
+   "private": false,
+   "bytes": 109783,
+   "sha256": "4e51f9986a70478476fb834bc11a27f7826623d3f3a10ba096e59e1c47f78bc7"
+  },
+  {
+   "path": "docs/phase12b_challenge_dataset.json",
+   "group": "Evidence and design documents",
+   "private": false,
+   "bytes": 64331,
+   "sha256": "c1104a87b624ecfedb63177b2640d69016a165d1f6dccc356acfe5224bf8fb38"
+  },
+  {
+   "path": "docs/phase12b_external_generalization.md",
+   "group": "Evidence and design documents",
+   "private": false,
+   "bytes": 15061,
+   "sha256": "79438ce8f4799021dfc1d83b53d51682590106cdc61e992f85c2e4a34b288445"
+  },
+  {
+   "path": "docs/phase12b_protocol_freeze.json",
+   "group": "Evidence and design documents",
+   "private": false,
+   "bytes": 1216,
+   "sha256": "8d68aa5e3cbc0a7d652fb206ad9ccc99dbb196bc41b3e569bdbe680bbd6e1676"
+  },
+  {
+   "path": "docs/phase12d_agent_comparison.json",
+   "group": "Evidence and design documents",
+   "private": false,
+   "bytes": 8087,
+   "sha256": "7639b698169d6cef496629120cbe05462a1d755222e94aee57e65bede9eec5f7"
+  },
+  {
+   "path": "docs/phase12d_agent_root_cause_analysis.md",
+   "group": "Evidence and design documents",
+   "private": false,
+   "bytes": 13808,
+   "sha256": "97224e76bd89f328bfef043c7f4dc9f34ab81bf4ca9ab2dc8cc8160b22c74bed"
+  },
+  {
+   "path": "docs/phase12d_agent_ticket_analysis.csv",
+   "group": "Evidence and design documents",
+   "private": false,
+   "bytes": 8731,
+   "sha256": "527643f7b7d887516fe2f54aec8515e5dd13d2af777c5d744a1bbfaf8021ad62"
+  },
+  {
+   "path": "docs/phase12d_agent_ticket_analysis.json",
+   "group": "Evidence and design documents",
+   "private": false,
+   "bytes": 100987,
+   "sha256": "1131d776f3b59e3d6ae4d3844e467b019f949aa1071d2a18acfc5a0ab28ed357"
+  },
+  {
+   "path": "docs/phase12e_architecture_proposal.md",
+   "group": "Evidence and design documents",
+   "private": false,
+   "bytes": 3488,
+   "sha256": "ee4ddf1e93a7fe4548b6b71bc4328ec18566aa9eb0bafa8db09d2aa4ecc3fbe2"
+  },
+  {
+   "path": "docs/phase12e_business_decision_table.json",
+   "group": "Evidence and design documents",
+   "private": false,
+   "bytes": 8519,
+   "sha256": "8b9220df37a6be9466de372c7fe96b47a35e9dc69f0db67f8fd21eea3c80b3c5"
+  },
+  {
+   "path": "docs/phase12e_independent_validation_plan.md",
+   "group": "Evidence and design documents",
+   "private": false,
+   "bytes": 3289,
+   "sha256": "17d676d87ae5096aef74da527d4affddda851180113a0632b02213bafe84f056"
+  },
+  {
+   "path": "docs/phase12e_policy_decision_audit.md",
+   "group": "Evidence and design documents",
+   "private": false,
+   "bytes": 8118,
+   "sha256": "a3733ce6f614c315519201c709126c7beeedd6db13a76cd93ec5c83aa593f9e4"
+  },
+  {
+   "path": "docs/phase13a/design.md",
+   "group": "Evidence and design documents",
+   "private": false,
+   "bytes": 12156,
+   "sha256": "40ee8a13cfef417e877e6c4ef4dd648cf619f2d5d0ec7ae2e83e45e3bc83dbc8"
+  },
+  {
+   "path": "docs/phase13a/evidence.json",
+   "group": "Evidence and design documents",
+   "private": false,
+   "bytes": 10265,
+   "sha256": "08e1bafcc228cb2f83e23110330de8406a408d96c0c6c501616dfd8f2ab18a01"
+  },
+  {
+   "path": "docs/phase13a/protocol.md",
+   "group": "Evidence and design documents",
+   "private": false,
+   "bytes": 14414,
+   "sha256": "4356ef74a10740f59cdca12492233d6b51291ab4b272c84c4e07e2e05d9a64ec"
+  },
+  {
+   "path": "docs/phase13a/README.md",
+   "group": "Evidence and design documents",
+   "private": false,
+   "bytes": 9152,
+   "sha256": "6c38c75563192480e56b5d6b8d49c9d97c9757b272cc5db963df92921370362b"
+  },
+  {
+   "path": "docs/phase13f0_completion_seal.json",
+   "group": "Evidence and design documents",
+   "private": false,
+   "bytes": 2721,
+   "sha256": "58fde6a16540c82488ab4dbb69e47ae541ee0ff1b840c37fcec8a5701e027f3d"
+  },
+  {
+   "path": "docs/phase13f0_readiness.md",
+   "group": "Evidence and design documents",
+   "private": false,
+   "bytes": 23014,
+   "sha256": "6a55af89b76f90146a2ebd3fc2dbb71181214779aeebbb3c95d7d06b5901b3de"
+  },
+  {
+   "path": "docs/phase13f1_academic_audit.md",
+   "group": "Evidence and design documents",
+   "private": false,
+   "bytes": 15686,
+   "sha256": "dcd0ba16671c1f2e2a5e7fed7e51fce47c08b153b98cfd004407829883fd25bc"
+  },
+  {
+   "path": "docs/phase13f1_submission_plan.md",
+   "group": "Evidence and design documents",
+   "private": false,
+   "bytes": 11563,
+   "sha256": "918c7dfe0150d6c29ef3696f67a407a4caf824c3297c6fe071054acc601fada7"
+  },
+  {
+   "path": "docs/phase14b/checks/a1_budget.py",
+   "group": "Evidence and design documents",
+   "private": false,
+   "bytes": 5520,
+   "sha256": "c989797c1fcd0ccbc583e916c97878845a3a5467ec42b1fb6584046d908d2817"
+  },
+  {
+   "path": "docs/phase14b/checks/a1_contract.py",
+   "group": "Evidence and design documents",
+   "private": false,
+   "bytes": 11047,
+   "sha256": "ed03e06a8715792d7c00df89cc7e84d516279be1c037046b513f1052c3bda2f1"
+  },
+  {
+   "path": "docs/phase14b/checks/common.py",
+   "group": "Evidence and design documents",
+   "private": false,
+   "bytes": 2134,
+   "sha256": "e8068bc7e4534d28c7a88283866556dc7a18659c87bd1658271cb58dcb9383ef"
+  },
+  {
+   "path": "docs/phase14b/checks/coverage.py",
+   "group": "Evidence and design documents",
+   "private": false,
+   "bytes": 2471,
+   "sha256": "757da3fee3e8f70430e5b9e6a0cc794a845fc501d3cb1e65c51bc174cd18cf0d"
+  },
+  {
+   "path": "docs/phase14b/checks/order_id_wording.py",
+   "group": "Evidence and design documents",
+   "private": false,
+   "bytes": 1536,
+   "sha256": "bcc79a2478634fbc614834ed0101f025fd97caa042777f608d62a6f8caf54887"
+  },
+  {
+   "path": "docs/phase14b/checks/rehearsal.py",
+   "group": "Evidence and design documents",
+   "private": false,
+   "bytes": 4541,
+   "sha256": "c2086f033add3e239bc2cd11df96aead605e42462c08b6802a8b42a01ecefa10"
+  },
+  {
+   "path": "docs/phase14b/PHASE14B_READINESS.md",
+   "group": "Evidence and design documents",
+   "private": false,
+   "bytes": 22935,
+   "sha256": "4390f9f136439aab0e9e1df3c61120307ceae53b702dbcb736fb515775871494"
+  },
+  {
+   "path": "docs/phase15a/analyze_b0.py",
+   "group": "Evidence and design documents",
+   "private": false,
+   "bytes": 31024,
+   "sha256": "5d8a59a923e5f9956b0f6aa218bf1cc7fcfd373c5eb5320bf3e78e0cd9f36ec8"
+  },
+  {
+   "path": "docs/phase15a/B0_ARCHITECTURE_RECOMMENDATIONS.md",
+   "group": "Evidence and design documents",
+   "private": false,
+   "bytes": 4876,
+   "sha256": "a0dd27255dca70f9bb92bb195b7c356d7b6968097999eea521f23c6433c75f56"
+  },
+  {
+   "path": "docs/phase15a/B0_ROOT_CAUSE_ANALYSIS.md",
+   "group": "Evidence and design documents",
+   "private": false,
+   "bytes": 12625,
+   "sha256": "c2faae38d51435389829ec62df1ceffc895ece549d047468c1198dfd56ecbb7a"
+  },
+  {
+   "path": "docs/phase15a/B0_TICKET_LEVEL_ANALYSIS.csv",
+   "group": "Evidence and design documents",
+   "private": false,
+   "bytes": 80301,
+   "sha256": "8f546b66d69e81a612a2576c8095531f4e15d6dcbe7ed509c93d105ad764a1db"
+  },
+  {
+   "path": "docs/phase15a/B0_TICKET_LEVEL_ANALYSIS.json",
+   "group": "Evidence and design documents",
+   "private": false,
+   "bytes": 132300,
+   "sha256": "c69cfbfb7af1fcdeb65c3c4f77107c168f0c2b1b2fc88742501bb4d008c77d90"
+  },
+  {
+   "path": "docs/phase15a/B0_TRANSITION_MATRIX.json",
+   "group": "Evidence and design documents",
+   "private": false,
+   "bytes": 4531,
+   "sha256": "dc7637367db958e6203a27870ddbce1074ea7d530726e6962136d4e0b2a1ff69"
+  },
+  {
+   "path": "docs/phase15a/B0_VERIFICATION_ABLATION.json",
+   "group": "Evidence and design documents",
+   "private": false,
+   "bytes": 6922,
+   "sha256": "bd4a87e7fde12f32c94df84a422f85f3e36c01e7f57591f23e0435779830e727"
+  },
+  {
+   "path": "docs/phase16/cost_reconciliation.json",
+   "group": "Evidence and design documents",
+   "private": false,
+   "bytes": 4660,
+   "sha256": "c176287b90e3b022f5858b41a25f97152736dadace6d079055fccb58e433532e"
+  },
+  {
+   "path": "docs/phase2_completion.md",
+   "group": "Evidence and design documents",
+   "private": false,
+   "bytes": 12111,
+   "sha256": "3a62248219f2dbac4568a42e8ba024e18306bb7a0e5ea0fe680308bc758d5709"
+  },
+  {
+   "path": "docs/phase3_completion.md",
+   "group": "Evidence and design documents",
+   "private": false,
+   "bytes": 3867,
+   "sha256": "8402b7afc3b22fe63fb8f015fc4128444cbe437230dcedfd8df327c99952e707"
+  },
+  {
+   "path": "docs/phase4_completion.md",
+   "group": "Evidence and design documents",
+   "private": false,
+   "bytes": 10262,
+   "sha256": "fb67efe42e644f02514d4cd167236750a1ef98f24dd4d95130218834693582eb"
+  },
+  {
+   "path": "docs/phase5_completion.md",
+   "group": "Evidence and design documents",
+   "private": false,
+   "bytes": 33960,
+   "sha256": "c4ad25e3c9dfde09f423ff49c81baa2fe441f6a73ca37036b7674d35c613e58e"
+  },
+  {
+   "path": "docs/phase5_design_notes.md",
+   "group": "Evidence and design documents",
+   "private": false,
+   "bytes": 3161,
+   "sha256": "5c39e4eca6f75b08387033bd5f046f30bf70eed61df4ab59635cd295a3d390ad"
+  },
+  {
+   "path": "docs/phase6_completion.md",
+   "group": "Evidence and design documents",
+   "private": false,
+   "bytes": 19083,
+   "sha256": "0117952f0e173ada149647d56627d4333a4f516bb59192bf52b464fbfc80254a"
+  },
+  {
+   "path": "docs/phase6_design_notes.md",
+   "group": "Evidence and design documents",
+   "private": false,
+   "bytes": 2959,
+   "sha256": "1ab7c42aad311c9ad3765ce51143fc8e7fef04fe10627329a58ec9f9c4744e9c"
+  },
+  {
+   "path": "docs/phase7_completion.md",
+   "group": "Evidence and design documents",
+   "private": false,
+   "bytes": 10342,
+   "sha256": "98e49239961c2ba02a0c7270e4785e13fe38142deacc8b4e01c01c6811e277aa"
+  },
+  {
+   "path": "docs/phase8_completion.md",
+   "group": "Evidence and design documents",
+   "private": false,
+   "bytes": 8220,
+   "sha256": "61f43452580b6bd1f5a9aab994f3380bd7982f3b1692361609462a65c34950d1"
+  },
+  {
+   "path": "docs/phase9_completion.md",
+   "group": "Evidence and design documents",
+   "private": false,
+   "bytes": 12210,
+   "sha256": "0a0591f3a59cfc699bc15751ad702d88b9836f3fc5865efc2eb7cbe33a65c258"
+  },
+  {
+   "path": "docs/phase9a_remediation.md",
+   "group": "Evidence and design documents",
+   "private": false,
+   "bytes": 8681,
+   "sha256": "97cfcc076308020b763ee5087240247b9795468386e80c8c74e40fa27a7c5d31"
+  },
+  {
+   "path": "docs/phase9b_9c_completion.md",
+   "group": "Evidence and design documents",
+   "private": false,
+   "bytes": 34738,
+   "sha256": "819bced8e28cad2207b93c45645c4d5ab3b8388da6b4f84f1c6a2d218ce81d30"
+  },
+  {
+   "path": "docs/phase9d_optimization.md",
+   "group": "Evidence and design documents",
+   "private": false,
+   "bytes": 11731,
+   "sha256": "3d7a31923c7ba7092badef2828534faf5c9d1e57898a32e4178472bccfa44232"
+  },
+  {
+   "path": "docs/phase9e_live_validation.md",
+   "group": "Evidence and design documents",
+   "private": false,
+   "bytes": 36187,
+   "sha256": "087eaad8139662ee9c6256288caa85b017f739593c4e30e2e7db453a4ff573ea"
+  },
+  {
+   "path": "docs/requirements_traceability.md",
+   "group": "Evidence and design documents",
+   "private": false,
+   "bytes": 19029,
+   "sha256": "6c8546bdbbb340aa7f52cdf18ba6ed54791c404addcebc71c43d50a71c9b59c2"
+  },
+  {
+   "path": "docs/risk_register.md",
+   "group": "Evidence and design documents",
+   "private": false,
+   "bytes": 13736,
+   "sha256": "98c833a5cf73340d8c54bf1d07680eef9ac0226c25eef504e7112ef41ff02741"
+  },
+  {
+   "path": "docs/sequence_diagrams.md",
+   "group": "Evidence and design documents",
+   "private": false,
+   "bytes": 8510,
+   "sha256": "cf8b691858608febaaaae89ef4748525bea12253275c329298dcaea6275fc965"
+  },
+  {
+   "path": "docs/source_review.md",
+   "group": "Evidence and design documents",
+   "private": false,
+   "bytes": 19036,
+   "sha256": "ac1b463f7d61f6a66968926a9e12d4902e4670a6f66d7fe3394732c1ca67305f"
+  }
+ ]
+}

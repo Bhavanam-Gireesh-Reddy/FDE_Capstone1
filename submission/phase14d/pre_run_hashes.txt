@@ -1,0 +1,3 @@
+d474781abe66c7ce1e1d5ebafb9993e25a1c9bd1d95ecd3d1809a2bd711565fd *submission/phase14d/PROTOCOL.md
+cf957cc8c8161f470a7765632ddff1e8b1c3beec636367a4dd8d437d3eba21aa *submission/phase14d/tools/run_a1.py
+71353d15b17781536c3be15852d981391e69539f78909e9b5d5e66e92190b7f7 *submission/phase14d/tools/verify_a1.py

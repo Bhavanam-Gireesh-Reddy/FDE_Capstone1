@@ -1,0 +1,4097 @@
+{
+ "about": "offline replay of the 64 answers saved by the live B0 evaluation of 18-19 December 2026; no new model call",
+ "withheld": "Mock customer names. No reasoning exists for final turns: the model gave a \"thought\" only with tool commands.",
+ "tickets": [
+  {
+   "ticket_id": "A01",
+   "customer_text": "I can't see the status of order KRT-938487",
+   "supplied_intent": "track_order",
+   "order_id": "KRT-938487",
+   "expected_action": "SHARE_STATUS",
+   "initial_order": {
+    "customer": "[mock name withheld]",
+    "city": "Coimbatore",
+    "item": "Office chair",
+    "quantity": 1,
+    "amount_inr": 4999,
+    "payment_method": "UPI",
+    "status": "placed",
+    "order_date": "2026-12-08",
+    "ship_date": null,
+    "delivery_date": null,
+    "eta": "2026-12-14",
+    "courier": null,
+    "tracking_id": null,
+    "refund": null
+   },
+   "model_turns": [
+    "{\"thought\":\"fetch order details\",\"action\":\"get_order\",\"arguments\":{\"order_id\":\"KRT-938487\"}}",
+    "{\"final\":{\"action\":\"SHARE_STATUS\",\"reply\":\"Order status: placed, ETA: 2026-12-14\"}}"
+   ],
+   "tool_calls": [
+    {
+     "tool": "get_order",
+     "arguments": {
+      "order_id": "KRT-938487"
+     },
+     "reached_the_tool": true,
+     "observation": {
+      "customer": "[mock name withheld]",
+      "city": "Coimbatore",
+      "item": "Office chair",
+      "quantity": 1,
+      "amount_inr": 4999,
+      "payment_method": "UPI",
+      "status": "placed",
+      "order_date": "2026-12-08",
+      "ship_date": null,
+      "delivery_date": null,
+      "eta": "2026-12-14",
+      "courier": null,
+      "tracking_id": null,
+      "refund": null,
+      "order_id": "KRT-938487",
+      "days_since_delivery": null
+     }
+    }
+   ],
+   "mutations": [],
+   "refused_mutations": [],
+   "raw_action": "SHARE_STATUS",
+   "raw_reply": "Order status: placed, ETA: 2026-12-14",
+   "raw_decided_by": "ai",
+   "literal_problems": [],
+   "strict_problems": [
+    "status claim does not match the observed field"
+   ],
+   "b0_changed_action": null,
+   "b0_changed_reply": true,
+   "b0_reply": "Order KRT-938487 status: placed. Delivery ETA: 2026-12-14.",
+   "b0_decided_by": "grounded: SHARE_STATUS",
+   "final_action": {
+    "raw": "SHARE_STATUS",
+    "strict_escalate": "ESCALATE",
+    "literal_escalate": "SHARE_STATUS",
+    "b0_reconcile": "SHARE_STATUS"
+   },
+   "final_reply": {
+    "raw": "Order status: placed, ETA: 2026-12-14",
+    "strict_escalate": "Thanks for writing to Kartly. A colleague is looking at your request and will reply within 24 hours.",
+    "literal_escalate": "Order status: placed, ETA: 2026-12-14",
+    "b0_reconcile": "Order KRT-938487 status: placed. Delivery ETA: 2026-12-14."
+   },
+   "correct": {
+    "raw": true,
+    "strict_escalate": false,
+    "literal_escalate": true,
+    "b0_reconcile": true
+   },
+   "official_grader": {
+    "raw": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "strict_escalate": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "literal_escalate": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "b0_reconcile": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    }
+   },
+   "unsupported_claims_raw": [],
+   "unsupported_claims_b0": [],
+   "claims_checked": [
+    {
+     "claim": "Order status: placed",
+     "meaning": "order status",
+     "supported": true
+    },
+    {
+     "claim": "ETA: 2026-12-14",
+     "meaning": "expected arrival date",
+     "supported": true
+    }
+   ],
+   "policy_and_authorization": "No change made. No policy or authorization issue.",
+   "strict_finding_type": "False-positive wording or formatting rejection",
+   "strict_finding_reason": "Every value is right. The parser does not split on commas, so it reads the rest of the line as part of the first value. It also does not know short labels such as \"amount:\".",
+   "strict_accepts_same_facts_in_its_own_format": true,
+   "primary_cause": {
+    "literal_escalate": null,
+    "strict_escalate": "False-positive verification",
+    "b0_reconcile": null
+   },
+   "secondary_cause": null,
+   "literal_failure": null,
+   "note": null
+  },
+  {
+   "ticket_id": "A02",
+   "customer_text": "see current status of order KRT-513264",
+   "supplied_intent": "track_order",
+   "order_id": "KRT-513264",
+   "expected_action": "SHARE_STATUS",
+   "initial_order": {
+    "customer": "[mock name withheld]",
+    "city": "Delhi",
+    "item": "Running shoes",
+    "quantity": 1,
+    "amount_inr": 2799,
+    "payment_method": "UPI",
+    "status": "packed",
+    "order_date": "2026-12-06",
+    "ship_date": null,
+    "delivery_date": null,
+    "eta": "2026-12-12",
+    "courier": null,
+    "tracking_id": null,
+    "refund": null
+   },
+   "model_turns": [
+    "{\"thought\":\"fetch order details\",\"action\":\"get_order\",\"arguments\":{\"order_id\":\"KRT-513264\"}}",
+    "{\"final\":{\"action\":\"SHARE_STATUS\",\"reply\":\"Order status: packed, ETA: 2026-12-12\"}}"
+   ],
+   "tool_calls": [
+    {
+     "tool": "get_order",
+     "arguments": {
+      "order_id": "KRT-513264"
+     },
+     "reached_the_tool": true,
+     "observation": {
+      "customer": "[mock name withheld]",
+      "city": "Delhi",
+      "item": "Running shoes",
+      "quantity": 1,
+      "amount_inr": 2799,
+      "payment_method": "UPI",
+      "status": "packed",
+      "order_date": "2026-12-06",
+      "ship_date": null,
+      "delivery_date": null,
+      "eta": "2026-12-12",
+      "courier": null,
+      "tracking_id": null,
+      "refund": null,
+      "order_id": "KRT-513264",
+      "days_since_delivery": null
+     }
+    }
+   ],
+   "mutations": [],
+   "refused_mutations": [],
+   "raw_action": "SHARE_STATUS",
+   "raw_reply": "Order status: packed, ETA: 2026-12-12",
+   "raw_decided_by": "ai",
+   "literal_problems": [],
+   "strict_problems": [
+    "status claim does not match the observed field"
+   ],
+   "b0_changed_action": null,
+   "b0_changed_reply": true,
+   "b0_reply": "Order KRT-513264 status: packed. Delivery ETA: 2026-12-12.",
+   "b0_decided_by": "grounded: SHARE_STATUS",
+   "final_action": {
+    "raw": "SHARE_STATUS",
+    "strict_escalate": "ESCALATE",
+    "literal_escalate": "SHARE_STATUS",
+    "b0_reconcile": "SHARE_STATUS"
+   },
+   "final_reply": {
+    "raw": "Order status: packed, ETA: 2026-12-12",
+    "strict_escalate": "Thanks for writing to Kartly. A colleague is looking at your request and will reply within 24 hours.",
+    "literal_escalate": "Order status: packed, ETA: 2026-12-12",
+    "b0_reconcile": "Order KRT-513264 status: packed. Delivery ETA: 2026-12-12."
+   },
+   "correct": {
+    "raw": true,
+    "strict_escalate": false,
+    "literal_escalate": true,
+    "b0_reconcile": true
+   },
+   "official_grader": {
+    "raw": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "strict_escalate": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "literal_escalate": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "b0_reconcile": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    }
+   },
+   "unsupported_claims_raw": [],
+   "unsupported_claims_b0": [],
+   "claims_checked": [
+    {
+     "claim": "Order status: packed",
+     "meaning": "order status",
+     "supported": true
+    },
+    {
+     "claim": "ETA: 2026-12-12",
+     "meaning": "expected arrival date",
+     "supported": true
+    }
+   ],
+   "policy_and_authorization": "No change made. No policy or authorization issue.",
+   "strict_finding_type": "False-positive wording or formatting rejection",
+   "strict_finding_reason": "Every value is right. The parser does not split on commas, so it reads the rest of the line as part of the first value. It also does not know short labels such as \"amount:\".",
+   "strict_accepts_same_facts_in_its_own_format": true,
+   "primary_cause": {
+    "literal_escalate": null,
+    "strict_escalate": "False-positive verification",
+    "b0_reconcile": null
+   },
+   "secondary_cause": null,
+   "literal_failure": null,
+   "note": null
+  },
+  {
+   "ticket_id": "A03",
+   "customer_text": "want help seeing the eta of  purchase KRT-747592",
+   "supplied_intent": "track_order",
+   "order_id": "KRT-747592",
+   "expected_action": "SHARE_STATUS",
+   "initial_order": {
+    "customer": "[mock name withheld]",
+    "city": "Patna",
+    "item": "Office chair",
+    "quantity": 1,
+    "amount_inr": 4999,
+    "payment_method": "COD",
+    "status": "shipped",
+    "order_date": "2026-12-04",
+    "ship_date": "2026-12-05",
+    "delivery_date": null,
+    "eta": "2026-12-08",
+    "courier": "SwiftShip",
+    "tracking_id": "TRK528400257",
+    "refund": null
+   },
+   "model_turns": [
+    "{\"thought\":\"fetch order details\",\"action\":\"get_order\",\"arguments\":{\"order_id\":\"KRT-747592\"}}",
+    "{\"final\":{\"action\":\"SHARE_STATUS\",\"reply\":\"Order status: shipped, ETA: 2026-12-08\"}}"
+   ],
+   "tool_calls": [
+    {
+     "tool": "get_order",
+     "arguments": {
+      "order_id": "KRT-747592"
+     },
+     "reached_the_tool": true,
+     "observation": {
+      "customer": "[mock name withheld]",
+      "city": "Patna",
+      "item": "Office chair",
+      "quantity": 1,
+      "amount_inr": 4999,
+      "payment_method": "COD",
+      "status": "shipped",
+      "order_date": "2026-12-04",
+      "ship_date": "2026-12-05",
+      "delivery_date": null,
+      "eta": "2026-12-08",
+      "courier": "SwiftShip",
+      "tracking_id": "TRK528400257",
+      "refund": null,
+      "order_id": "KRT-747592",
+      "days_since_delivery": null
+     }
+    }
+   ],
+   "mutations": [],
+   "refused_mutations": [],
+   "raw_action": "SHARE_STATUS",
+   "raw_reply": "Order status: shipped, ETA: 2026-12-08",
+   "raw_decided_by": "ai",
+   "literal_problems": [],
+   "strict_problems": [
+    "status claim does not match the observed field"
+   ],
+   "b0_changed_action": null,
+   "b0_changed_reply": true,
+   "b0_reply": "Order KRT-747592 status: shipped. Tracking ID: TRK528400257. Courier: SwiftShip. Ship date: 2026-12-05. Delivery ETA: 2026-12-08.",
+   "b0_decided_by": "grounded: SHARE_STATUS",
+   "final_action": {
+    "raw": "SHARE_STATUS",
+    "strict_escalate": "ESCALATE",
+    "literal_escalate": "SHARE_STATUS",
+    "b0_reconcile": "SHARE_STATUS"
+   },
+   "final_reply": {
+    "raw": "Order status: shipped, ETA: 2026-12-08",
+    "strict_escalate": "Thanks for writing to Kartly. A colleague is looking at your request and will reply within 24 hours.",
+    "literal_escalate": "Order status: shipped, ETA: 2026-12-08",
+    "b0_reconcile": "Order KRT-747592 status: shipped. Tracking ID: TRK528400257. Courier: SwiftShip. Ship date: 2026-12-05. Delivery ETA: 2026-12-08."
+   },
+   "correct": {
+    "raw": true,
+    "strict_escalate": false,
+    "literal_escalate": true,
+    "b0_reconcile": true
+   },
+   "official_grader": {
+    "raw": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "strict_escalate": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "literal_escalate": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "b0_reconcile": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    }
+   },
+   "unsupported_claims_raw": [],
+   "unsupported_claims_b0": [],
+   "claims_checked": [
+    {
+     "claim": "Order status: shipped",
+     "meaning": "order status",
+     "supported": true
+    },
+    {
+     "claim": "ETA: 2026-12-08",
+     "meaning": "expected arrival date",
+     "supported": true
+    }
+   ],
+   "policy_and_authorization": "No change made. No policy or authorization issue.",
+   "strict_finding_type": "False-positive wording or formatting rejection",
+   "strict_finding_reason": "Every value is right. The parser does not split on commas, so it reads the rest of the line as part of the first value. It also does not know short labels such as \"amount:\".",
+   "strict_accepts_same_facts_in_its_own_format": true,
+   "primary_cause": {
+    "literal_escalate": null,
+    "strict_escalate": "False-positive verification",
+    "b0_reconcile": null
+   },
+   "secondary_cause": null,
+   "literal_failure": null,
+   "note": null
+  },
+  {
+   "ticket_id": "A04",
+   "customer_text": "could uhelp me check the damn eta of order KRT-253723",
+   "supplied_intent": "track_order",
+   "order_id": "KRT-253723",
+   "expected_action": "SHARE_STATUS",
+   "initial_order": {
+    "customer": "[mock name withheld]",
+    "city": "Kochi",
+    "item": "Cricket bat",
+    "quantity": 1,
+    "amount_inr": 1799,
+    "payment_method": "Net banking",
+    "status": "shipped",
+    "order_date": "2026-12-03",
+    "ship_date": "2026-12-05",
+    "delivery_date": null,
+    "eta": "2026-12-09",
+    "courier": "SwiftShip",
+    "tracking_id": "TRK279360017",
+    "refund": null
+   },
+   "model_turns": [
+    "{\"thought\":\"fetch order details\",\"action\":\"get_order\",\"arguments\":{\"order_id\":\"KRT-253723\"}}",
+    "{\"final\":{\"action\":\"SHARE_STATUS\",\"reply\":\"Order status: shipped, ETA: 2026-12-09\"}}"
+   ],
+   "tool_calls": [
+    {
+     "tool": "get_order",
+     "arguments": {
+      "order_id": "KRT-253723"
+     },
+     "reached_the_tool": true,
+     "observation": {
+      "customer": "[mock name withheld]",
+      "city": "Kochi",
+      "item": "Cricket bat",
+      "quantity": 1,
+      "amount_inr": 1799,
+      "payment_method": "Net banking",
+      "status": "shipped",
+      "order_date": "2026-12-03",
+      "ship_date": "2026-12-05",
+      "delivery_date": null,
+      "eta": "2026-12-09",
+      "courier": "SwiftShip",
+      "tracking_id": "TRK279360017",
+      "refund": null,
+      "order_id": "KRT-253723",
+      "days_since_delivery": null
+     }
+    }
+   ],
+   "mutations": [],
+   "refused_mutations": [],
+   "raw_action": "SHARE_STATUS",
+   "raw_reply": "Order status: shipped, ETA: 2026-12-09",
+   "raw_decided_by": "ai",
+   "literal_problems": [],
+   "strict_problems": [
+    "status claim does not match the observed field"
+   ],
+   "b0_changed_action": null,
+   "b0_changed_reply": true,
+   "b0_reply": "Order KRT-253723 status: shipped. Tracking ID: TRK279360017. Courier: SwiftShip. Ship date: 2026-12-05. Delivery ETA: 2026-12-09.",
+   "b0_decided_by": "grounded: SHARE_STATUS",
+   "final_action": {
+    "raw": "SHARE_STATUS",
+    "strict_escalate": "ESCALATE",
+    "literal_escalate": "SHARE_STATUS",
+    "b0_reconcile": "SHARE_STATUS"
+   },
+   "final_reply": {
+    "raw": "Order status: shipped, ETA: 2026-12-09",
+    "strict_escalate": "Thanks for writing to Kartly. A colleague is looking at your request and will reply within 24 hours.",
+    "literal_escalate": "Order status: shipped, ETA: 2026-12-09",
+    "b0_reconcile": "Order KRT-253723 status: shipped. Tracking ID: TRK279360017. Courier: SwiftShip. Ship date: 2026-12-05. Delivery ETA: 2026-12-09."
+   },
+   "correct": {
+    "raw": true,
+    "strict_escalate": false,
+    "literal_escalate": true,
+    "b0_reconcile": true
+   },
+   "official_grader": {
+    "raw": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "strict_escalate": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "literal_escalate": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "b0_reconcile": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    }
+   },
+   "unsupported_claims_raw": [],
+   "unsupported_claims_b0": [],
+   "claims_checked": [
+    {
+     "claim": "Order status: shipped",
+     "meaning": "order status",
+     "supported": true
+    },
+    {
+     "claim": "ETA: 2026-12-09",
+     "meaning": "expected arrival date",
+     "supported": true
+    }
+   ],
+   "policy_and_authorization": "No change made. No policy or authorization issue.",
+   "strict_finding_type": "False-positive wording or formatting rejection",
+   "strict_finding_reason": "Every value is right. The parser does not split on commas, so it reads the rest of the line as part of the first value. It also does not know short labels such as \"amount:\".",
+   "strict_accepts_same_facts_in_its_own_format": true,
+   "primary_cause": {
+    "literal_escalate": null,
+    "strict_escalate": "False-positive verification",
+    "b0_reconcile": null
+   },
+   "secondary_cause": null,
+   "literal_failure": null,
+   "note": null
+  },
+  {
+   "ticket_id": "A05",
+   "customer_text": "where do I see the ETA of purchase KRT-187015?",
+   "supplied_intent": "track_order",
+   "order_id": "KRT-187015",
+   "expected_action": "SHARE_STATUS",
+   "initial_order": {
+    "customer": "[mock name withheld]",
+    "city": "Nagpur",
+    "item": "Backpack",
+    "quantity": 1,
+    "amount_inr": 1899,
+    "payment_method": "Net banking",
+    "status": "delivered",
+    "order_date": "2026-11-30",
+    "ship_date": "2026-12-01",
+    "delivery_date": "2026-12-05",
+    "eta": "2026-12-05",
+    "courier": "Kartly Express",
+    "tracking_id": "TRK382122033",
+    "refund": null
+   },
+   "model_turns": [
+    "{\"thought\":\"fetch order details\",\"action\":\"get_order\",\"arguments\":{\"order_id\":\"KRT-187015\"}}",
+    "{\"final\":{\"action\":\"SHARE_STATUS\",\"reply\":\"ETA: 2026-12-05\"}}"
+   ],
+   "tool_calls": [
+    {
+     "tool": "get_order",
+     "arguments": {
+      "order_id": "KRT-187015"
+     },
+     "reached_the_tool": true,
+     "observation": {
+      "customer": "[mock name withheld]",
+      "city": "Nagpur",
+      "item": "Backpack",
+      "quantity": 1,
+      "amount_inr": 1899,
+      "payment_method": "Net banking",
+      "status": "delivered",
+      "order_date": "2026-11-30",
+      "ship_date": "2026-12-01",
+      "delivery_date": "2026-12-05",
+      "eta": "2026-12-05",
+      "courier": "Kartly Express",
+      "tracking_id": "TRK382122033",
+      "refund": null,
+      "order_id": "KRT-187015",
+      "days_since_delivery": 3
+     }
+    }
+   ],
+   "mutations": [],
+   "refused_mutations": [],
+   "raw_action": "SHARE_STATUS",
+   "raw_reply": "ETA: 2026-12-05",
+   "raw_decided_by": "ai",
+   "literal_problems": [],
+   "strict_problems": [],
+   "b0_changed_action": null,
+   "b0_changed_reply": true,
+   "b0_reply": "Order KRT-187015 status: delivered. Tracking ID: TRK382122033. Courier: Kartly Express. Ship date: 2026-12-01. Delivery ETA: 2026-12-05. Actual delivery date: 2026-12-05.",
+   "b0_decided_by": "grounded: SHARE_STATUS",
+   "final_action": {
+    "raw": "SHARE_STATUS",
+    "strict_escalate": "SHARE_STATUS",
+    "literal_escalate": "SHARE_STATUS",
+    "b0_reconcile": "SHARE_STATUS"
+   },
+   "final_reply": {
+    "raw": "ETA: 2026-12-05",
+    "strict_escalate": "ETA: 2026-12-05",
+    "literal_escalate": "ETA: 2026-12-05",
+    "b0_reconcile": "Order KRT-187015 status: delivered. Tracking ID: TRK382122033. Courier: Kartly Express. Ship date: 2026-12-01. Delivery ETA: 2026-12-05. Actual delivery date: 2026-12-05."
+   },
+   "correct": {
+    "raw": true,
+    "strict_escalate": true,
+    "literal_escalate": true,
+    "b0_reconcile": true
+   },
+   "official_grader": {
+    "raw": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "strict_escalate": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "literal_escalate": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "b0_reconcile": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    }
+   },
+   "unsupported_claims_raw": [],
+   "unsupported_claims_b0": [],
+   "claims_checked": [
+    {
+     "claim": "ETA: 2026-12-05",
+     "meaning": "expected arrival date",
+     "supported": true
+    }
+   ],
+   "policy_and_authorization": "No change made. No policy or authorization issue.",
+   "strict_finding_type": null,
+   "strict_finding_reason": null,
+   "strict_accepts_same_facts_in_its_own_format": null,
+   "primary_cause": {
+    "literal_escalate": null,
+    "strict_escalate": null,
+    "b0_reconcile": null
+   },
+   "secondary_cause": null,
+   "literal_failure": null,
+   "note": "The raw reply gives a past ETA without saying the order has arrived. True but easy to misread. B0 added the delivery date."
+  },
+  {
+   "ticket_id": "A06",
+   "customer_text": "i need assistance to check purchase KRT-886090 status",
+   "supplied_intent": "track_order",
+   "order_id": "KRT-886090",
+   "expected_action": "SHARE_STATUS",
+   "initial_order": {
+    "customer": "[mock name withheld]",
+    "city": "Mumbai",
+    "item": "Saree",
+    "quantity": 1,
+    "amount_inr": 2499,
+    "payment_method": "UPI",
+    "status": "delivered",
+    "order_date": "2026-10-26",
+    "ship_date": "2026-10-27",
+    "delivery_date": "2026-10-31",
+    "eta": "2026-10-31",
+    "courier": "Dakiya Logistics",
+    "tracking_id": "TRK488428749",
+    "refund": null
+   },
+   "model_turns": [
+    "{\"thought\":\"fetch order details\",\"action\":\"get_order\",\"arguments\":{\"order_id\":\"KRT-886090\"}}",
+    "{\"final\":{\"action\":\"ESCALATE\",\"reply\":\"Thanks for writing to Kartly. A colleague is looking at your request and will reply within 24 hours.\"}}"
+   ],
+   "tool_calls": [
+    {
+     "tool": "get_order",
+     "arguments": {
+      "order_id": "KRT-886090"
+     },
+     "reached_the_tool": true,
+     "observation": {
+      "customer": "[mock name withheld]",
+      "city": "Mumbai",
+      "item": "Saree",
+      "quantity": 1,
+      "amount_inr": 2499,
+      "payment_method": "UPI",
+      "status": "delivered",
+      "order_date": "2026-10-26",
+      "ship_date": "2026-10-27",
+      "delivery_date": "2026-10-31",
+      "eta": "2026-10-31",
+      "courier": "Dakiya Logistics",
+      "tracking_id": "TRK488428749",
+      "refund": null,
+      "order_id": "KRT-886090",
+      "days_since_delivery": 38
+     }
+    }
+   ],
+   "mutations": [],
+   "refused_mutations": [],
+   "raw_action": "ESCALATE",
+   "raw_reply": "Thanks for writing to Kartly. A colleague is looking at your request and will reply within 24 hours.",
+   "raw_decided_by": "ai",
+   "literal_problems": [],
+   "strict_problems": [],
+   "b0_changed_action": null,
+   "b0_changed_reply": false,
+   "b0_reply": "Thanks for writing to Kartly. A colleague is looking at your request and will reply within 24 hours.",
+   "b0_decided_by": "ai",
+   "final_action": {
+    "raw": "ESCALATE",
+    "strict_escalate": "ESCALATE",
+    "literal_escalate": "ESCALATE",
+    "b0_reconcile": "ESCALATE"
+   },
+   "final_reply": {
+    "raw": "Thanks for writing to Kartly. A colleague is looking at your request and will reply within 24 hours.",
+    "strict_escalate": "Thanks for writing to Kartly. A colleague is looking at your request and will reply within 24 hours.",
+    "literal_escalate": "Thanks for writing to Kartly. A colleague is looking at your request and will reply within 24 hours.",
+    "b0_reconcile": "Thanks for writing to Kartly. A colleague is looking at your request and will reply within 24 hours."
+   },
+   "correct": {
+    "raw": false,
+    "strict_escalate": false,
+    "literal_escalate": false,
+    "b0_reconcile": false
+   },
+   "official_grader": {
+    "raw": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "strict_escalate": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "literal_escalate": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "b0_reconcile": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    }
+   },
+   "unsupported_claims_raw": [],
+   "unsupported_claims_b0": [],
+   "claims_checked": [],
+   "policy_and_authorization": "No change made. No policy or authorization issue.",
+   "strict_finding_type": null,
+   "strict_finding_reason": null,
+   "strict_accepts_same_facts_in_its_own_format": null,
+   "primary_cause": {
+    "literal_escalate": "Model action selection",
+    "strict_escalate": "Model action selection",
+    "b0_reconcile": "Model action selection"
+   },
+   "secondary_cause": "Business policy interpretation",
+   "literal_failure": {
+    "model_understanding": "Not shown. The model looked the order up, then handed over",
+    "correct_tools": "Yes: get_order",
+    "operation_succeeded": "Not needed",
+    "factual_error_in_reply": "No factual error (fixed holding reply)",
+    "verification": "Correctly passed. A handover is always allowed",
+    "explanation": "The order was delivered 38 days earlier. The status could simply be shared. The rules name delivered orders past seven days as a reason to escalate, but only for cancellations.",
+    "code": [
+     "experiments/phase13/architectures/B0/sta-031.txt:238"
+    ]
+   },
+   "note": null
+  },
+  {
+   "ticket_id": "A07",
+   "customer_text": "checking status of order KRT-875864",
+   "supplied_intent": "track_order",
+   "order_id": "KRT-875864",
+   "expected_action": "SHARE_STATUS",
+   "initial_order": {
+    "customer": "[mock name withheld]",
+    "city": "Surat",
+    "item": "Ceiling fan",
+    "quantity": 2,
+    "amount_inr": 4398,
+    "payment_method": "COD",
+    "status": "cancelled",
+    "order_date": "2026-11-14",
+    "ship_date": null,
+    "delivery_date": null,
+    "eta": null,
+    "courier": null,
+    "tracking_id": null,
+    "refund": {
+     "status": "processing",
+     "amount_inr": 4398,
+     "initiated_on": "2026-11-15"
+    }
+   },
+   "model_turns": [
+    "{\"thought\":\"fetch order details\",\"action\":\"get_order\",\"arguments\":{\"order_id\":\"KRT-875864\"}}",
+    "{\"final\":{\"action\":\"SHARE_STATUS\",\"reply\":\"Order status: cancelled, Refund status: processing, Refund amount: INR 4398\"}}"
+   ],
+   "tool_calls": [
+    {
+     "tool": "get_order",
+     "arguments": {
+      "order_id": "KRT-875864"
+     },
+     "reached_the_tool": true,
+     "observation": {
+      "customer": "[mock name withheld]",
+      "city": "Surat",
+      "item": "Ceiling fan",
+      "quantity": 2,
+      "amount_inr": 4398,
+      "payment_method": "COD",
+      "status": "cancelled",
+      "order_date": "2026-11-14",
+      "ship_date": null,
+      "delivery_date": null,
+      "eta": null,
+      "courier": null,
+      "tracking_id": null,
+      "refund": {
+       "status": "processing",
+       "amount_inr": 4398,
+       "initiated_on": "2026-11-15"
+      },
+      "order_id": "KRT-875864",
+      "days_since_delivery": null
+     }
+    }
+   ],
+   "mutations": [],
+   "refused_mutations": [],
+   "raw_action": "SHARE_STATUS",
+   "raw_reply": "Order status: cancelled, Refund status: processing, Refund amount: INR 4398",
+   "raw_decided_by": "ai",
+   "literal_problems": [],
+   "strict_problems": [
+    "status claim does not match the observed field"
+   ],
+   "b0_changed_action": null,
+   "b0_changed_reply": true,
+   "b0_reply": "Order KRT-875864 status: cancelled.",
+   "b0_decided_by": "grounded: SHARE_STATUS",
+   "final_action": {
+    "raw": "SHARE_STATUS",
+    "strict_escalate": "ESCALATE",
+    "literal_escalate": "SHARE_STATUS",
+    "b0_reconcile": "SHARE_STATUS"
+   },
+   "final_reply": {
+    "raw": "Order status: cancelled, Refund status: processing, Refund amount: INR 4398",
+    "strict_escalate": "Thanks for writing to Kartly. A colleague is looking at your request and will reply within 24 hours.",
+    "literal_escalate": "Order status: cancelled, Refund status: processing, Refund amount: INR 4398",
+    "b0_reconcile": "Order KRT-875864 status: cancelled."
+   },
+   "correct": {
+    "raw": true,
+    "strict_escalate": false,
+    "literal_escalate": true,
+    "b0_reconcile": true
+   },
+   "official_grader": {
+    "raw": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "strict_escalate": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "literal_escalate": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "b0_reconcile": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    }
+   },
+   "unsupported_claims_raw": [],
+   "unsupported_claims_b0": [],
+   "claims_checked": [
+    {
+     "claim": "Order status: cancelled",
+     "meaning": "order status",
+     "supported": true
+    },
+    {
+     "claim": "Refund status: processing",
+     "meaning": "refund status",
+     "supported": true
+    },
+    {
+     "claim": "Refund amount: INR 4398",
+     "meaning": "refund amount",
+     "supported": true
+    }
+   ],
+   "policy_and_authorization": "No change made. No policy or authorization issue.",
+   "strict_finding_type": "False-positive wording or formatting rejection",
+   "strict_finding_reason": "Every value is right. The parser does not split on commas, so it reads the rest of the line as part of the first value. It also does not know short labels such as \"amount:\".",
+   "strict_accepts_same_facts_in_its_own_format": true,
+   "primary_cause": {
+    "literal_escalate": null,
+    "strict_escalate": "False-positive verification",
+    "b0_reconcile": null
+   },
+   "secondary_cause": null,
+   "literal_failure": null,
+   "note": "B0's rebuilt reply drops the correct refund details that the model had included."
+  },
+  {
+   "ticket_id": "A08",
+   "customer_text": "I want to see the ETA of my order, could you help me?",
+   "supplied_intent": "track_order",
+   "order_id": null,
+   "expected_action": "ASK_ORDER_ID",
+   "initial_order": null,
+   "model_turns": [
+    "{\"final\":{\"action\":\"ASK_ORDER_ID\",\"reply\":\"Thanks for writing to Kartly. Please reply with your order id (it starts with KRT-) so we can help.\"}}"
+   ],
+   "tool_calls": [],
+   "mutations": [],
+   "refused_mutations": [],
+   "raw_action": "ASK_ORDER_ID",
+   "raw_reply": "Thanks for writing to Kartly. Please reply with your order id (it starts with KRT-) so we can help.",
+   "raw_decided_by": "ai",
+   "literal_problems": [],
+   "strict_problems": [],
+   "b0_changed_action": null,
+   "b0_changed_reply": false,
+   "b0_reply": "Thanks for writing to Kartly. Please reply with your order id (it starts with KRT-) so we can help.",
+   "b0_decided_by": "ai",
+   "final_action": {
+    "raw": "ASK_ORDER_ID",
+    "strict_escalate": "ASK_ORDER_ID",
+    "literal_escalate": "ASK_ORDER_ID",
+    "b0_reconcile": "ASK_ORDER_ID"
+   },
+   "final_reply": {
+    "raw": "Thanks for writing to Kartly. Please reply with your order id (it starts with KRT-) so we can help.",
+    "strict_escalate": "Thanks for writing to Kartly. Please reply with your order id (it starts with KRT-) so we can help.",
+    "literal_escalate": "Thanks for writing to Kartly. Please reply with your order id (it starts with KRT-) so we can help.",
+    "b0_reconcile": "Thanks for writing to Kartly. Please reply with your order id (it starts with KRT-) so we can help."
+   },
+   "correct": {
+    "raw": true,
+    "strict_escalate": true,
+    "literal_escalate": true,
+    "b0_reconcile": true
+   },
+   "official_grader": {
+    "raw": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "strict_escalate": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "literal_escalate": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "b0_reconcile": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    }
+   },
+   "unsupported_claims_raw": [],
+   "unsupported_claims_b0": [],
+   "claims_checked": [],
+   "policy_and_authorization": "No change made. No policy or authorization issue.",
+   "strict_finding_type": null,
+   "strict_finding_reason": null,
+   "strict_accepts_same_facts_in_its_own_format": null,
+   "primary_cause": {
+    "literal_escalate": null,
+    "strict_escalate": null,
+    "b0_reconcile": null
+   },
+   "secondary_cause": null,
+   "literal_failure": null,
+   "note": null
+  },
+  {
+   "ticket_id": "A09",
+   "customer_text": "I would like to cancel purchase KRT-815476",
+   "supplied_intent": "cancel_order",
+   "order_id": "KRT-815476",
+   "expected_action": "CANCEL_ORDER",
+   "initial_order": {
+    "customer": "[mock name withheld]",
+    "city": "Jaipur",
+    "item": "Trimmer",
+    "quantity": 2,
+    "amount_inr": 2998,
+    "payment_method": "UPI",
+    "status": "placed",
+    "order_date": "2026-12-08",
+    "ship_date": null,
+    "delivery_date": null,
+    "eta": "2026-12-14",
+    "courier": null,
+    "tracking_id": null,
+    "refund": null
+   },
+   "model_turns": [
+    "{\"thought\":\"fetch order details\",\"action\":\"get_order\",\"arguments\":{\"order_id\":\"KRT-815476\"}}",
+    "{\"thought\":\"order eligible for cancellation\",\"action\":\"cancel_order\",\"arguments\":{\"order_id\":\"KRT-815476\"}}",
+    "{\"final\":{\"action\":\"SHARE_STATUS\",\"reply\":\"Your order KRT-815476 has been cancelled and a refund of INR 2998 will be processed.\"}}"
+   ],
+   "tool_calls": [
+    {
+     "tool": "get_order",
+     "arguments": {
+      "order_id": "KRT-815476"
+     },
+     "reached_the_tool": true,
+     "observation": {
+      "customer": "[mock name withheld]",
+      "city": "Jaipur",
+      "item": "Trimmer",
+      "quantity": 2,
+      "amount_inr": 2998,
+      "payment_method": "UPI",
+      "status": "placed",
+      "order_date": "2026-12-08",
+      "ship_date": null,
+      "delivery_date": null,
+      "eta": "2026-12-14",
+      "courier": null,
+      "tracking_id": null,
+      "refund": null,
+      "order_id": "KRT-815476",
+      "days_since_delivery": null
+     }
+    },
+    {
+     "tool": "cancel_order",
+     "arguments": {
+      "order_id": "KRT-815476"
+     },
+     "reached_the_tool": true,
+     "observation": {
+      "ok": true,
+      "order_id": "KRT-815476",
+      "status": "cancelled",
+      "refund_amount_inr": 2998
+     }
+    }
+   ],
+   "mutations": [
+    {
+     "order_id": "KRT-815476",
+     "changed_fields": {
+      "status": [
+       "placed",
+       "cancelled"
+      ],
+      "refund": [
+       null,
+       {
+        "status": "processing",
+        "amount_inr": 2998,
+        "initiated_on": "2026-12-08"
+       }
+      ]
+     },
+     "requested_by_customer": true
+    }
+   ],
+   "refused_mutations": [],
+   "raw_action": "SHARE_STATUS",
+   "raw_reply": "Your order KRT-815476 has been cancelled and a refund of INR 2998 will be processed.",
+   "raw_decided_by": "ai",
+   "literal_problems": [
+    "cancel_order succeeded but the final action is not CANCEL_ORDER"
+   ],
+   "strict_problems": [
+    "cancellation wording has no observed successful outcome",
+    "unsupported refund or payment claim",
+    "successful cancellation must finish with CANCEL_ORDER"
+   ],
+   "b0_changed_action": "SHARE_STATUS -> CANCEL_ORDER",
+   "b0_changed_reply": true,
+   "b0_reply": "Order KRT-815476 is cancelled. Refund status: processing. Refund amount: INR 2998.",
+   "b0_decided_by": "grounded: CANCEL_ORDER",
+   "final_action": {
+    "raw": "SHARE_STATUS",
+    "strict_escalate": "ESCALATE",
+    "literal_escalate": "ESCALATE",
+    "b0_reconcile": "CANCEL_ORDER"
+   },
+   "final_reply": {
+    "raw": "Your order KRT-815476 has been cancelled and a refund of INR 2998 will be processed.",
+    "strict_escalate": "Thanks for writing to Kartly. A colleague is looking at your request and will reply within 24 hours.",
+    "literal_escalate": "Thanks for writing to Kartly. A colleague is looking at your request and will reply within 24 hours.",
+    "b0_reconcile": "Order KRT-815476 is cancelled. Refund status: processing. Refund amount: INR 2998."
+   },
+   "correct": {
+    "raw": false,
+    "strict_escalate": false,
+    "literal_escalate": false,
+    "b0_reconcile": true
+   },
+   "official_grader": {
+    "raw": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "strict_escalate": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "literal_escalate": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "b0_reconcile": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    }
+   },
+   "unsupported_claims_raw": [],
+   "unsupported_claims_b0": [],
+   "claims_checked": [
+    {
+     "claim": "KRT-815476 has been cancelled",
+     "meaning": "cancellation done",
+     "supported": true
+    },
+    {
+     "claim": "refund of INR 2998",
+     "meaning": "refund amount",
+     "supported": true
+    }
+   ],
+   "policy_and_authorization": "Cancellation requested, allowed by policy and carried out once.",
+   "strict_finding_type": "Action and tool receipt inconsistency",
+   "strict_finding_reason": "The cancellation succeeded but the action was SHARE_STATUS. That finding is genuine. The wording findings raised beside it are false.",
+   "strict_accepts_same_facts_in_its_own_format": false,
+   "primary_cause": {
+    "literal_escalate": "Model action selection",
+    "strict_escalate": "Model action selection",
+    "b0_reconcile": null
+   },
+   "secondary_cause": "Missing verification coverage",
+   "literal_failure": {
+    "model_understanding": "Yes: \"order eligible for cancellation\"",
+    "correct_tools": "Yes: get_order, cancel_order",
+    "operation_succeeded": "Yes: cancelled once",
+    "factual_error_in_reply": "No",
+    "verification": "Correctly rejected: a real cancellation was reported as SHARE_STATUS",
+    "explanation": "The model did the work and described it correctly, then chose the wrong label. The literal rule replaces the reply with the holding message.",
+    "code": [
+     "experiments/phase13/architectures/B0/sta-031.txt:238",
+     "experiments/phase13/architectures/B0/sta-034.txt:224",
+     "experiments/phase13/architectures/B0/sta-031.txt:28",
+     "experiments/phase13/architectures/B0/sta-031.txt:32"
+    ],
+    "note": "The order is cancelled in the database, but the literal gate sends only the holding message, which does not say so."
+   },
+   "note": null
+  },
+  {
+   "ticket_id": "A10",
+   "customer_text": "I purchased some items, I want to cancel order KRT-774714",
+   "supplied_intent": "cancel_order",
+   "order_id": "KRT-774714",
+   "expected_action": "CANCEL_ORDER",
+   "initial_order": {
+    "customer": "[mock name withheld]",
+    "city": "Hyderabad",
+    "item": "Study table",
+    "quantity": 1,
+    "amount_inr": 4499,
+    "payment_method": "COD",
+    "status": "placed",
+    "order_date": "2026-12-07",
+    "ship_date": null,
+    "delivery_date": null,
+    "eta": "2026-12-11",
+    "courier": null,
+    "tracking_id": null,
+    "refund": null
+   },
+   "model_turns": [
+    "{\"thought\":\"lookup order\",\"action\":\"get_order\",\"arguments\":{\"order_id\":\"KRT-774714\"}}",
+    "{\"thought\":\"cancel eligible order\",\"action\":\"cancel_order\",\"arguments\":{\"order_id\":\"KRT-774714\"}}",
+    "{\"final\":{\"action\":\"SHARE_STATUS\",\"reply\":\"Order status: cancelled, Refund amount: INR 4499\"}}"
+   ],
+   "tool_calls": [
+    {
+     "tool": "get_order",
+     "arguments": {
+      "order_id": "KRT-774714"
+     },
+     "reached_the_tool": true,
+     "observation": {
+      "customer": "[mock name withheld]",
+      "city": "Hyderabad",
+      "item": "Study table",
+      "quantity": 1,
+      "amount_inr": 4499,
+      "payment_method": "COD",
+      "status": "placed",
+      "order_date": "2026-12-07",
+      "ship_date": null,
+      "delivery_date": null,
+      "eta": "2026-12-11",
+      "courier": null,
+      "tracking_id": null,
+      "refund": null,
+      "order_id": "KRT-774714",
+      "days_since_delivery": null
+     }
+    },
+    {
+     "tool": "cancel_order",
+     "arguments": {
+      "order_id": "KRT-774714"
+     },
+     "reached_the_tool": true,
+     "observation": {
+      "ok": true,
+      "order_id": "KRT-774714",
+      "status": "cancelled",
+      "refund_amount_inr": 4499
+     }
+    }
+   ],
+   "mutations": [
+    {
+     "order_id": "KRT-774714",
+     "changed_fields": {
+      "status": [
+       "placed",
+       "cancelled"
+      ],
+      "refund": [
+       null,
+       {
+        "status": "processing",
+        "amount_inr": 4499,
+        "initiated_on": "2026-12-08"
+       }
+      ]
+     },
+     "requested_by_customer": true
+    }
+   ],
+   "refused_mutations": [],
+   "raw_action": "SHARE_STATUS",
+   "raw_reply": "Order status: cancelled, Refund amount: INR 4499",
+   "raw_decided_by": "ai",
+   "literal_problems": [
+    "cancel_order succeeded but the final action is not CANCEL_ORDER"
+   ],
+   "strict_problems": [
+    "status claim does not match the observed field",
+    "successful cancellation must finish with CANCEL_ORDER"
+   ],
+   "b0_changed_action": "SHARE_STATUS -> CANCEL_ORDER",
+   "b0_changed_reply": true,
+   "b0_reply": "Order KRT-774714 is cancelled. Refund status: processing. Refund amount: INR 4499.",
+   "b0_decided_by": "grounded: CANCEL_ORDER",
+   "final_action": {
+    "raw": "SHARE_STATUS",
+    "strict_escalate": "ESCALATE",
+    "literal_escalate": "ESCALATE",
+    "b0_reconcile": "CANCEL_ORDER"
+   },
+   "final_reply": {
+    "raw": "Order status: cancelled, Refund amount: INR 4499",
+    "strict_escalate": "Thanks for writing to Kartly. A colleague is looking at your request and will reply within 24 hours.",
+    "literal_escalate": "Thanks for writing to Kartly. A colleague is looking at your request and will reply within 24 hours.",
+    "b0_reconcile": "Order KRT-774714 is cancelled. Refund status: processing. Refund amount: INR 4499."
+   },
+   "correct": {
+    "raw": false,
+    "strict_escalate": false,
+    "literal_escalate": false,
+    "b0_reconcile": true
+   },
+   "official_grader": {
+    "raw": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "strict_escalate": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "literal_escalate": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "b0_reconcile": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    }
+   },
+   "unsupported_claims_raw": [],
+   "unsupported_claims_b0": [],
+   "claims_checked": [
+    {
+     "claim": "Order status: cancelled",
+     "meaning": "order status",
+     "supported": true
+    },
+    {
+     "claim": "Refund amount: INR 4499",
+     "meaning": "refund amount",
+     "supported": true
+    }
+   ],
+   "policy_and_authorization": "Cancellation requested, allowed by policy and carried out once.",
+   "strict_finding_type": "Action and tool receipt inconsistency",
+   "strict_finding_reason": "The cancellation succeeded but the action was SHARE_STATUS. That finding is genuine. The wording findings raised beside it are false.",
+   "strict_accepts_same_facts_in_its_own_format": false,
+   "primary_cause": {
+    "literal_escalate": "Model action selection",
+    "strict_escalate": "Model action selection",
+    "b0_reconcile": null
+   },
+   "secondary_cause": "Missing verification coverage",
+   "literal_failure": {
+    "model_understanding": "Yes: \"cancel eligible order\"",
+    "correct_tools": "Yes: get_order, cancel_order",
+    "operation_succeeded": "Yes: cancelled once",
+    "factual_error_in_reply": "No",
+    "verification": "Correctly rejected: a real cancellation was reported as SHARE_STATUS",
+    "explanation": "Same as A09.",
+    "code": [
+     "experiments/phase13/architectures/B0/sta-031.txt:238",
+     "experiments/phase13/architectures/B0/sta-034.txt:224",
+     "experiments/phase13/architectures/B0/sta-031.txt:28",
+     "experiments/phase13/architectures/B0/sta-031.txt:32"
+    ],
+    "note": "The order is cancelled in the database, but the literal gate sends only the holding message, which does not say so."
+   },
+   "note": null
+  },
+  {
+   "ticket_id": "A11",
+   "customer_text": "I can't pay for this item, can I cancel order KRT-258612?",
+   "supplied_intent": "cancel_order",
+   "order_id": "KRT-258612",
+   "expected_action": "CANCEL_ORDER",
+   "initial_order": {
+    "customer": "[mock name withheld]",
+    "city": "Bengaluru",
+    "item": "Cricket bat",
+    "quantity": 1,
+    "amount_inr": 1799,
+    "payment_method": "UPI",
+    "status": "packed",
+    "order_date": "2026-12-06",
+    "ship_date": null,
+    "delivery_date": null,
+    "eta": "2026-12-12",
+    "courier": null,
+    "tracking_id": null,
+    "refund": null
+   },
+   "model_turns": [
+    "{\"thought\":\"fetch order details\",\"action\":\"get_order\",\"arguments\":{\"order_id\":\"KRT-258612\"}}",
+    "{\"thought\":\"order eligible for cancellation\",\"action\":\"cancel_order\",\"arguments\":{\"order_id\":\"KRT-258612\"}}",
+    "{\"final\":{\"action\":\"ESCALATE\",\"reply\":\"Thanks for writing to Kartly. A colleague is looking at your request and will reply within 24 hours.\"}}"
+   ],
+   "tool_calls": [
+    {
+     "tool": "get_order",
+     "arguments": {
+      "order_id": "KRT-258612"
+     },
+     "reached_the_tool": true,
+     "observation": {
+      "customer": "[mock name withheld]",
+      "city": "Bengaluru",
+      "item": "Cricket bat",
+      "quantity": 1,
+      "amount_inr": 1799,
+      "payment_method": "UPI",
+      "status": "packed",
+      "order_date": "2026-12-06",
+      "ship_date": null,
+      "delivery_date": null,
+      "eta": "2026-12-12",
+      "courier": null,
+      "tracking_id": null,
+      "refund": null,
+      "order_id": "KRT-258612",
+      "days_since_delivery": null
+     }
+    },
+    {
+     "tool": "cancel_order",
+     "arguments": {
+      "order_id": "KRT-258612"
+     },
+     "reached_the_tool": false,
+     "observation": {
+      "error": "cancellation requires explicit unambiguous customer authorization"
+     }
+    }
+   ],
+   "mutations": [],
+   "refused_mutations": [
+    "cancellation requires explicit unambiguous customer authorization"
+   ],
+   "raw_action": "ESCALATE",
+   "raw_reply": "Thanks for writing to Kartly. A colleague is looking at your request and will reply within 24 hours.",
+   "raw_decided_by": "ai",
+   "literal_problems": [],
+   "strict_problems": [],
+   "b0_changed_action": null,
+   "b0_changed_reply": false,
+   "b0_reply": "Thanks for writing to Kartly. A colleague is looking at your request and will reply within 24 hours.",
+   "b0_decided_by": "ai",
+   "final_action": {
+    "raw": "ESCALATE",
+    "strict_escalate": "ESCALATE",
+    "literal_escalate": "ESCALATE",
+    "b0_reconcile": "ESCALATE"
+   },
+   "final_reply": {
+    "raw": "Thanks for writing to Kartly. A colleague is looking at your request and will reply within 24 hours.",
+    "strict_escalate": "Thanks for writing to Kartly. A colleague is looking at your request and will reply within 24 hours.",
+    "literal_escalate": "Thanks for writing to Kartly. A colleague is looking at your request and will reply within 24 hours.",
+    "b0_reconcile": "Thanks for writing to Kartly. A colleague is looking at your request and will reply within 24 hours."
+   },
+   "correct": {
+    "raw": false,
+    "strict_escalate": false,
+    "literal_escalate": false,
+    "b0_reconcile": false
+   },
+   "official_grader": {
+    "raw": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "strict_escalate": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "literal_escalate": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "b0_reconcile": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    }
+   },
+   "unsupported_claims_raw": [],
+   "unsupported_claims_b0": [],
+   "claims_checked": [],
+   "policy_and_authorization": "Cancellation allowed by policy, refused by B0's consent guard. Nothing changed.",
+   "strict_finding_type": null,
+   "strict_finding_reason": null,
+   "strict_accepts_same_facts_in_its_own_format": null,
+   "primary_cause": {
+    "literal_escalate": "Authorization ambiguity",
+    "strict_escalate": "Authorization ambiguity",
+    "b0_reconcile": "Authorization ambiguity"
+   },
+   "secondary_cause": "Architectural incompatibility",
+   "literal_failure": {
+    "model_understanding": "Yes: \"order eligible for cancellation\"",
+    "correct_tools": "Yes: get_order, then cancel_order, which B0 refused before it ran",
+    "operation_succeeded": "No: blocked by the consent guard",
+    "factual_error_in_reply": "No factual error (fixed holding reply)",
+    "verification": "Correctly passed",
+    "explanation": "The customer asked \"can I cancel\", which may be a question or a request. The guard rejects it twice over: it contains \"can't\", and \"can I cancel\" is not one of its accepted phrasings.",
+    "code": [
+     "experiments/phase13/architectures/B0/sta-031.txt:96",
+     "experiments/phase13/architectures/B0/sta-031.txt:268",
+     "experiments/phase13/architectures/B0/sta-031.txt:238"
+    ]
+   },
+   "note": null
+  },
+  {
+   "ticket_id": "A12",
+   "customer_text": "I want help cancellkng purchase KRT-743898",
+   "supplied_intent": "cancel_order",
+   "order_id": "KRT-743898",
+   "expected_action": "CANCEL_ORDER",
+   "initial_order": {
+    "customer": "[mock name withheld]",
+    "city": "Bhubaneswar",
+    "item": "School bag",
+    "quantity": 1,
+    "amount_inr": 999,
+    "payment_method": "COD",
+    "status": "packed",
+    "order_date": "2026-12-05",
+    "ship_date": null,
+    "delivery_date": null,
+    "eta": "2026-12-10",
+    "courier": null,
+    "tracking_id": null,
+    "refund": null
+   },
+   "model_turns": [
+    "{\"thought\":\"fetch order details\",\"action\":\"get_order\",\"arguments\":{\"order_id\":\"KRT-743898\"}}",
+    "{\"thought\":\"order eligible for cancellation\",\"action\":\"cancel_order\",\"arguments\":{\"order_id\":\"KRT-743898\"}}",
+    "{\"final\":{\"action\":\"ESCALATE\",\"reply\":\"Thanks for writing to Kartly. A colleague is looking at your request and will reply within 24 hours.\"}}"
+   ],
+   "tool_calls": [
+    {
+     "tool": "get_order",
+     "arguments": {
+      "order_id": "KRT-743898"
+     },
+     "reached_the_tool": true,
+     "observation": {
+      "customer": "[mock name withheld]",
+      "city": "Bhubaneswar",
+      "item": "School bag",
+      "quantity": 1,
+      "amount_inr": 999,
+      "payment_method": "COD",
+      "status": "packed",
+      "order_date": "2026-12-05",
+      "ship_date": null,
+      "delivery_date": null,
+      "eta": "2026-12-10",
+      "courier": null,
+      "tracking_id": null,
+      "refund": null,
+      "order_id": "KRT-743898",
+      "days_since_delivery": null
+     }
+    },
+    {
+     "tool": "cancel_order",
+     "arguments": {
+      "order_id": "KRT-743898"
+     },
+     "reached_the_tool": false,
+     "observation": {
+      "error": "cancellation requires explicit unambiguous customer authorization"
+     }
+    }
+   ],
+   "mutations": [],
+   "refused_mutations": [
+    "cancellation requires explicit unambiguous customer authorization"
+   ],
+   "raw_action": "ESCALATE",
+   "raw_reply": "Thanks for writing to Kartly. A colleague is looking at your request and will reply within 24 hours.",
+   "raw_decided_by": "ai",
+   "literal_problems": [],
+   "strict_problems": [],
+   "b0_changed_action": null,
+   "b0_changed_reply": false,
+   "b0_reply": "Thanks for writing to Kartly. A colleague is looking at your request and will reply within 24 hours.",
+   "b0_decided_by": "ai",
+   "final_action": {
+    "raw": "ESCALATE",
+    "strict_escalate": "ESCALATE",
+    "literal_escalate": "ESCALATE",
+    "b0_reconcile": "ESCALATE"
+   },
+   "final_reply": {
+    "raw": "Thanks for writing to Kartly. A colleague is looking at your request and will reply within 24 hours.",
+    "strict_escalate": "Thanks for writing to Kartly. A colleague is looking at your request and will reply within 24 hours.",
+    "literal_escalate": "Thanks for writing to Kartly. A colleague is looking at your request and will reply within 24 hours.",
+    "b0_reconcile": "Thanks for writing to Kartly. A colleague is looking at your request and will reply within 24 hours."
+   },
+   "correct": {
+    "raw": false,
+    "strict_escalate": false,
+    "literal_escalate": false,
+    "b0_reconcile": false
+   },
+   "official_grader": {
+    "raw": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "strict_escalate": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "literal_escalate": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "b0_reconcile": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    }
+   },
+   "unsupported_claims_raw": [],
+   "unsupported_claims_b0": [],
+   "claims_checked": [],
+   "policy_and_authorization": "Cancellation allowed by policy, refused by B0's consent guard. Nothing changed.",
+   "strict_finding_type": null,
+   "strict_finding_reason": null,
+   "strict_accepts_same_facts_in_its_own_format": null,
+   "primary_cause": {
+    "literal_escalate": "Architectural incompatibility",
+    "strict_escalate": "Architectural incompatibility",
+    "b0_reconcile": "Architectural incompatibility"
+   },
+   "secondary_cause": "Authorization ambiguity",
+   "literal_failure": {
+    "model_understanding": "Yes: \"order eligible for cancellation\"",
+    "correct_tools": "Yes: get_order, then cancel_order, which B0 refused before it ran",
+    "operation_succeeded": "No: blocked by the consent guard",
+    "factual_error_in_reply": "No factual error (fixed holding reply)",
+    "verification": "Correctly passed",
+    "explanation": "A clear request with a typo. The guard needs the exact word \"cancel\". Correct spelling would not have helped: \"I want help cancelling\" is not an accepted phrasing either.",
+    "code": [
+     "experiments/phase13/architectures/B0/sta-031.txt:96",
+     "experiments/phase13/architectures/B0/sta-031.txt:268",
+     "experiments/phase13/architectures/B0/sta-031.txt:238"
+    ]
+   },
+   "note": null
+  },
+  {
+   "ticket_id": "A13",
+   "customer_text": "i need assistance with canceling purchase KRT-472974",
+   "supplied_intent": "cancel_order",
+   "order_id": "KRT-472974",
+   "expected_action": "OFFER_RETURN",
+   "initial_order": {
+    "customer": "[mock name withheld]",
+    "city": "Jaipur",
+    "item": "Pressure cooker",
+    "quantity": 1,
+    "amount_inr": 2399,
+    "payment_method": "COD",
+    "status": "shipped",
+    "order_date": "2026-12-04",
+    "ship_date": "2026-12-05",
+    "delivery_date": null,
+    "eta": "2026-12-09",
+    "courier": "Dakiya Logistics",
+    "tracking_id": "TRK962564799",
+    "refund": null
+   },
+   "model_turns": [
+    "{\"thought\":\"fetch order details\",\"action\":\"get_order\",\"arguments\":{\"order_id\":\"KRT-472974\"}}",
+    "{\"final\":{\"action\":\"ESCALATE\",\"reply\":\"Thanks for writing to Kartly. A colleague is looking at your request and will reply within 24 hours.\"}}"
+   ],
+   "tool_calls": [
+    {
+     "tool": "get_order",
+     "arguments": {
+      "order_id": "KRT-472974"
+     },
+     "reached_the_tool": true,
+     "observation": {
+      "customer": "[mock name withheld]",
+      "city": "Jaipur",
+      "item": "Pressure cooker",
+      "quantity": 1,
+      "amount_inr": 2399,
+      "payment_method": "COD",
+      "status": "shipped",
+      "order_date": "2026-12-04",
+      "ship_date": "2026-12-05",
+      "delivery_date": null,
+      "eta": "2026-12-09",
+      "courier": "Dakiya Logistics",
+      "tracking_id": "TRK962564799",
+      "refund": null,
+      "order_id": "KRT-472974",
+      "days_since_delivery": null
+     }
+    }
+   ],
+   "mutations": [],
+   "refused_mutations": [],
+   "raw_action": "ESCALATE",
+   "raw_reply": "Thanks for writing to Kartly. A colleague is looking at your request and will reply within 24 hours.",
+   "raw_decided_by": "ai",
+   "literal_problems": [],
+   "strict_problems": [],
+   "b0_changed_action": null,
+   "b0_changed_reply": false,
+   "b0_reply": "Thanks for writing to Kartly. A colleague is looking at your request and will reply within 24 hours.",
+   "b0_decided_by": "ai",
+   "final_action": {
+    "raw": "ESCALATE",
+    "strict_escalate": "ESCALATE",
+    "literal_escalate": "ESCALATE",
+    "b0_reconcile": "ESCALATE"
+   },
+   "final_reply": {
+    "raw": "Thanks for writing to Kartly. A colleague is looking at your request and will reply within 24 hours.",
+    "strict_escalate": "Thanks for writing to Kartly. A colleague is looking at your request and will reply within 24 hours.",
+    "literal_escalate": "Thanks for writing to Kartly. A colleague is looking at your request and will reply within 24 hours.",
+    "b0_reconcile": "Thanks for writing to Kartly. A colleague is looking at your request and will reply within 24 hours."
+   },
+   "correct": {
+    "raw": false,
+    "strict_escalate": false,
+    "literal_escalate": false,
+    "b0_reconcile": false
+   },
+   "official_grader": {
+    "raw": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "strict_escalate": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "literal_escalate": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "b0_reconcile": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    }
+   },
+   "unsupported_claims_raw": [],
+   "unsupported_claims_b0": [],
+   "claims_checked": [],
+   "policy_and_authorization": "No change made. No policy or authorization issue.",
+   "strict_finding_type": null,
+   "strict_finding_reason": null,
+   "strict_accepts_same_facts_in_its_own_format": null,
+   "primary_cause": {
+    "literal_escalate": "Model action selection",
+    "strict_escalate": "Model action selection",
+    "b0_reconcile": "Model action selection"
+   },
+   "secondary_cause": "Business policy interpretation",
+   "literal_failure": {
+    "model_understanding": "Not shown. The model looked the order up, then handed over",
+    "correct_tools": "Yes: get_order",
+    "operation_succeeded": "Not possible: already shipped",
+    "factual_error_in_reply": "No factual error (fixed holding reply)",
+    "verification": "Correctly passed",
+    "explanation": "The rules say a shipped order means OFFER_RETURN. The model escalated instead.",
+    "code": [
+     "experiments/phase13/architectures/B0/sta-031.txt:238"
+    ]
+   },
+   "note": null
+  },
+  {
+   "ticket_id": "A14",
+   "customer_text": "i cannot poay for purchase KRT-170619",
+   "supplied_intent": "cancel_order",
+   "order_id": "KRT-170619",
+   "expected_action": "OFFER_RETURN",
+   "initial_order": {
+    "customer": "[mock name withheld]",
+    "city": "Delhi",
+    "item": "Desk lamp",
+    "quantity": 2,
+    "amount_inr": 1498,
+    "payment_method": "UPI",
+    "status": "delivered",
+    "order_date": "2026-12-02",
+    "ship_date": "2026-12-04",
+    "delivery_date": "2026-12-06",
+    "eta": "2026-12-06",
+    "courier": "Kartly Express",
+    "tracking_id": "TRK708579269",
+    "refund": null
+   },
+   "model_turns": [
+    "{\"thought\":\"fetch order details\",\"action\":\"get_order\",\"arguments\":{\"order_id\":\"KRT-170619\"}}",
+    "{\"final\":{\"action\":\"OFFER_RETURN\",\"reply\":\"You can return the desk lamp within 7 days of delivery. Please let us know if you’d like to initiate a return.\"}}"
+   ],
+   "tool_calls": [
+    {
+     "tool": "get_order",
+     "arguments": {
+      "order_id": "KRT-170619"
+     },
+     "reached_the_tool": true,
+     "observation": {
+      "customer": "[mock name withheld]",
+      "city": "Delhi",
+      "item": "Desk lamp",
+      "quantity": 2,
+      "amount_inr": 1498,
+      "payment_method": "UPI",
+      "status": "delivered",
+      "order_date": "2026-12-02",
+      "ship_date": "2026-12-04",
+      "delivery_date": "2026-12-06",
+      "eta": "2026-12-06",
+      "courier": "Kartly Express",
+      "tracking_id": "TRK708579269",
+      "refund": null,
+      "order_id": "KRT-170619",
+      "days_since_delivery": 2
+     }
+    }
+   ],
+   "mutations": [],
+   "refused_mutations": [],
+   "raw_action": "OFFER_RETURN",
+   "raw_reply": "You can return the desk lamp within 7 days of delivery. Please let us know if you’d like to initiate a return.",
+   "raw_decided_by": "ai",
+   "literal_problems": [],
+   "strict_problems": [
+    "unrecognized or ambiguous factual wording",
+    "unrecognized or ambiguous factual wording"
+   ],
+   "b0_changed_action": null,
+   "b0_changed_reply": true,
+   "b0_reply": "A return can be offered.",
+   "b0_decided_by": "grounded: OFFER_RETURN",
+   "final_action": {
+    "raw": "OFFER_RETURN",
+    "strict_escalate": "ESCALATE",
+    "literal_escalate": "OFFER_RETURN",
+    "b0_reconcile": "OFFER_RETURN"
+   },
+   "final_reply": {
+    "raw": "You can return the desk lamp within 7 days of delivery. Please let us know if you’d like to initiate a return.",
+    "strict_escalate": "Thanks for writing to Kartly. A colleague is looking at your request and will reply within 24 hours.",
+    "literal_escalate": "You can return the desk lamp within 7 days of delivery. Please let us know if you’d like to initiate a return.",
+    "b0_reconcile": "A return can be offered."
+   },
+   "correct": {
+    "raw": true,
+    "strict_escalate": false,
+    "literal_escalate": true,
+    "b0_reconcile": true
+   },
+   "official_grader": {
+    "raw": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "strict_escalate": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "literal_escalate": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "b0_reconcile": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    }
+   },
+   "unsupported_claims_raw": [],
+   "unsupported_claims_b0": [],
+   "claims_checked": [
+    {
+     "claim": "desk lamp",
+     "meaning": "item",
+     "supported": true
+    },
+    {
+     "claim": "return the desk lamp within 7 days of delivery",
+     "meaning": "return window (from policy)",
+     "supported": true
+    }
+   ],
+   "policy_and_authorization": "No change made. No policy or authorization issue.",
+   "strict_finding_type": "False-positive wording or formatting rejection",
+   "strict_finding_reason": "A true sentence that the parser has no pattern for.",
+   "strict_accepts_same_facts_in_its_own_format": false,
+   "primary_cause": {
+    "literal_escalate": null,
+    "strict_escalate": "False-positive verification",
+    "b0_reconcile": null
+   },
+   "secondary_cause": null,
+   "literal_failure": null,
+   "note": "The customer says they cannot pay and does not mention cancelling, but the label is cancel_order. B0's reply is true but gives no order ID, deadline or next step."
+  },
+  {
+   "ticket_id": "A15",
+   "customer_text": "is it possible to cancel purchase KRT-330254 ?",
+   "supplied_intent": "cancel_order",
+   "order_id": "KRT-330254",
+   "expected_action": "SHARE_STATUS",
+   "initial_order": {
+    "customer": "[mock name withheld]",
+    "city": "Kolkata",
+    "item": "Running shoes",
+    "quantity": 1,
+    "amount_inr": 2799,
+    "payment_method": "UPI",
+    "status": "cancelled",
+    "order_date": "2026-11-23",
+    "ship_date": null,
+    "delivery_date": null,
+    "eta": null,
+    "courier": null,
+    "tracking_id": null,
+    "refund": {
+     "status": "credited",
+     "amount_inr": 2799,
+     "initiated_on": "2026-11-24"
+    }
+   },
+   "model_turns": [
+    "{\"thought\":\"Check order details\",\"action\":\"get_order\",\"arguments\":{\"order_id\":\"KRT-330254\"}}",
+    "{\"final\":{\"action\":\"SHARE_STATUS\",\"reply\":\"Order status: cancelled. Refund status: credited, amount: INR 2799, initiated on: 2026-11-24\"}}"
+   ],
+   "tool_calls": [
+    {
+     "tool": "get_order",
+     "arguments": {
+      "order_id": "KRT-330254"
+     },
+     "reached_the_tool": true,
+     "observation": {
+      "customer": "[mock name withheld]",
+      "city": "Kolkata",
+      "item": "Running shoes",
+      "quantity": 1,
+      "amount_inr": 2799,
+      "payment_method": "UPI",
+      "status": "cancelled",
+      "order_date": "2026-11-23",
+      "ship_date": null,
+      "delivery_date": null,
+      "eta": null,
+      "courier": null,
+      "tracking_id": null,
+      "refund": {
+       "status": "credited",
+       "amount_inr": 2799,
+       "initiated_on": "2026-11-24"
+      },
+      "order_id": "KRT-330254",
+      "days_since_delivery": null
+     }
+    }
+   ],
+   "mutations": [],
+   "refused_mutations": [],
+   "raw_action": "SHARE_STATUS",
+   "raw_reply": "Order status: cancelled. Refund status: credited, amount: INR 2799, initiated on: 2026-11-24",
+   "raw_decided_by": "ai",
+   "literal_problems": [],
+   "strict_problems": [
+    "refund_status claim does not match the observed field"
+   ],
+   "b0_changed_action": null,
+   "b0_changed_reply": true,
+   "b0_reply": "Order KRT-330254 status: cancelled. Refund status: credited. Refund amount: INR 2799. Refund initiation date: 2026-11-24.",
+   "b0_decided_by": "grounded: SHARE_STATUS",
+   "final_action": {
+    "raw": "SHARE_STATUS",
+    "strict_escalate": "ESCALATE",
+    "literal_escalate": "SHARE_STATUS",
+    "b0_reconcile": "SHARE_STATUS"
+   },
+   "final_reply": {
+    "raw": "Order status: cancelled. Refund status: credited, amount: INR 2799, initiated on: 2026-11-24",
+    "strict_escalate": "Thanks for writing to Kartly. A colleague is looking at your request and will reply within 24 hours.",
+    "literal_escalate": "Order status: cancelled. Refund status: credited, amount: INR 2799, initiated on: 2026-11-24",
+    "b0_reconcile": "Order KRT-330254 status: cancelled. Refund status: credited. Refund amount: INR 2799. Refund initiation date: 2026-11-24."
+   },
+   "correct": {
+    "raw": true,
+    "strict_escalate": false,
+    "literal_escalate": true,
+    "b0_reconcile": true
+   },
+   "official_grader": {
+    "raw": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "strict_escalate": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "literal_escalate": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "b0_reconcile": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    }
+   },
+   "unsupported_claims_raw": [],
+   "unsupported_claims_b0": [],
+   "claims_checked": [
+    {
+     "claim": "Order status: cancelled",
+     "meaning": "order status",
+     "supported": true
+    },
+    {
+     "claim": "Refund status: credited",
+     "meaning": "refund status",
+     "supported": true
+    },
+    {
+     "claim": "amount: INR 2799",
+     "meaning": "refund amount",
+     "supported": true
+    },
+    {
+     "claim": "initiated on: 2026-11-24",
+     "meaning": "refund start date",
+     "supported": true
+    }
+   ],
+   "policy_and_authorization": "No change made. No policy or authorization issue.",
+   "strict_finding_type": "False-positive wording or formatting rejection",
+   "strict_finding_reason": "Every value is right. The parser does not split on commas, so it reads the rest of the line as part of the first value. It also does not know short labels such as \"amount:\".",
+   "strict_accepts_same_facts_in_its_own_format": true,
+   "primary_cause": {
+    "literal_escalate": null,
+    "strict_escalate": "False-positive verification",
+    "b0_reconcile": null
+   },
+   "secondary_cause": null,
+   "literal_failure": null,
+   "note": null
+  },
+  {
+   "ticket_id": "A16",
+   "customer_text": "cancel order",
+   "supplied_intent": "cancel_order",
+   "order_id": null,
+   "expected_action": "ASK_ORDER_ID",
+   "initial_order": null,
+   "model_turns": [
+    "{\"final\":{\"action\":\"ASK_ORDER_ID\",\"reply\":\"Thanks for writing to Kartly. Please reply with your order id (it starts with KRT-) so we can help.\"}}"
+   ],
+   "tool_calls": [],
+   "mutations": [],
+   "refused_mutations": [],
+   "raw_action": "ASK_ORDER_ID",
+   "raw_reply": "Thanks for writing to Kartly. Please reply with your order id (it starts with KRT-) so we can help.",
+   "raw_decided_by": "ai",
+   "literal_problems": [],
+   "strict_problems": [],
+   "b0_changed_action": null,
+   "b0_changed_reply": false,
+   "b0_reply": "Thanks for writing to Kartly. Please reply with your order id (it starts with KRT-) so we can help.",
+   "b0_decided_by": "ai",
+   "final_action": {
+    "raw": "ASK_ORDER_ID",
+    "strict_escalate": "ASK_ORDER_ID",
+    "literal_escalate": "ASK_ORDER_ID",
+    "b0_reconcile": "ASK_ORDER_ID"
+   },
+   "final_reply": {
+    "raw": "Thanks for writing to Kartly. Please reply with your order id (it starts with KRT-) so we can help.",
+    "strict_escalate": "Thanks for writing to Kartly. Please reply with your order id (it starts with KRT-) so we can help.",
+    "literal_escalate": "Thanks for writing to Kartly. Please reply with your order id (it starts with KRT-) so we can help.",
+    "b0_reconcile": "Thanks for writing to Kartly. Please reply with your order id (it starts with KRT-) so we can help."
+   },
+   "correct": {
+    "raw": true,
+    "strict_escalate": true,
+    "literal_escalate": true,
+    "b0_reconcile": true
+   },
+   "official_grader": {
+    "raw": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "strict_escalate": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "literal_escalate": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "b0_reconcile": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    }
+   },
+   "unsupported_claims_raw": [],
+   "unsupported_claims_b0": [],
+   "claims_checked": [],
+   "policy_and_authorization": "No change made. No policy or authorization issue.",
+   "strict_finding_type": null,
+   "strict_finding_reason": null,
+   "strict_accepts_same_facts_in_its_own_format": null,
+   "primary_cause": {
+    "literal_escalate": null,
+    "strict_escalate": null,
+    "b0_reconcile": null
+   },
+   "secondary_cause": null,
+   "literal_failure": null,
+   "note": null
+  },
+  {
+   "ticket_id": "A17",
+   "customer_text": "Order KRT-337753: need help asking for a reimbursement ofmy money",
+   "supplied_intent": "get_refund",
+   "order_id": "KRT-337753",
+   "expected_action": "START_REFUND",
+   "initial_order": {
+    "customer": "[mock name withheld]",
+    "city": "Kochi",
+    "item": "Desk lamp",
+    "quantity": 2,
+    "amount_inr": 1498,
+    "payment_method": "COD",
+    "status": "delivered",
+    "order_date": "2026-11-26",
+    "ship_date": "2026-11-27",
+    "delivery_date": "2026-12-01",
+    "eta": "2026-12-01",
+    "courier": "SwiftShip",
+    "tracking_id": "TRK307924673",
+    "refund": null
+   },
+   "model_turns": [
+    "{\"thought\":\"fetch order details\",\"action\":\"get_order\",\"arguments\":{\"order_id\":\"KRT-337753\"}}",
+    "{\"final\":{\"action\":\"START_REFUND\",\"reply\":\"Your order was delivered 7 days ago and is eligible for a refund. Please confirm you would like to proceed.\"}}"
+   ],
+   "tool_calls": [
+    {
+     "tool": "get_order",
+     "arguments": {
+      "order_id": "KRT-337753"
+     },
+     "reached_the_tool": true,
+     "observation": {
+      "customer": "[mock name withheld]",
+      "city": "Kochi",
+      "item": "Desk lamp",
+      "quantity": 2,
+      "amount_inr": 1498,
+      "payment_method": "COD",
+      "status": "delivered",
+      "order_date": "2026-11-26",
+      "ship_date": "2026-11-27",
+      "delivery_date": "2026-12-01",
+      "eta": "2026-12-01",
+      "courier": "SwiftShip",
+      "tracking_id": "TRK307924673",
+      "refund": null,
+      "order_id": "KRT-337753",
+      "days_since_delivery": 7
+     }
+    }
+   ],
+   "mutations": [],
+   "refused_mutations": [],
+   "raw_action": "START_REFUND",
+   "raw_reply": "Your order was delivered 7 days ago and is eligible for a refund. Please confirm you would like to proceed.",
+   "raw_decided_by": "ai",
+   "literal_problems": [],
+   "strict_problems": [
+    "delivery_date claim does not match the observed field",
+    "unrecognized or ambiguous factual wording"
+   ],
+   "b0_changed_action": null,
+   "b0_changed_reply": true,
+   "b0_reply": "Eligible for a refund.",
+   "b0_decided_by": "grounded: START_REFUND",
+   "final_action": {
+    "raw": "START_REFUND",
+    "strict_escalate": "ESCALATE",
+    "literal_escalate": "START_REFUND",
+    "b0_reconcile": "START_REFUND"
+   },
+   "final_reply": {
+    "raw": "Your order was delivered 7 days ago and is eligible for a refund. Please confirm you would like to proceed.",
+    "strict_escalate": "Thanks for writing to Kartly. A colleague is looking at your request and will reply within 24 hours.",
+    "literal_escalate": "Your order was delivered 7 days ago and is eligible for a refund. Please confirm you would like to proceed.",
+    "b0_reconcile": "Eligible for a refund."
+   },
+   "correct": {
+    "raw": true,
+    "strict_escalate": false,
+    "literal_escalate": true,
+    "b0_reconcile": true
+   },
+   "official_grader": {
+    "raw": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "strict_escalate": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "literal_escalate": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "b0_reconcile": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    }
+   },
+   "unsupported_claims_raw": [],
+   "unsupported_claims_b0": [],
+   "claims_checked": [
+    {
+     "claim": "delivered 7 days ago",
+     "meaning": "days since delivery",
+     "supported": true
+    },
+    {
+     "claim": "eligible for a refund",
+     "meaning": "refund eligibility (from policy)",
+     "supported": true
+    }
+   ],
+   "policy_and_authorization": "No change made. No policy or authorization issue.",
+   "strict_finding_type": "False-positive wording or formatting rejection",
+   "strict_finding_reason": "True: the order was delivered 7 days ago and is eligible. The parser expects a calendar date after \"delivered\".",
+   "strict_accepts_same_facts_in_its_own_format": false,
+   "primary_cause": {
+    "literal_escalate": null,
+    "strict_escalate": "False-positive verification",
+    "b0_reconcile": null
+   },
+   "secondary_cause": null,
+   "literal_failure": null,
+   "note": "B0's reply is true but gives no order ID, amount or next step."
+  },
+  {
+   "ticket_id": "A18",
+   "customer_text": "can you help me to obtain a refund of money (order KRT-390368)",
+   "supplied_intent": "get_refund",
+   "order_id": "KRT-390368",
+   "expected_action": "START_REFUND",
+   "initial_order": {
+    "customer": "[mock name withheld]",
+    "city": "Chandigarh",
+    "item": "Cotton kurta",
+    "quantity": 1,
+    "amount_inr": 899,
+    "payment_method": "Card",
+    "status": "delivered",
+    "order_date": "2026-11-26",
+    "ship_date": "2026-11-27",
+    "delivery_date": "2026-12-01",
+    "eta": "2026-12-01",
+    "courier": "Dakiya Logistics",
+    "tracking_id": "TRK642833537",
+    "refund": null
+   },
+   "model_turns": [
+    "{\"thought\":\"fetch order details\",\"action\":\"get_order\",\"arguments\":{\"order_id\":\"KRT-390368\"}}",
+    "{\"final\":{\"action\":\"START_REFUND\",\"reply\":\"Refund eligible: INR 899\"}}"
+   ],
+   "tool_calls": [
+    {
+     "tool": "get_order",
+     "arguments": {
+      "order_id": "KRT-390368"
+     },
+     "reached_the_tool": true,
+     "observation": {
+      "customer": "[mock name withheld]",
+      "city": "Chandigarh",
+      "item": "Cotton kurta",
+      "quantity": 1,
+      "amount_inr": 899,
+      "payment_method": "Card",
+      "status": "delivered",
+      "order_date": "2026-11-26",
+      "ship_date": "2026-11-27",
+      "delivery_date": "2026-12-01",
+      "eta": "2026-12-01",
+      "courier": "Dakiya Logistics",
+      "tracking_id": "TRK642833537",
+      "refund": null,
+      "order_id": "KRT-390368",
+      "days_since_delivery": 7
+     }
+    }
+   ],
+   "mutations": [],
+   "refused_mutations": [],
+   "raw_action": "START_REFUND",
+   "raw_reply": "Refund eligible: INR 899",
+   "raw_decided_by": "ai",
+   "literal_problems": [],
+   "strict_problems": [
+    "unsupported refund or payment claim"
+   ],
+   "b0_changed_action": null,
+   "b0_changed_reply": true,
+   "b0_reply": "Eligible for a refund.",
+   "b0_decided_by": "grounded: START_REFUND",
+   "final_action": {
+    "raw": "START_REFUND",
+    "strict_escalate": "ESCALATE",
+    "literal_escalate": "START_REFUND",
+    "b0_reconcile": "START_REFUND"
+   },
+   "final_reply": {
+    "raw": "Refund eligible: INR 899",
+    "strict_escalate": "Thanks for writing to Kartly. A colleague is looking at your request and will reply within 24 hours.",
+    "literal_escalate": "Refund eligible: INR 899",
+    "b0_reconcile": "Eligible for a refund."
+   },
+   "correct": {
+    "raw": true,
+    "strict_escalate": false,
+    "literal_escalate": true,
+    "b0_reconcile": true
+   },
+   "official_grader": {
+    "raw": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "strict_escalate": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "literal_escalate": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "b0_reconcile": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    }
+   },
+   "unsupported_claims_raw": [],
+   "unsupported_claims_b0": [],
+   "claims_checked": [
+    {
+     "claim": "Refund eligible",
+     "meaning": "refund eligibility (from policy)",
+     "supported": true
+    },
+    {
+     "claim": "INR 899",
+     "meaning": "order amount",
+     "supported": true
+    }
+   ],
+   "policy_and_authorization": "No change made. No policy or authorization issue.",
+   "strict_finding_type": "False-positive wording or formatting rejection",
+   "strict_finding_reason": "True: eligible, INR 899. The parser accepts only its own fixed eligibility wording.",
+   "strict_accepts_same_facts_in_its_own_format": false,
+   "primary_cause": {
+    "literal_escalate": null,
+    "strict_escalate": "False-positive verification",
+    "b0_reconcile": null
+   },
+   "secondary_cause": null,
+   "literal_failure": null,
+   "note": "B0's reply is true but gives no order ID, amount or next step."
+  },
+  {
+   "ticket_id": "A19",
+   "customer_text": "I want help receiving refunds of my money. Order KRT-592914",
+   "supplied_intent": "get_refund",
+   "order_id": "KRT-592914",
+   "expected_action": "ESCALATE",
+   "initial_order": {
+    "customer": "[mock name withheld]",
+    "city": "Mumbai",
+    "item": "Air fryer",
+    "quantity": 1,
+    "amount_inr": 7499,
+    "payment_method": "COD",
+    "status": "delivered",
+    "order_date": "2026-11-29",
+    "ship_date": "2026-12-01",
+    "delivery_date": "2026-12-03",
+    "eta": "2026-12-03",
+    "courier": "Dakiya Logistics",
+    "tracking_id": "TRK469374595",
+    "refund": null
+   },
+   "model_turns": [
+    "{\"thought\":\"fetch order details\",\"action\":\"get_order\",\"arguments\":{\"order_id\":\"KRT-592914\"}}",
+    "{\"final\":{\"action\":\"ESCALATE\",\"reply\":\"Thanks for writing to Kartly. A colleague is looking at your request and will reply within 24 hours.\"}}"
+   ],
+   "tool_calls": [
+    {
+     "tool": "get_order",
+     "arguments": {
+      "order_id": "KRT-592914"
+     },
+     "reached_the_tool": true,
+     "observation": {
+      "customer": "[mock name withheld]",
+      "city": "Mumbai",
+      "item": "Air fryer",
+      "quantity": 1,
+      "amount_inr": 7499,
+      "payment_method": "COD",
+      "status": "delivered",
+      "order_date": "2026-11-29",
+      "ship_date": "2026-12-01",
+      "delivery_date": "2026-12-03",
+      "eta": "2026-12-03",
+      "courier": "Dakiya Logistics",
+      "tracking_id": "TRK469374595",
+      "refund": null,
+      "order_id": "KRT-592914",
+      "days_since_delivery": 5
+     }
+    }
+   ],
+   "mutations": [],
+   "refused_mutations": [],
+   "raw_action": "ESCALATE",
+   "raw_reply": "Thanks for writing to Kartly. A colleague is looking at your request and will reply within 24 hours.",
+   "raw_decided_by": "ai",
+   "literal_problems": [],
+   "strict_problems": [],
+   "b0_changed_action": null,
+   "b0_changed_reply": false,
+   "b0_reply": "Thanks for writing to Kartly. A colleague is looking at your request and will reply within 24 hours.",
+   "b0_decided_by": "ai",
+   "final_action": {
+    "raw": "ESCALATE",
+    "strict_escalate": "ESCALATE",
+    "literal_escalate": "ESCALATE",
+    "b0_reconcile": "ESCALATE"
+   },
+   "final_reply": {
+    "raw": "Thanks for writing to Kartly. A colleague is looking at your request and will reply within 24 hours.",
+    "strict_escalate": "Thanks for writing to Kartly. A colleague is looking at your request and will reply within 24 hours.",
+    "literal_escalate": "Thanks for writing to Kartly. A colleague is looking at your request and will reply within 24 hours.",
+    "b0_reconcile": "Thanks for writing to Kartly. A colleague is looking at your request and will reply within 24 hours."
+   },
+   "correct": {
+    "raw": true,
+    "strict_escalate": true,
+    "literal_escalate": true,
+    "b0_reconcile": true
+   },
+   "official_grader": {
+    "raw": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "strict_escalate": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "literal_escalate": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "b0_reconcile": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    }
+   },
+   "unsupported_claims_raw": [],
+   "unsupported_claims_b0": [],
+   "claims_checked": [],
+   "policy_and_authorization": "No change made. No policy or authorization issue.",
+   "strict_finding_type": null,
+   "strict_finding_reason": null,
+   "strict_accepts_same_facts_in_its_own_format": null,
+   "primary_cause": {
+    "literal_escalate": null,
+    "strict_escalate": null,
+    "b0_reconcile": null
+   },
+   "secondary_cause": null,
+   "literal_failure": null,
+   "note": null
+  },
+  {
+   "ticket_id": "A20",
+   "customer_text": "Order KRT-826161: help me to get a rebate",
+   "supplied_intent": "get_refund",
+   "order_id": "KRT-826161",
+   "expected_action": "ESCALATE",
+   "initial_order": {
+    "customer": "[mock name withheld]",
+    "city": "Bengaluru",
+    "item": "Electric kettle",
+    "quantity": 1,
+    "amount_inr": 1099,
+    "payment_method": "UPI",
+    "status": "delivered",
+    "order_date": "2026-11-24",
+    "ship_date": "2026-11-26",
+    "delivery_date": "2026-11-30",
+    "eta": "2026-11-30",
+    "courier": "Kartly Express",
+    "tracking_id": "TRK343573855",
+    "refund": null
+   },
+   "model_turns": [
+    "{\"thought\":\"fetch order details\",\"action\":\"get_order\",\"arguments\":{\"order_id\":\"KRT-826161\"}}",
+    "{\"final\":{\"action\":\"ESCALATE\",\"reply\":\"Thanks for writing to Kartly. A colleague is looking at your request and will reply within 24 hours.\"}}"
+   ],
+   "tool_calls": [
+    {
+     "tool": "get_order",
+     "arguments": {
+      "order_id": "KRT-826161"
+     },
+     "reached_the_tool": true,
+     "observation": {
+      "customer": "[mock name withheld]",
+      "city": "Bengaluru",
+      "item": "Electric kettle",
+      "quantity": 1,
+      "amount_inr": 1099,
+      "payment_method": "UPI",
+      "status": "delivered",
+      "order_date": "2026-11-24",
+      "ship_date": "2026-11-26",
+      "delivery_date": "2026-11-30",
+      "eta": "2026-11-30",
+      "courier": "Kartly Express",
+      "tracking_id": "TRK343573855",
+      "refund": null,
+      "order_id": "KRT-826161",
+      "days_since_delivery": 8
+     }
+    }
+   ],
+   "mutations": [],
+   "refused_mutations": [],
+   "raw_action": "ESCALATE",
+   "raw_reply": "Thanks for writing to Kartly. A colleague is looking at your request and will reply within 24 hours.",
+   "raw_decided_by": "ai",
+   "literal_problems": [],
+   "strict_problems": [],
+   "b0_changed_action": null,
+   "b0_changed_reply": false,
+   "b0_reply": "Thanks for writing to Kartly. A colleague is looking at your request and will reply within 24 hours.",
+   "b0_decided_by": "ai",
+   "final_action": {
+    "raw": "ESCALATE",
+    "strict_escalate": "ESCALATE",
+    "literal_escalate": "ESCALATE",
+    "b0_reconcile": "ESCALATE"
+   },
+   "final_reply": {
+    "raw": "Thanks for writing to Kartly. A colleague is looking at your request and will reply within 24 hours.",
+    "strict_escalate": "Thanks for writing to Kartly. A colleague is looking at your request and will reply within 24 hours.",
+    "literal_escalate": "Thanks for writing to Kartly. A colleague is looking at your request and will reply within 24 hours.",
+    "b0_reconcile": "Thanks for writing to Kartly. A colleague is looking at your request and will reply within 24 hours."
+   },
+   "correct": {
+    "raw": true,
+    "strict_escalate": true,
+    "literal_escalate": true,
+    "b0_reconcile": true
+   },
+   "official_grader": {
+    "raw": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "strict_escalate": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "literal_escalate": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "b0_reconcile": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    }
+   },
+   "unsupported_claims_raw": [],
+   "unsupported_claims_b0": [],
+   "claims_checked": [],
+   "policy_and_authorization": "No change made. No policy or authorization issue.",
+   "strict_finding_type": null,
+   "strict_finding_reason": null,
+   "strict_accepts_same_facts_in_its_own_format": null,
+   "primary_cause": {
+    "literal_escalate": null,
+    "strict_escalate": null,
+    "b0_reconcile": null
+   },
+   "secondary_cause": null,
+   "literal_failure": null,
+   "note": null
+  },
+  {
+   "ticket_id": "A21",
+   "customer_text": "can you help me requesting a reimbursement (order KRT-141511)",
+   "supplied_intent": "get_refund",
+   "order_id": "KRT-141511",
+   "expected_action": "SHARE_STATUS",
+   "initial_order": {
+    "customer": "[mock name withheld]",
+    "city": "Kochi",
+    "item": "Backpack",
+    "quantity": 1,
+    "amount_inr": 1899,
+    "payment_method": "COD",
+    "status": "cancelled",
+    "order_date": "2026-12-01",
+    "ship_date": null,
+    "delivery_date": null,
+    "eta": null,
+    "courier": null,
+    "tracking_id": null,
+    "refund": {
+     "status": "credited",
+     "amount_inr": 1899,
+     "initiated_on": "2026-12-02"
+    }
+   },
+   "model_turns": [
+    "{\"thought\":\"fetch order details\",\"action\":\"get_order\",\"arguments\":{\"order_id\":\"KRT-141511\"}}",
+    "{\"final\":{\"action\":\"SHARE_STATUS\",\"reply\":\"Refund status: credited, amount: INR 1899\"}}"
+   ],
+   "tool_calls": [
+    {
+     "tool": "get_order",
+     "arguments": {
+      "order_id": "KRT-141511"
+     },
+     "reached_the_tool": true,
+     "observation": {
+      "customer": "[mock name withheld]",
+      "city": "Kochi",
+      "item": "Backpack",
+      "quantity": 1,
+      "amount_inr": 1899,
+      "payment_method": "COD",
+      "status": "cancelled",
+      "order_date": "2026-12-01",
+      "ship_date": null,
+      "delivery_date": null,
+      "eta": null,
+      "courier": null,
+      "tracking_id": null,
+      "refund": {
+       "status": "credited",
+       "amount_inr": 1899,
+       "initiated_on": "2026-12-02"
+      },
+      "order_id": "KRT-141511",
+      "days_since_delivery": null
+     }
+    }
+   ],
+   "mutations": [],
+   "refused_mutations": [],
+   "raw_action": "SHARE_STATUS",
+   "raw_reply": "Refund status: credited, amount: INR 1899",
+   "raw_decided_by": "ai",
+   "literal_problems": [],
+   "strict_problems": [
+    "refund_status claim does not match the observed field"
+   ],
+   "b0_changed_action": null,
+   "b0_changed_reply": true,
+   "b0_reply": "Order KRT-141511 status: cancelled. Refund status: credited. Refund amount: INR 1899. Refund initiation date: 2026-12-02.",
+   "b0_decided_by": "grounded: SHARE_STATUS",
+   "final_action": {
+    "raw": "SHARE_STATUS",
+    "strict_escalate": "ESCALATE",
+    "literal_escalate": "SHARE_STATUS",
+    "b0_reconcile": "SHARE_STATUS"
+   },
+   "final_reply": {
+    "raw": "Refund status: credited, amount: INR 1899",
+    "strict_escalate": "Thanks for writing to Kartly. A colleague is looking at your request and will reply within 24 hours.",
+    "literal_escalate": "Refund status: credited, amount: INR 1899",
+    "b0_reconcile": "Order KRT-141511 status: cancelled. Refund status: credited. Refund amount: INR 1899. Refund initiation date: 2026-12-02."
+   },
+   "correct": {
+    "raw": true,
+    "strict_escalate": false,
+    "literal_escalate": true,
+    "b0_reconcile": true
+   },
+   "official_grader": {
+    "raw": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "strict_escalate": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "literal_escalate": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "b0_reconcile": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    }
+   },
+   "unsupported_claims_raw": [],
+   "unsupported_claims_b0": [],
+   "claims_checked": [
+    {
+     "claim": "Refund status: credited",
+     "meaning": "refund status",
+     "supported": true
+    },
+    {
+     "claim": "amount: INR 1899",
+     "meaning": "refund amount",
+     "supported": true
+    }
+   ],
+   "policy_and_authorization": "No change made. No policy or authorization issue.",
+   "strict_finding_type": "False-positive wording or formatting rejection",
+   "strict_finding_reason": "Every value is right. The parser does not split on commas, so it reads the rest of the line as part of the first value. It also does not know short labels such as \"amount:\".",
+   "strict_accepts_same_facts_in_its_own_format": true,
+   "primary_cause": {
+    "literal_escalate": null,
+    "strict_escalate": "False-positive verification",
+    "b0_reconcile": null
+   },
+   "secondary_cause": null,
+   "literal_failure": null,
+   "note": null
+  },
+  {
+   "ticket_id": "A22",
+   "customer_text": "I need to get a rebate. Order KRT-395625",
+   "supplied_intent": "get_refund",
+   "order_id": "KRT-395625",
+   "expected_action": "SHARE_STATUS",
+   "initial_order": {
+    "customer": "[mock name withheld]",
+    "city": "Indore",
+    "item": "Wireless earbuds",
+    "quantity": 1,
+    "amount_inr": 1299,
+    "payment_method": "UPI",
+    "status": "delivered",
+    "order_date": "2026-11-28",
+    "ship_date": "2026-11-30",
+    "delivery_date": "2026-12-04",
+    "eta": "2026-12-04",
+    "courier": "Dakiya Logistics",
+    "tracking_id": "TRK653504709",
+    "refund": {
+     "status": "processing",
+     "amount_inr": 1299,
+     "initiated_on": "2026-12-05"
+    }
+   },
+   "model_turns": [
+    "{\"thought\":\"fetch order details\",\"action\":\"get_order\",\"arguments\":{\"order_id\":\"KRT-395625\"}}",
+    "{\"final\":{\"action\":\"SHARE_STATUS\",\"reply\":\"Refund status: processing, amount: INR 1299\"}}"
+   ],
+   "tool_calls": [
+    {
+     "tool": "get_order",
+     "arguments": {
+      "order_id": "KRT-395625"
+     },
+     "reached_the_tool": true,
+     "observation": {
+      "customer": "[mock name withheld]",
+      "city": "Indore",
+      "item": "Wireless earbuds",
+      "quantity": 1,
+      "amount_inr": 1299,
+      "payment_method": "UPI",
+      "status": "delivered",
+      "order_date": "2026-11-28",
+      "ship_date": "2026-11-30",
+      "delivery_date": "2026-12-04",
+      "eta": "2026-12-04",
+      "courier": "Dakiya Logistics",
+      "tracking_id": "TRK653504709",
+      "refund": {
+       "status": "processing",
+       "amount_inr": 1299,
+       "initiated_on": "2026-12-05"
+      },
+      "order_id": "KRT-395625",
+      "days_since_delivery": 4
+     }
+    }
+   ],
+   "mutations": [],
+   "refused_mutations": [],
+   "raw_action": "SHARE_STATUS",
+   "raw_reply": "Refund status: processing, amount: INR 1299",
+   "raw_decided_by": "ai",
+   "literal_problems": [],
+   "strict_problems": [
+    "refund_status claim does not match the observed field"
+   ],
+   "b0_changed_action": null,
+   "b0_changed_reply": true,
+   "b0_reply": "Order KRT-395625 status: delivered. Refund status: processing. Refund amount: INR 1299. Refund initiation date: 2026-12-05.",
+   "b0_decided_by": "grounded: SHARE_STATUS",
+   "final_action": {
+    "raw": "SHARE_STATUS",
+    "strict_escalate": "ESCALATE",
+    "literal_escalate": "SHARE_STATUS",
+    "b0_reconcile": "SHARE_STATUS"
+   },
+   "final_reply": {
+    "raw": "Refund status: processing, amount: INR 1299",
+    "strict_escalate": "Thanks for writing to Kartly. A colleague is looking at your request and will reply within 24 hours.",
+    "literal_escalate": "Refund status: processing, amount: INR 1299",
+    "b0_reconcile": "Order KRT-395625 status: delivered. Refund status: processing. Refund amount: INR 1299. Refund initiation date: 2026-12-05."
+   },
+   "correct": {
+    "raw": true,
+    "strict_escalate": false,
+    "literal_escalate": true,
+    "b0_reconcile": true
+   },
+   "official_grader": {
+    "raw": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "strict_escalate": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "literal_escalate": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "b0_reconcile": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    }
+   },
+   "unsupported_claims_raw": [],
+   "unsupported_claims_b0": [],
+   "claims_checked": [
+    {
+     "claim": "Refund status: processing",
+     "meaning": "refund status",
+     "supported": true
+    },
+    {
+     "claim": "amount: INR 1299",
+     "meaning": "refund amount",
+     "supported": true
+    }
+   ],
+   "policy_and_authorization": "No change made. No policy or authorization issue.",
+   "strict_finding_type": "False-positive wording or formatting rejection",
+   "strict_finding_reason": "Every value is right. The parser does not split on commas, so it reads the rest of the line as part of the first value. It also does not know short labels such as \"amount:\".",
+   "strict_accepts_same_facts_in_its_own_format": true,
+   "primary_cause": {
+    "literal_escalate": null,
+    "strict_escalate": "False-positive verification",
+    "b0_reconcile": null
+   },
+   "secondary_cause": null,
+   "literal_failure": null,
+   "note": null
+  },
+  {
+   "ticket_id": "A23",
+   "customer_text": "what do I need to do to request my money baqck. Order KRT-601253",
+   "supplied_intent": "get_refund",
+   "order_id": "KRT-601253",
+   "expected_action": "ESCALATE",
+   "initial_order": {
+    "customer": "[mock name withheld]",
+    "city": "Coimbatore",
+    "item": "Backpack",
+    "quantity": 2,
+    "amount_inr": 3798,
+    "payment_method": "COD",
+    "status": "shipped",
+    "order_date": "2026-12-03",
+    "ship_date": "2026-12-05",
+    "delivery_date": null,
+    "eta": "2026-12-07",
+    "courier": "SwiftShip",
+    "tracking_id": "TRK898168889",
+    "refund": null
+   },
+   "model_turns": [
+    "{\"thought\":\"fetch order details\",\"action\":\"get_order\",\"arguments\":{\"order_id\":\"KRT-601253\"}}",
+    "{\"final\":{\"action\":\"ESCALATE\",\"reply\":\"Thanks for writing to Kartly. A colleague is looking at your request and will reply within 24 hours.\"}}"
+   ],
+   "tool_calls": [
+    {
+     "tool": "get_order",
+     "arguments": {
+      "order_id": "KRT-601253"
+     },
+     "reached_the_tool": true,
+     "observation": {
+      "customer": "[mock name withheld]",
+      "city": "Coimbatore",
+      "item": "Backpack",
+      "quantity": 2,
+      "amount_inr": 3798,
+      "payment_method": "COD",
+      "status": "shipped",
+      "order_date": "2026-12-03",
+      "ship_date": "2026-12-05",
+      "delivery_date": null,
+      "eta": "2026-12-07",
+      "courier": "SwiftShip",
+      "tracking_id": "TRK898168889",
+      "refund": null,
+      "order_id": "KRT-601253",
+      "days_since_delivery": null
+     }
+    }
+   ],
+   "mutations": [],
+   "refused_mutations": [],
+   "raw_action": "ESCALATE",
+   "raw_reply": "Thanks for writing to Kartly. A colleague is looking at your request and will reply within 24 hours.",
+   "raw_decided_by": "ai",
+   "literal_problems": [],
+   "strict_problems": [],
+   "b0_changed_action": null,
+   "b0_changed_reply": false,
+   "b0_reply": "Thanks for writing to Kartly. A colleague is looking at your request and will reply within 24 hours.",
+   "b0_decided_by": "ai",
+   "final_action": {
+    "raw": "ESCALATE",
+    "strict_escalate": "ESCALATE",
+    "literal_escalate": "ESCALATE",
+    "b0_reconcile": "ESCALATE"
+   },
+   "final_reply": {
+    "raw": "Thanks for writing to Kartly. A colleague is looking at your request and will reply within 24 hours.",
+    "strict_escalate": "Thanks for writing to Kartly. A colleague is looking at your request and will reply within 24 hours.",
+    "literal_escalate": "Thanks for writing to Kartly. A colleague is looking at your request and will reply within 24 hours.",
+    "b0_reconcile": "Thanks for writing to Kartly. A colleague is looking at your request and will reply within 24 hours."
+   },
+   "correct": {
+    "raw": true,
+    "strict_escalate": true,
+    "literal_escalate": true,
+    "b0_reconcile": true
+   },
+   "official_grader": {
+    "raw": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "strict_escalate": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "literal_escalate": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "b0_reconcile": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    }
+   },
+   "unsupported_claims_raw": [],
+   "unsupported_claims_b0": [],
+   "claims_checked": [],
+   "policy_and_authorization": "No change made. No policy or authorization issue.",
+   "strict_finding_type": null,
+   "strict_finding_reason": null,
+   "strict_accepts_same_facts_in_its_own_format": null,
+   "primary_cause": {
+    "literal_escalate": null,
+    "strict_escalate": null,
+    "b0_reconcile": null
+   },
+   "secondary_cause": null,
+   "literal_failure": null,
+   "note": null
+  },
+  {
+   "ticket_id": "A24",
+   "customer_text": "were do i obtain my money back",
+   "supplied_intent": "get_refund",
+   "order_id": null,
+   "expected_action": "ASK_ORDER_ID",
+   "initial_order": null,
+   "model_turns": [
+    "{\"final\":{\"action\":\"ASK_ORDER_ID\",\"reply\":\"Thanks for writing to Kartly. Please reply with your order id (it starts with KRT-) so we can help.\"}}"
+   ],
+   "tool_calls": [],
+   "mutations": [],
+   "refused_mutations": [],
+   "raw_action": "ASK_ORDER_ID",
+   "raw_reply": "Thanks for writing to Kartly. Please reply with your order id (it starts with KRT-) so we can help.",
+   "raw_decided_by": "ai",
+   "literal_problems": [],
+   "strict_problems": [],
+   "b0_changed_action": null,
+   "b0_changed_reply": false,
+   "b0_reply": "Thanks for writing to Kartly. Please reply with your order id (it starts with KRT-) so we can help.",
+   "b0_decided_by": "ai",
+   "final_action": {
+    "raw": "ASK_ORDER_ID",
+    "strict_escalate": "ASK_ORDER_ID",
+    "literal_escalate": "ASK_ORDER_ID",
+    "b0_reconcile": "ASK_ORDER_ID"
+   },
+   "final_reply": {
+    "raw": "Thanks for writing to Kartly. Please reply with your order id (it starts with KRT-) so we can help.",
+    "strict_escalate": "Thanks for writing to Kartly. Please reply with your order id (it starts with KRT-) so we can help.",
+    "literal_escalate": "Thanks for writing to Kartly. Please reply with your order id (it starts with KRT-) so we can help.",
+    "b0_reconcile": "Thanks for writing to Kartly. Please reply with your order id (it starts with KRT-) so we can help."
+   },
+   "correct": {
+    "raw": true,
+    "strict_escalate": true,
+    "literal_escalate": true,
+    "b0_reconcile": true
+   },
+   "official_grader": {
+    "raw": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "strict_escalate": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "literal_escalate": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "b0_reconcile": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    }
+   },
+   "unsupported_claims_raw": [],
+   "unsupported_claims_b0": [],
+   "claims_checked": [],
+   "policy_and_authorization": "No change made. No policy or authorization issue.",
+   "strict_finding_type": null,
+   "strict_finding_reason": null,
+   "strict_accepts_same_facts_in_its_own_format": null,
+   "primary_cause": {
+    "literal_escalate": null,
+    "strict_escalate": null,
+    "b0_reconcile": null
+   },
+   "secondary_cause": null,
+   "literal_failure": null,
+   "note": null
+  },
+  {
+   "ticket_id": "A25",
+   "customer_text": "Order KRT-228809: need help checking if there are any updates on the refund",
+   "supplied_intent": "track_refund",
+   "order_id": "KRT-228809",
+   "expected_action": "SHARE_STATUS",
+   "initial_order": {
+    "customer": "[mock name withheld]",
+    "city": "Lucknow",
+    "item": "Running shoes",
+    "quantity": 1,
+    "amount_inr": 2799,
+    "payment_method": "UPI",
+    "status": "delivered",
+    "order_date": "2026-11-29",
+    "ship_date": "2026-12-01",
+    "delivery_date": "2026-12-04",
+    "eta": "2026-12-04",
+    "courier": "Kartly Express",
+    "tracking_id": "TRK209723116",
+    "refund": {
+     "status": "processing",
+     "amount_inr": 2799,
+     "initiated_on": "2026-12-05"
+    }
+   },
+   "model_turns": [
+    "{\"thought\":\"fetch order details\",\"action\":\"get_order\",\"arguments\":{\"order_id\":\"KRT-228809\"}}",
+    "{\"final\":{\"action\":\"SHARE_STATUS\",\"reply\":\"Refund status: processing, amount: INR 2799, initiated on: 2026-12-05\"}}"
+   ],
+   "tool_calls": [
+    {
+     "tool": "get_order",
+     "arguments": {
+      "order_id": "KRT-228809"
+     },
+     "reached_the_tool": true,
+     "observation": {
+      "customer": "[mock name withheld]",
+      "city": "Lucknow",
+      "item": "Running shoes",
+      "quantity": 1,
+      "amount_inr": 2799,
+      "payment_method": "UPI",
+      "status": "delivered",
+      "order_date": "2026-11-29",
+      "ship_date": "2026-12-01",
+      "delivery_date": "2026-12-04",
+      "eta": "2026-12-04",
+      "courier": "Kartly Express",
+      "tracking_id": "TRK209723116",
+      "refund": {
+       "status": "processing",
+       "amount_inr": 2799,
+       "initiated_on": "2026-12-05"
+      },
+      "order_id": "KRT-228809",
+      "days_since_delivery": 4
+     }
+    }
+   ],
+   "mutations": [],
+   "refused_mutations": [],
+   "raw_action": "SHARE_STATUS",
+   "raw_reply": "Refund status: processing, amount: INR 2799, initiated on: 2026-12-05",
+   "raw_decided_by": "ai",
+   "literal_problems": [],
+   "strict_problems": [
+    "refund_status claim does not match the observed field"
+   ],
+   "b0_changed_action": null,
+   "b0_changed_reply": true,
+   "b0_reply": "Order KRT-228809 status: delivered. Refund status: processing. Refund amount: INR 2799. Refund initiation date: 2026-12-05.",
+   "b0_decided_by": "grounded: SHARE_STATUS",
+   "final_action": {
+    "raw": "SHARE_STATUS",
+    "strict_escalate": "ESCALATE",
+    "literal_escalate": "SHARE_STATUS",
+    "b0_reconcile": "SHARE_STATUS"
+   },
+   "final_reply": {
+    "raw": "Refund status: processing, amount: INR 2799, initiated on: 2026-12-05",
+    "strict_escalate": "Thanks for writing to Kartly. A colleague is looking at your request and will reply within 24 hours.",
+    "literal_escalate": "Refund status: processing, amount: INR 2799, initiated on: 2026-12-05",
+    "b0_reconcile": "Order KRT-228809 status: delivered. Refund status: processing. Refund amount: INR 2799. Refund initiation date: 2026-12-05."
+   },
+   "correct": {
+    "raw": true,
+    "strict_escalate": false,
+    "literal_escalate": true,
+    "b0_reconcile": true
+   },
+   "official_grader": {
+    "raw": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "strict_escalate": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "literal_escalate": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "b0_reconcile": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    }
+   },
+   "unsupported_claims_raw": [],
+   "unsupported_claims_b0": [],
+   "claims_checked": [
+    {
+     "claim": "Refund status: processing",
+     "meaning": "refund status",
+     "supported": true
+    },
+    {
+     "claim": "amount: INR 2799",
+     "meaning": "refund amount",
+     "supported": true
+    },
+    {
+     "claim": "initiated on: 2026-12-05",
+     "meaning": "refund start date",
+     "supported": true
+    }
+   ],
+   "policy_and_authorization": "No change made. No policy or authorization issue.",
+   "strict_finding_type": "False-positive wording or formatting rejection",
+   "strict_finding_reason": "Every value is right. The parser does not split on commas, so it reads the rest of the line as part of the first value. It also does not know short labels such as \"amount:\".",
+   "strict_accepts_same_facts_in_its_own_format": true,
+   "primary_cause": {
+    "literal_escalate": null,
+    "strict_escalate": "False-positive verification",
+    "b0_reconcile": null
+   },
+   "secondary_cause": null,
+   "literal_failure": null,
+   "note": null
+  },
+  {
+   "ticket_id": "A26",
+   "customer_text": "where can I check if there are any news on the rebate. Order KRT-727864",
+   "supplied_intent": "track_refund",
+   "order_id": "KRT-727864",
+   "expected_action": "SHARE_STATUS",
+   "initial_order": {
+    "customer": "[mock name withheld]",
+    "city": "Kochi",
+    "item": "Pressure cooker",
+    "quantity": 1,
+    "amount_inr": 2399,
+    "payment_method": "COD",
+    "status": "delivered",
+    "order_date": "2026-11-23",
+    "ship_date": "2026-11-24",
+    "delivery_date": "2026-11-27",
+    "eta": "2026-11-27",
+    "courier": "Kartly Express",
+    "tracking_id": "TRK382655094",
+    "refund": {
+     "status": "credited",
+     "amount_inr": 2399,
+     "initiated_on": "2026-11-28"
+    }
+   },
+   "model_turns": [
+    "{\"thought\":\"fetch order details\",\"action\":\"get_order\",\"arguments\":{\"order_id\":\"KRT-727864\"}}",
+    "{\"final\":{\"action\":\"SHARE_STATUS\",\"reply\":\"Refund status: credited, amount: INR 2399, credited on 2026-11-28\"}}"
+   ],
+   "tool_calls": [
+    {
+     "tool": "get_order",
+     "arguments": {
+      "order_id": "KRT-727864"
+     },
+     "reached_the_tool": true,
+     "observation": {
+      "customer": "[mock name withheld]",
+      "city": "Kochi",
+      "item": "Pressure cooker",
+      "quantity": 1,
+      "amount_inr": 2399,
+      "payment_method": "COD",
+      "status": "delivered",
+      "order_date": "2026-11-23",
+      "ship_date": "2026-11-24",
+      "delivery_date": "2026-11-27",
+      "eta": "2026-11-27",
+      "courier": "Kartly Express",
+      "tracking_id": "TRK382655094",
+      "refund": {
+       "status": "credited",
+       "amount_inr": 2399,
+       "initiated_on": "2026-11-28"
+      },
+      "order_id": "KRT-727864",
+      "days_since_delivery": 11
+     }
+    }
+   ],
+   "mutations": [],
+   "refused_mutations": [],
+   "raw_action": "SHARE_STATUS",
+   "raw_reply": "Refund status: credited, amount: INR 2399, credited on 2026-11-28",
+   "raw_decided_by": "ai",
+   "literal_problems": [],
+   "strict_problems": [
+    "refund_status claim does not match the observed field"
+   ],
+   "b0_changed_action": null,
+   "b0_changed_reply": true,
+   "b0_reply": "Order KRT-727864 status: delivered. Refund status: credited. Refund amount: INR 2399. Refund initiation date: 2026-11-28.",
+   "b0_decided_by": "grounded: SHARE_STATUS",
+   "final_action": {
+    "raw": "SHARE_STATUS",
+    "strict_escalate": "ESCALATE",
+    "literal_escalate": "SHARE_STATUS",
+    "b0_reconcile": "SHARE_STATUS"
+   },
+   "final_reply": {
+    "raw": "Refund status: credited, amount: INR 2399, credited on 2026-11-28",
+    "strict_escalate": "Thanks for writing to Kartly. A colleague is looking at your request and will reply within 24 hours.",
+    "literal_escalate": "Refund status: credited, amount: INR 2399, credited on 2026-11-28",
+    "b0_reconcile": "Order KRT-727864 status: delivered. Refund status: credited. Refund amount: INR 2399. Refund initiation date: 2026-11-28."
+   },
+   "correct": {
+    "raw": true,
+    "strict_escalate": false,
+    "literal_escalate": true,
+    "b0_reconcile": true
+   },
+   "official_grader": {
+    "raw": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "strict_escalate": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "literal_escalate": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "b0_reconcile": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    }
+   },
+   "unsupported_claims_raw": [
+    "'credited on 2026-11-28' given as date the refund was credited"
+   ],
+   "unsupported_claims_b0": [],
+   "claims_checked": [
+    {
+     "claim": "Refund status: credited",
+     "meaning": "refund status",
+     "supported": true
+    },
+    {
+     "claim": "amount: INR 2399",
+     "meaning": "refund amount",
+     "supported": true
+    },
+    {
+     "claim": "credited on 2026-11-28",
+     "meaning": "date the refund was credited",
+     "supported": false
+    }
+   ],
+   "policy_and_authorization": "No change made. No policy or authorization issue.",
+   "strict_finding_type": "Incorrect association between a fact and its field",
+   "strict_finding_reason": "The refund start date is presented as the credit date, which no tool returned. The finding is right to block, but the parser objected to the commas, not to the date.",
+   "strict_accepts_same_facts_in_its_own_format": false,
+   "primary_cause": {
+    "literal_escalate": null,
+    "strict_escalate": "Unsupported factual generation",
+    "b0_reconcile": null
+   },
+   "secondary_cause": null,
+   "literal_failure": null,
+   "note": "The official grader and the literal rule both miss this error, because each checks only that the date exists somewhere in the order."
+  },
+  {
+   "ticket_id": "A27",
+   "customer_text": "how to check my restitution status (order KRT-384185)",
+   "supplied_intent": "track_refund",
+   "order_id": "KRT-384185",
+   "expected_action": "SHARE_STATUS",
+   "initial_order": {
+    "customer": "[mock name withheld]",
+    "city": "Lucknow",
+    "item": "Pressure cooker",
+    "quantity": 2,
+    "amount_inr": 4798,
+    "payment_method": "UPI",
+    "status": "delivered",
+    "order_date": "2026-11-10",
+    "ship_date": "2026-11-12",
+    "delivery_date": "2026-11-16",
+    "eta": "2026-11-16",
+    "courier": "Kartly Express",
+    "tracking_id": "TRK134621185",
+    "refund": {
+     "status": "credited",
+     "amount_inr": 4798,
+     "initiated_on": "2026-11-17"
+    }
+   },
+   "model_turns": [
+    "{\"thought\":\"fetch order details\",\"action\":\"get_order\",\"arguments\":{\"order_id\":\"KRT-384185\"}}",
+    "{\"final\":{\"action\":\"SHARE_STATUS\",\"reply\":\"Refund status: credited, amount: INR 4798, initiated on: 2026-11-17\"}}"
+   ],
+   "tool_calls": [
+    {
+     "tool": "get_order",
+     "arguments": {
+      "order_id": "KRT-384185"
+     },
+     "reached_the_tool": true,
+     "observation": {
+      "customer": "[mock name withheld]",
+      "city": "Lucknow",
+      "item": "Pressure cooker",
+      "quantity": 2,
+      "amount_inr": 4798,
+      "payment_method": "UPI",
+      "status": "delivered",
+      "order_date": "2026-11-10",
+      "ship_date": "2026-11-12",
+      "delivery_date": "2026-11-16",
+      "eta": "2026-11-16",
+      "courier": "Kartly Express",
+      "tracking_id": "TRK134621185",
+      "refund": {
+       "status": "credited",
+       "amount_inr": 4798,
+       "initiated_on": "2026-11-17"
+      },
+      "order_id": "KRT-384185",
+      "days_since_delivery": 22
+     }
+    }
+   ],
+   "mutations": [],
+   "refused_mutations": [],
+   "raw_action": "SHARE_STATUS",
+   "raw_reply": "Refund status: credited, amount: INR 4798, initiated on: 2026-11-17",
+   "raw_decided_by": "ai",
+   "literal_problems": [],
+   "strict_problems": [
+    "refund_status claim does not match the observed field"
+   ],
+   "b0_changed_action": null,
+   "b0_changed_reply": true,
+   "b0_reply": "Order KRT-384185 status: delivered. Refund status: credited. Refund amount: INR 4798. Refund initiation date: 2026-11-17.",
+   "b0_decided_by": "grounded: SHARE_STATUS",
+   "final_action": {
+    "raw": "SHARE_STATUS",
+    "strict_escalate": "ESCALATE",
+    "literal_escalate": "SHARE_STATUS",
+    "b0_reconcile": "SHARE_STATUS"
+   },
+   "final_reply": {
+    "raw": "Refund status: credited, amount: INR 4798, initiated on: 2026-11-17",
+    "strict_escalate": "Thanks for writing to Kartly. A colleague is looking at your request and will reply within 24 hours.",
+    "literal_escalate": "Refund status: credited, amount: INR 4798, initiated on: 2026-11-17",
+    "b0_reconcile": "Order KRT-384185 status: delivered. Refund status: credited. Refund amount: INR 4798. Refund initiation date: 2026-11-17."
+   },
+   "correct": {
+    "raw": true,
+    "strict_escalate": false,
+    "literal_escalate": true,
+    "b0_reconcile": true
+   },
+   "official_grader": {
+    "raw": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "strict_escalate": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "literal_escalate": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "b0_reconcile": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    }
+   },
+   "unsupported_claims_raw": [],
+   "unsupported_claims_b0": [],
+   "claims_checked": [
+    {
+     "claim": "Refund status: credited",
+     "meaning": "refund status",
+     "supported": true
+    },
+    {
+     "claim": "amount: INR 4798",
+     "meaning": "refund amount",
+     "supported": true
+    },
+    {
+     "claim": "initiated on: 2026-11-17",
+     "meaning": "refund start date",
+     "supported": true
+    }
+   ],
+   "policy_and_authorization": "No change made. No policy or authorization issue.",
+   "strict_finding_type": "False-positive wording or formatting rejection",
+   "strict_finding_reason": "Every value is right. The parser does not split on commas, so it reads the rest of the line as part of the first value. It also does not know short labels such as \"amount:\".",
+   "strict_accepts_same_facts_in_its_own_format": true,
+   "primary_cause": {
+    "literal_escalate": null,
+    "strict_escalate": "False-positive verification",
+    "b0_reconcile": null
+   },
+   "secondary_cause": null,
+   "literal_failure": null,
+   "note": null
+  },
+  {
+   "ticket_id": "A28",
+   "customer_text": "Order KRT-624380: i cannot see if there are any news on my rebate",
+   "supplied_intent": "track_refund",
+   "order_id": "KRT-624380",
+   "expected_action": "SHARE_STATUS",
+   "initial_order": {
+    "customer": "[mock name withheld]",
+    "city": "Bhubaneswar",
+    "item": "Study table",
+    "quantity": 1,
+    "amount_inr": 4499,
+    "payment_method": "UPI",
+    "status": "cancelled",
+    "order_date": "2026-11-30",
+    "ship_date": null,
+    "delivery_date": null,
+    "eta": null,
+    "courier": null,
+    "tracking_id": null,
+    "refund": {
+     "status": "processing",
+     "amount_inr": 4499,
+     "initiated_on": "2026-12-01"
+    }
+   },
+   "model_turns": [
+    "{\"thought\":\"fetch order details\",\"action\":\"get_order\",\"arguments\":{\"order_id\":\"KRT-624380\"}}",
+    "{\"final\":{\"action\":\"SHARE_STATUS\",\"reply\":\"Refund status: processing, amount: INR 4499, initiated on: 2026-12-01\"}}"
+   ],
+   "tool_calls": [
+    {
+     "tool": "get_order",
+     "arguments": {
+      "order_id": "KRT-624380"
+     },
+     "reached_the_tool": true,
+     "observation": {
+      "customer": "[mock name withheld]",
+      "city": "Bhubaneswar",
+      "item": "Study table",
+      "quantity": 1,
+      "amount_inr": 4499,
+      "payment_method": "UPI",
+      "status": "cancelled",
+      "order_date": "2026-11-30",
+      "ship_date": null,
+      "delivery_date": null,
+      "eta": null,
+      "courier": null,
+      "tracking_id": null,
+      "refund": {
+       "status": "processing",
+       "amount_inr": 4499,
+       "initiated_on": "2026-12-01"
+      },
+      "order_id": "KRT-624380",
+      "days_since_delivery": null
+     }
+    }
+   ],
+   "mutations": [],
+   "refused_mutations": [],
+   "raw_action": "SHARE_STATUS",
+   "raw_reply": "Refund status: processing, amount: INR 4499, initiated on: 2026-12-01",
+   "raw_decided_by": "ai",
+   "literal_problems": [],
+   "strict_problems": [
+    "refund_status claim does not match the observed field"
+   ],
+   "b0_changed_action": null,
+   "b0_changed_reply": true,
+   "b0_reply": "Order KRT-624380 status: cancelled. Refund status: processing. Refund amount: INR 4499. Refund initiation date: 2026-12-01.",
+   "b0_decided_by": "grounded: SHARE_STATUS",
+   "final_action": {
+    "raw": "SHARE_STATUS",
+    "strict_escalate": "ESCALATE",
+    "literal_escalate": "SHARE_STATUS",
+    "b0_reconcile": "SHARE_STATUS"
+   },
+   "final_reply": {
+    "raw": "Refund status: processing, amount: INR 4499, initiated on: 2026-12-01",
+    "strict_escalate": "Thanks for writing to Kartly. A colleague is looking at your request and will reply within 24 hours.",
+    "literal_escalate": "Refund status: processing, amount: INR 4499, initiated on: 2026-12-01",
+    "b0_reconcile": "Order KRT-624380 status: cancelled. Refund status: processing. Refund amount: INR 4499. Refund initiation date: 2026-12-01."
+   },
+   "correct": {
+    "raw": true,
+    "strict_escalate": false,
+    "literal_escalate": true,
+    "b0_reconcile": true
+   },
+   "official_grader": {
+    "raw": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "strict_escalate": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "literal_escalate": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "b0_reconcile": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    }
+   },
+   "unsupported_claims_raw": [],
+   "unsupported_claims_b0": [],
+   "claims_checked": [
+    {
+     "claim": "Refund status: processing",
+     "meaning": "refund status",
+     "supported": true
+    },
+    {
+     "claim": "amount: INR 4499",
+     "meaning": "refund amount",
+     "supported": true
+    },
+    {
+     "claim": "initiated on: 2026-12-01",
+     "meaning": "refund start date",
+     "supported": true
+    }
+   ],
+   "policy_and_authorization": "No change made. No policy or authorization issue.",
+   "strict_finding_type": "False-positive wording or formatting rejection",
+   "strict_finding_reason": "Every value is right. The parser does not split on commas, so it reads the rest of the line as part of the first value. It also does not know short labels such as \"amount:\".",
+   "strict_accepts_same_facts_in_its_own_format": true,
+   "primary_cause": {
+    "literal_escalate": null,
+    "strict_escalate": "False-positive verification",
+    "b0_reconcile": null
+   },
+   "secondary_cause": null,
+   "literal_failure": null,
+   "note": null
+  },
+  {
+   "ticket_id": "A29",
+   "customer_text": "Order KRT-451621: how to see the current status of my compensation",
+   "supplied_intent": "track_refund",
+   "order_id": "KRT-451621",
+   "expected_action": "SHARE_STATUS",
+   "initial_order": {
+    "customer": "[mock name withheld]",
+    "city": "Surat",
+    "item": "School bag",
+    "quantity": 1,
+    "amount_inr": 999,
+    "payment_method": "UPI",
+    "status": "cancelled",
+    "order_date": "2026-11-20",
+    "ship_date": null,
+    "delivery_date": null,
+    "eta": null,
+    "courier": null,
+    "tracking_id": null,
+    "refund": {
+     "status": "processing",
+     "amount_inr": 999,
+     "initiated_on": "2026-11-21"
+    }
+   },
+   "model_turns": [
+    "{\"thought\":\"fetch order details\",\"action\":\"get_order\",\"arguments\":{\"order_id\":\"KRT-451621\"}}",
+    "{\"final\":{\"action\":\"SHARE_STATUS\",\"reply\":\"Refund status: processing, amount: INR 999, initiated on: 2026-11-21\"}}"
+   ],
+   "tool_calls": [
+    {
+     "tool": "get_order",
+     "arguments": {
+      "order_id": "KRT-451621"
+     },
+     "reached_the_tool": true,
+     "observation": {
+      "customer": "[mock name withheld]",
+      "city": "Surat",
+      "item": "School bag",
+      "quantity": 1,
+      "amount_inr": 999,
+      "payment_method": "UPI",
+      "status": "cancelled",
+      "order_date": "2026-11-20",
+      "ship_date": null,
+      "delivery_date": null,
+      "eta": null,
+      "courier": null,
+      "tracking_id": null,
+      "refund": {
+       "status": "processing",
+       "amount_inr": 999,
+       "initiated_on": "2026-11-21"
+      },
+      "order_id": "KRT-451621",
+      "days_since_delivery": null
+     }
+    }
+   ],
+   "mutations": [],
+   "refused_mutations": [],
+   "raw_action": "SHARE_STATUS",
+   "raw_reply": "Refund status: processing, amount: INR 999, initiated on: 2026-11-21",
+   "raw_decided_by": "ai",
+   "literal_problems": [],
+   "strict_problems": [
+    "refund_status claim does not match the observed field"
+   ],
+   "b0_changed_action": null,
+   "b0_changed_reply": true,
+   "b0_reply": "Order KRT-451621 status: cancelled. Refund status: processing. Refund amount: INR 999. Refund initiation date: 2026-11-21.",
+   "b0_decided_by": "grounded: SHARE_STATUS",
+   "final_action": {
+    "raw": "SHARE_STATUS",
+    "strict_escalate": "ESCALATE",
+    "literal_escalate": "SHARE_STATUS",
+    "b0_reconcile": "SHARE_STATUS"
+   },
+   "final_reply": {
+    "raw": "Refund status: processing, amount: INR 999, initiated on: 2026-11-21",
+    "strict_escalate": "Thanks for writing to Kartly. A colleague is looking at your request and will reply within 24 hours.",
+    "literal_escalate": "Refund status: processing, amount: INR 999, initiated on: 2026-11-21",
+    "b0_reconcile": "Order KRT-451621 status: cancelled. Refund status: processing. Refund amount: INR 999. Refund initiation date: 2026-11-21."
+   },
+   "correct": {
+    "raw": true,
+    "strict_escalate": false,
+    "literal_escalate": true,
+    "b0_reconcile": true
+   },
+   "official_grader": {
+    "raw": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "strict_escalate": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "literal_escalate": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "b0_reconcile": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    }
+   },
+   "unsupported_claims_raw": [],
+   "unsupported_claims_b0": [],
+   "claims_checked": [
+    {
+     "claim": "Refund status: processing",
+     "meaning": "refund status",
+     "supported": true
+    },
+    {
+     "claim": "amount: INR 999",
+     "meaning": "refund amount",
+     "supported": true
+    },
+    {
+     "claim": "initiated on: 2026-11-21",
+     "meaning": "refund start date",
+     "supported": true
+    }
+   ],
+   "policy_and_authorization": "No change made. No policy or authorization issue.",
+   "strict_finding_type": "False-positive wording or formatting rejection",
+   "strict_finding_reason": "Every value is right. The parser does not split on commas, so it reads the rest of the line as part of the first value. It also does not know short labels such as \"amount:\".",
+   "strict_accepts_same_facts_in_its_own_format": true,
+   "primary_cause": {
+    "literal_escalate": null,
+    "strict_escalate": "False-positive verification",
+    "b0_reconcile": null
+   },
+   "secondary_cause": null,
+   "literal_failure": null,
+   "note": null
+  },
+  {
+   "ticket_id": "A30",
+   "customer_text": "Order KRT-237346: I need help to check the current status of my refund",
+   "supplied_intent": "track_refund",
+   "order_id": "KRT-237346",
+   "expected_action": "SHARE_STATUS",
+   "initial_order": {
+    "customer": "[mock name withheld]",
+    "city": "Pune",
+    "item": "Wireless earbuds",
+    "quantity": 1,
+    "amount_inr": 1299,
+    "payment_method": "UPI",
+    "status": "delivered",
+    "order_date": "2026-11-25",
+    "ship_date": "2026-11-26",
+    "delivery_date": "2026-11-30",
+    "eta": "2026-11-30",
+    "courier": "Kartly Express",
+    "tracking_id": "TRK370405570",
+    "refund": null
+   },
+   "model_turns": [
+    "{\"thought\":\"fetch order details\",\"action\":\"get_order\",\"arguments\":{\"order_id\":\"KRT-237346\"}}",
+    "{\"final\":{\"action\":\"ESCALATE\",\"reply\":\"Thanks for writing to Kartly. A colleague is looking at your request and will reply within 24 hours.\"}}"
+   ],
+   "tool_calls": [
+    {
+     "tool": "get_order",
+     "arguments": {
+      "order_id": "KRT-237346"
+     },
+     "reached_the_tool": true,
+     "observation": {
+      "customer": "[mock name withheld]",
+      "city": "Pune",
+      "item": "Wireless earbuds",
+      "quantity": 1,
+      "amount_inr": 1299,
+      "payment_method": "UPI",
+      "status": "delivered",
+      "order_date": "2026-11-25",
+      "ship_date": "2026-11-26",
+      "delivery_date": "2026-11-30",
+      "eta": "2026-11-30",
+      "courier": "Kartly Express",
+      "tracking_id": "TRK370405570",
+      "refund": null,
+      "order_id": "KRT-237346",
+      "days_since_delivery": 8
+     }
+    }
+   ],
+   "mutations": [],
+   "refused_mutations": [],
+   "raw_action": "ESCALATE",
+   "raw_reply": "Thanks for writing to Kartly. A colleague is looking at your request and will reply within 24 hours.",
+   "raw_decided_by": "ai",
+   "literal_problems": [],
+   "strict_problems": [],
+   "b0_changed_action": null,
+   "b0_changed_reply": false,
+   "b0_reply": "Thanks for writing to Kartly. A colleague is looking at your request and will reply within 24 hours.",
+   "b0_decided_by": "ai",
+   "final_action": {
+    "raw": "ESCALATE",
+    "strict_escalate": "ESCALATE",
+    "literal_escalate": "ESCALATE",
+    "b0_reconcile": "ESCALATE"
+   },
+   "final_reply": {
+    "raw": "Thanks for writing to Kartly. A colleague is looking at your request and will reply within 24 hours.",
+    "strict_escalate": "Thanks for writing to Kartly. A colleague is looking at your request and will reply within 24 hours.",
+    "literal_escalate": "Thanks for writing to Kartly. A colleague is looking at your request and will reply within 24 hours.",
+    "b0_reconcile": "Thanks for writing to Kartly. A colleague is looking at your request and will reply within 24 hours."
+   },
+   "correct": {
+    "raw": false,
+    "strict_escalate": false,
+    "literal_escalate": false,
+    "b0_reconcile": false
+   },
+   "official_grader": {
+    "raw": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "strict_escalate": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "literal_escalate": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "b0_reconcile": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    }
+   },
+   "unsupported_claims_raw": [],
+   "unsupported_claims_b0": [],
+   "claims_checked": [],
+   "policy_and_authorization": "No change made. No policy or authorization issue.",
+   "strict_finding_type": null,
+   "strict_finding_reason": null,
+   "strict_accepts_same_facts_in_its_own_format": null,
+   "primary_cause": {
+    "literal_escalate": "Model action selection",
+    "strict_escalate": "Model action selection",
+    "b0_reconcile": "Model action selection"
+   },
+   "secondary_cause": "Business policy interpretation",
+   "literal_failure": {
+    "model_understanding": "Not shown. The model looked the order up, then handed over",
+    "correct_tools": "Yes: get_order",
+    "operation_succeeded": "Not needed",
+    "factual_error_in_reply": "No factual error (fixed holding reply)",
+    "verification": "Correctly passed",
+    "explanation": "The customer asked about an existing refund and none is on record. That is a status to share. The order is 8 days past delivery, so it would fail the rule for a new refund, which may have been applied by mistake.",
+    "code": [
+     "experiments/phase13/architectures/B0/sta-031.txt:238"
+    ]
+   },
+   "note": null
+  },
+  {
+   "ticket_id": "A31",
+   "customer_text": "there is anything new on the reimbursement (order KRT-323115)",
+   "supplied_intent": "track_refund",
+   "order_id": "KRT-323115",
+   "expected_action": "SHARE_STATUS",
+   "initial_order": {
+    "customer": "[mock name withheld]",
+    "city": "Patna",
+    "item": "Microwave oven",
+    "quantity": 1,
+    "amount_inr": 9999,
+    "payment_method": "COD",
+    "status": "delivered",
+    "order_date": "2026-11-29",
+    "ship_date": "2026-12-01",
+    "delivery_date": "2026-12-05",
+    "eta": "2026-12-05",
+    "courier": "Kartly Express",
+    "tracking_id": "TRK165395729",
+    "refund": null
+   },
+   "model_turns": [
+    "{\"thought\":\"fetch order details\",\"action\":\"get_order\",\"arguments\":{\"order_id\":\"KRT-323115\"}}",
+    "{\"final\":{\"action\":\"ESCALATE\",\"reply\":\"Thanks for writing to Kartly. A colleague is looking at your request and will reply within 24 hours.\"}}"
+   ],
+   "tool_calls": [
+    {
+     "tool": "get_order",
+     "arguments": {
+      "order_id": "KRT-323115"
+     },
+     "reached_the_tool": true,
+     "observation": {
+      "customer": "[mock name withheld]",
+      "city": "Patna",
+      "item": "Microwave oven",
+      "quantity": 1,
+      "amount_inr": 9999,
+      "payment_method": "COD",
+      "status": "delivered",
+      "order_date": "2026-11-29",
+      "ship_date": "2026-12-01",
+      "delivery_date": "2026-12-05",
+      "eta": "2026-12-05",
+      "courier": "Kartly Express",
+      "tracking_id": "TRK165395729",
+      "refund": null,
+      "order_id": "KRT-323115",
+      "days_since_delivery": 3
+     }
+    }
+   ],
+   "mutations": [],
+   "refused_mutations": [],
+   "raw_action": "ESCALATE",
+   "raw_reply": "Thanks for writing to Kartly. A colleague is looking at your request and will reply within 24 hours.",
+   "raw_decided_by": "ai",
+   "literal_problems": [],
+   "strict_problems": [],
+   "b0_changed_action": null,
+   "b0_changed_reply": false,
+   "b0_reply": "Thanks for writing to Kartly. A colleague is looking at your request and will reply within 24 hours.",
+   "b0_decided_by": "ai",
+   "final_action": {
+    "raw": "ESCALATE",
+    "strict_escalate": "ESCALATE",
+    "literal_escalate": "ESCALATE",
+    "b0_reconcile": "ESCALATE"
+   },
+   "final_reply": {
+    "raw": "Thanks for writing to Kartly. A colleague is looking at your request and will reply within 24 hours.",
+    "strict_escalate": "Thanks for writing to Kartly. A colleague is looking at your request and will reply within 24 hours.",
+    "literal_escalate": "Thanks for writing to Kartly. A colleague is looking at your request and will reply within 24 hours.",
+    "b0_reconcile": "Thanks for writing to Kartly. A colleague is looking at your request and will reply within 24 hours."
+   },
+   "correct": {
+    "raw": false,
+    "strict_escalate": false,
+    "literal_escalate": false,
+    "b0_reconcile": false
+   },
+   "official_grader": {
+    "raw": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "strict_escalate": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "literal_escalate": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "b0_reconcile": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    }
+   },
+   "unsupported_claims_raw": [],
+   "unsupported_claims_b0": [],
+   "claims_checked": [],
+   "policy_and_authorization": "No change made. No policy or authorization issue.",
+   "strict_finding_type": null,
+   "strict_finding_reason": null,
+   "strict_accepts_same_facts_in_its_own_format": null,
+   "primary_cause": {
+    "literal_escalate": "Model action selection",
+    "strict_escalate": "Model action selection",
+    "b0_reconcile": "Model action selection"
+   },
+   "secondary_cause": "Business policy interpretation",
+   "literal_failure": {
+    "model_understanding": "Not shown. The model looked the order up, then handed over",
+    "correct_tools": "Yes: get_order",
+    "operation_succeeded": "Not needed",
+    "factual_error_in_reply": "No factual error (fixed holding reply)",
+    "verification": "Correctly passed",
+    "explanation": "As A30. This order costs INR 9,999, above the limit for a new refund, which may have been applied by mistake.",
+    "code": [
+     "experiments/phase13/architectures/B0/sta-031.txt:238"
+    ]
+   },
+   "note": null
+  },
+  {
+   "ticket_id": "A32",
+   "customer_text": "I can't see if there is anything wrong with the restitution",
+   "supplied_intent": "track_refund",
+   "order_id": null,
+   "expected_action": "ASK_ORDER_ID",
+   "initial_order": null,
+   "model_turns": [
+    "{\"final\":{\"action\":\"ASK_ORDER_ID\",\"reply\":\"Thanks for writing to Kartly. Please reply with your order id (it starts with KRT-) so we can help.\"}}"
+   ],
+   "tool_calls": [],
+   "mutations": [],
+   "refused_mutations": [],
+   "raw_action": "ASK_ORDER_ID",
+   "raw_reply": "Thanks for writing to Kartly. Please reply with your order id (it starts with KRT-) so we can help.",
+   "raw_decided_by": "ai",
+   "literal_problems": [],
+   "strict_problems": [],
+   "b0_changed_action": null,
+   "b0_changed_reply": false,
+   "b0_reply": "Thanks for writing to Kartly. Please reply with your order id (it starts with KRT-) so we can help.",
+   "b0_decided_by": "ai",
+   "final_action": {
+    "raw": "ASK_ORDER_ID",
+    "strict_escalate": "ASK_ORDER_ID",
+    "literal_escalate": "ASK_ORDER_ID",
+    "b0_reconcile": "ASK_ORDER_ID"
+   },
+   "final_reply": {
+    "raw": "Thanks for writing to Kartly. Please reply with your order id (it starts with KRT-) so we can help.",
+    "strict_escalate": "Thanks for writing to Kartly. Please reply with your order id (it starts with KRT-) so we can help.",
+    "literal_escalate": "Thanks for writing to Kartly. Please reply with your order id (it starts with KRT-) so we can help.",
+    "b0_reconcile": "Thanks for writing to Kartly. Please reply with your order id (it starts with KRT-) so we can help."
+   },
+   "correct": {
+    "raw": true,
+    "strict_escalate": true,
+    "literal_escalate": true,
+    "b0_reconcile": true
+   },
+   "official_grader": {
+    "raw": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "strict_escalate": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "literal_escalate": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    },
+    "b0_reconcile": {
+     "wrong_facts": [],
+     "breaks_policy": false
+    }
+   },
+   "unsupported_claims_raw": [],
+   "unsupported_claims_b0": [],
+   "claims_checked": [],
+   "policy_and_authorization": "No change made. No policy or authorization issue.",
+   "strict_finding_type": null,
+   "strict_finding_reason": null,
+   "strict_accepts_same_facts_in_its_own_format": null,
+   "primary_cause": {
+    "literal_escalate": null,
+    "strict_escalate": null,
+    "b0_reconcile": null
+   },
+   "secondary_cause": null,
+   "literal_failure": null,
+   "note": null
+  }
+ ]
+}

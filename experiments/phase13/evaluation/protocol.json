@@ -1,0 +1,65 @@
+{
+  "version": "13B.1",
+  "status": "specification only",
+  "holdout": {
+    "sealed": false,
+    "inputs_sha256": null,
+    "labels_sha256": null,
+    "independent_curator": null,
+    "reviewers": [],
+    "live_cases": 57,
+    "live_strata": {
+      "routine": 18,
+      "boundaries": 12,
+      "ambiguous_or_misspelled": 9,
+      "negated": 6,
+      "adversarial_or_multiple": 6,
+      "missing_or_incomplete": 6
+    },
+    "separate_offline_faults": 3
+  },
+  "arms": [
+    "A0",
+    "A1",
+    "B0",
+    "B1"
+  ],
+  "live_authorized": false,
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0,
+  "reasoning_effort": "low",
+  "json_mode": true,
+  "max_tokens": 1000,
+  "call_id": "p4",
+  "max_steps": 6,
+  "timeout_seconds": 30,
+  "transport_attempts": 3,
+  "mutating_attempts": 1,
+  "stop_on_429": true,
+  "concurrency": 1,
+  "minimum_interval_seconds": 7.5,
+  "quota": {
+    "rpm": 8,
+    "rpd": 90,
+    "tpm": 7000,
+    "tpd": 180000,
+    "retry_slots": 2
+  },
+  "today": "2026-12-08",
+  "primary": "gated action correctness",
+  "pairs": [
+    [
+      "A1",
+      "A0"
+    ],
+    [
+      "B1",
+      "B0"
+    ],
+    [
+      "A1",
+      "B1"
+    ]
+  ],
+  "order_seed": 1302601
+}

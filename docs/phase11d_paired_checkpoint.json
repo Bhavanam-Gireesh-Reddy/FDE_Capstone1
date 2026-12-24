@@ -1,0 +1,3846 @@
+{
+  "protected": {
+    "TicketSense_Final.ipynb": "110320390e65ce93529a916c8b9b318769173e1342c0884cb23a399b676c194e",
+    "ReferenceNotebookForTicketsense.ipynb": "e92ac4f003945988f71ff5487b3f13b27b9b107413112c834803cc3306ae5ee8",
+    "phase10a_small_checkpoint.json": "dc14e944d4dbeb4ddd8ac0ebf79d1fb5d803eb995f8a9943c11a084dddfee112",
+    "phase10b_large_checkpoint.json": "5b85cdc1c7fd2fd92d5c9cd913fe1e522a1c5ff847cb023a5fcd4b120a41d2f1",
+    "phase11_api_checkpoint.json": "6a14eac5e3ede1396851926a18078d8ee42ea366b5180f73f872171b2ed600c4",
+    "phase11d_dev_checkpoint.json": "802f8f146829fa21653afadefbcd8f9c40932b9a62cd5cb384d4c01f8d02afff",
+    "phase11d_hybrid_results.json": "6cc8015bc24357b08f799bd1fe4d111f279bc8e1cf52e6bc7a45972796255f5f",
+    "phase3_dev_progress.json": "be7b28b1534023f1eb51be8c14f3bc9da509279f9ce711447f257c01e6f90cd7",
+    "phase11d_independent_checkpoint.json": "4791707865c0b844b820a6c3da4c4501b849d9d0705321c9ab8972d48126688e",
+    "phase11d_grouped_svm_manifest.json": "2169d28dd776d8a7633036ecc2c56dc76b66b6ceacd29445170ad53e4086489d",
+    "phase11d_grouped_independent_checkpoint.json": "f3f0885fbf497d6efd129760c8e5d9ed8fbadf9c30a6b122e26daa179128b403",
+    "phase11d_grouped_svm.npz": "1980efbd4552cfd8480f43e2c34e32a355cc698d7a359da5a703307f36f34ff9",
+    "phase11d_grouped_remediation_checkpoint.json": "ef14e8e3e0eb56e1cc8a05058918dc4682bd4147b93ea60dada1f4f8384b5d19"
+  },
+  "holdout_sha256": "7c45dd26ff154d3733ea79907191b5d9f7b680da45cded3f522b504aea9750c0",
+  "ordered_keys_sha256": "79c6953510877ec06d0091f4ca5644627ce9fded09c048a7902ccaba7cab26cf",
+  "prompt": "v1-zero",
+  "model": "openai/gpt-oss-20b",
+  "predictions": [
+    {
+      "ticket_id": "REV-001",
+      "cache_digest": "49e968b1e9d799d0d526b8dfb8fab0a821adbfa0f8f4ab758545cd09e57a9c85",
+      "elapsed_ms": 863.3064999885391,
+      "events": [
+        {
+          "id": "bd83b4ee7f57422abf90a7470260023f",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797781746.6041257,
+          "reserved_tokens": 2615,
+          "status": "success",
+          "finished": 1797781747.4499266,
+          "prompt_tokens": 426,
+          "completion_tokens": 39,
+          "usage_known": true,
+          "settled_daily_tokens": 465,
+          "released_daily_tokens": 2150
+        }
+      ],
+      "cached": false,
+      "intent": "get_refund",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": false,
+      "decided_by": "ai",
+      "prompt_tokens": 426,
+      "completion_tokens": 39,
+      "latency_ms": 855.7
+    },
+    {
+      "ticket_id": "REV-002",
+      "cache_digest": "6b82f0cddc49ac82d6850cd576d127c7a2406a5fc4c722844b09a4e3f240c03d",
+      "elapsed_ms": 7237.632200005464,
+      "events": [
+        {
+          "id": "a8e8fd313317447e907a8b05a1de06fc",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797781754.109503,
+          "reserved_tokens": 2605,
+          "status": "success",
+          "finished": 1797781754.7250092,
+          "prompt_tokens": 427,
+          "completion_tokens": 88,
+          "usage_known": true,
+          "settled_daily_tokens": 515,
+          "released_daily_tokens": 2090
+        }
+      ],
+      "cached": false,
+      "intent": "get_refund",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": false,
+      "decided_by": "ai",
+      "prompt_tokens": 427,
+      "completion_tokens": 88,
+      "latency_ms": 7232.9
+    },
+    {
+      "ticket_id": "REV-003",
+      "cache_digest": "01eb2ad835025796d32bd2485960cf7244c79f817e95d2a93848c7386613a586",
+      "elapsed_ms": 52802.99450000166,
+      "events": [
+        {
+          "id": "a2b6db5b5c674a818b3cfdfb1f990fd7",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797781806.7076507,
+          "reserved_tokens": 2616,
+          "status": "success",
+          "finished": 1797781807.5466733,
+          "prompt_tokens": 429,
+          "completion_tokens": 58,
+          "usage_known": true,
+          "settled_daily_tokens": 487,
+          "released_daily_tokens": 2129
+        }
+      ],
+      "cached": false,
+      "intent": "place_order",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": false,
+      "decided_by": "ai",
+      "prompt_tokens": 429,
+      "completion_tokens": 58,
+      "latency_ms": 52797.4
+    },
+    {
+      "ticket_id": "REV-004",
+      "cache_digest": "20eaa757926762be471f9e40453bf4bc8c469092de9773d67564cdf6efabf588",
+      "elapsed_ms": 7254.408799984958,
+      "events": [
+        {
+          "id": "7cb2731583d34d52ac64398a61f6fa06",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797781814.214261,
+          "reserved_tokens": 2626,
+          "status": "success",
+          "finished": 1797781814.820118,
+          "prompt_tokens": 427,
+          "completion_tokens": 51,
+          "usage_known": true,
+          "settled_daily_tokens": 478,
+          "released_daily_tokens": 2148
+        }
+      ],
+      "cached": false,
+      "intent": "change_shipping_address",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": false,
+      "decided_by": "ai",
+      "prompt_tokens": 427,
+      "completion_tokens": 51,
+      "latency_ms": 7249.5
+    },
+    {
+      "ticket_id": "REV-005",
+      "cache_digest": "a98fede560c0104c333a0ebfb607af2e513eda48388a6ed01c37192bdb77851f",
+      "elapsed_ms": 52899.179000000004,
+      "events": [
+        {
+          "id": "0e1e53ee06ce41d9a1a1eb0108723291",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797781866.8134606,
+          "reserved_tokens": 2621,
+          "status": "success",
+          "finished": 1797781867.7287226,
+          "prompt_tokens": 432,
+          "completion_tokens": 49,
+          "usage_known": true,
+          "settled_daily_tokens": 481,
+          "released_daily_tokens": 2140
+        }
+      ],
+      "cached": false,
+      "intent": "OTHER",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": true,
+      "decided_by": "ai",
+      "prompt_tokens": 432,
+      "completion_tokens": 49,
+      "latency_ms": 52888.4
+    },
+    {
+      "ticket_id": "REV-006",
+      "cache_digest": "a94d88ca8d8b567d5ab250c22c032de90e9f968e19dec556c59e03ddc1d57e52",
+      "elapsed_ms": 7149.703400005819,
+      "events": [
+        {
+          "id": "ccd7dae860cb447bae0fc2cfdf418c27",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797781874.3204355,
+          "reserved_tokens": 2604,
+          "status": "success",
+          "finished": 1797781874.9229076,
+          "prompt_tokens": 427,
+          "completion_tokens": 50,
+          "usage_known": true,
+          "settled_daily_tokens": 477,
+          "released_daily_tokens": 2127
+        }
+      ],
+      "cached": false,
+      "intent": "place_order",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": false,
+      "decided_by": "ai",
+      "prompt_tokens": 427,
+      "completion_tokens": 50,
+      "latency_ms": 7143.6
+    },
+    {
+      "ticket_id": "REV-007",
+      "cache_digest": "560f1b29acb247ee3543c7b85e397fa1094e74bd55c3b2973ca8e4371340fd59",
+      "elapsed_ms": 52597.51199997845,
+      "events": [
+        {
+          "id": "d0e09e3fe22d44919d4e272e02d7c045",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797781926.922528,
+          "reserved_tokens": 2630,
+          "status": "success",
+          "finished": 1797781927.5376778,
+          "prompt_tokens": 429,
+          "completion_tokens": 52,
+          "usage_known": true,
+          "settled_daily_tokens": 481,
+          "released_daily_tokens": 2149
+        }
+      ],
+      "cached": false,
+      "intent": "OTHER",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": true,
+      "decided_by": "ai",
+      "prompt_tokens": 429,
+      "completion_tokens": 52,
+      "latency_ms": 52591.0
+    },
+    {
+      "ticket_id": "REV-008",
+      "cache_digest": "f8200313a8aa6d3e4bff8c70fd532b56db0338941eadffc267ad4aade5d6b107",
+      "elapsed_ms": 8208.838999998989,
+      "events": [
+        {
+          "id": "b60df39ef38a420685371d24dd9b13d3",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797781934.4282057,
+          "reserved_tokens": 2616,
+          "status": "success",
+          "finished": 1797781935.7693143,
+          "prompt_tokens": 427,
+          "completion_tokens": 40,
+          "usage_known": true,
+          "settled_daily_tokens": 467,
+          "released_daily_tokens": 2149
+        }
+      ],
+      "cached": false,
+      "intent": "track_order",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": false,
+      "decided_by": "ai",
+      "prompt_tokens": 427,
+      "completion_tokens": 40,
+      "latency_ms": 8203.9
+    },
+    {
+      "ticket_id": "REV-009",
+      "cache_digest": "bdc137057a618748c49df994ef340d90f5d78b13434a3b676caa4d7abac58162",
+      "elapsed_ms": 52300.20669999067,
+      "events": [
+        {
+          "id": "ecd2877b83514c70a583308eb4e08eaa",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797781987.0253084,
+          "reserved_tokens": 2616,
+          "status": "success",
+          "finished": 1797781988.0914419,
+          "prompt_tokens": 427,
+          "completion_tokens": 48,
+          "usage_known": true,
+          "settled_daily_tokens": 475,
+          "released_daily_tokens": 2141
+        }
+      ],
+      "cached": false,
+      "intent": "change_shipping_address",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": false,
+      "decided_by": "ai",
+      "prompt_tokens": 427,
+      "completion_tokens": 48,
+      "latency_ms": 52293.6
+    },
+    {
+      "ticket_id": "REV-010",
+      "cache_digest": "701a440eeace04d1dd7528c859e87768c1054c974b24b0aba5c25a0669bf4771",
+      "elapsed_ms": 6693.706499994732,
+      "events": [
+        {
+          "id": "e1a6e9ebbd2946869c1d3fad039a5dae",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797781994.5315516,
+          "reserved_tokens": 2605,
+          "status": "success",
+          "finished": 1797781994.8108377,
+          "prompt_tokens": 425,
+          "completion_tokens": 75,
+          "usage_known": true,
+          "settled_daily_tokens": 500,
+          "released_daily_tokens": 2105
+        }
+      ],
+      "cached": false,
+      "intent": "OTHER",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": true,
+      "decided_by": "ai",
+      "prompt_tokens": 425,
+      "completion_tokens": 75,
+      "latency_ms": 6688.7
+    },
+    {
+      "ticket_id": "REV-011",
+      "cache_digest": "04db53385038d43428601fd1846596c3c00717011b09c66523d7ee30e82a7f55",
+      "elapsed_ms": 54012.37920002313,
+      "events": [
+        {
+          "id": "04a77e4f2adc4909a64eea666be97048",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797782047.1294029,
+          "reserved_tokens": 2616,
+          "status": "success",
+          "finished": 1797782048.8455415,
+          "prompt_tokens": 429,
+          "completion_tokens": 43,
+          "usage_known": true,
+          "settled_daily_tokens": 472,
+          "released_daily_tokens": 2144
+        }
+      ],
+      "cached": false,
+      "intent": "get_refund",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": false,
+      "decided_by": "ai",
+      "prompt_tokens": 429,
+      "completion_tokens": 43,
+      "latency_ms": 54005.4
+    },
+    {
+      "ticket_id": "REV-012",
+      "cache_digest": "b4735afd342baf6187aee3f07e0c67b6a52cf39e0f18f70d5bdd082f81477cce",
+      "elapsed_ms": 6666.390600003069,
+      "events": [
+        {
+          "id": "c1303c85338e4d6f9d7d572cfa377e93",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797782054.6348476,
+          "reserved_tokens": 2621,
+          "status": "success",
+          "finished": 1797782055.537958,
+          "prompt_tokens": 430,
+          "completion_tokens": 51,
+          "usage_known": true,
+          "settled_daily_tokens": 481,
+          "released_daily_tokens": 2140
+        }
+      ],
+      "cached": false,
+      "intent": "OTHER",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": true,
+      "decided_by": "ai",
+      "prompt_tokens": 430,
+      "completion_tokens": 51,
+      "latency_ms": 6659.8
+    },
+    {
+      "ticket_id": "REV-013",
+      "cache_digest": "f043b153e1747cd039abd76146d0fad2243f6958c1ddf01bdb510eccb5ed68eb",
+      "elapsed_ms": 52547.29519999819,
+      "events": [
+        {
+          "id": "634a3a562eab42b6a4468bbb4f8fdc98",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797782107.2522101,
+          "reserved_tokens": 2616,
+          "status": "success",
+          "finished": 1797782108.09961,
+          "prompt_tokens": 427,
+          "completion_tokens": 60,
+          "usage_known": true,
+          "settled_daily_tokens": 487,
+          "released_daily_tokens": 2129
+        }
+      ],
+      "cached": false,
+      "intent": "check_cancellation_fee",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": false,
+      "decided_by": "ai",
+      "prompt_tokens": 427,
+      "completion_tokens": 60,
+      "latency_ms": 52540.0
+    },
+    {
+      "ticket_id": "REV-014",
+      "cache_digest": "5944c544a7ab6c47ff70837a3b87b52c3b1fc36d25c068b59e12c2584e984975",
+      "elapsed_ms": 7053.170300001511,
+      "events": [
+        {
+          "id": "00bbc8b67b934aa3a02f5d8ce606560c",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797782114.7613924,
+          "reserved_tokens": 2625,
+          "status": "success",
+          "finished": 1797782115.2153094,
+          "prompt_tokens": 428,
+          "completion_tokens": 44,
+          "usage_known": true,
+          "settled_daily_tokens": 472,
+          "released_daily_tokens": 2153
+        }
+      ],
+      "cached": false,
+      "intent": "check_refund_policy",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": false,
+      "decided_by": "ai",
+      "prompt_tokens": 428,
+      "completion_tokens": 44,
+      "latency_ms": 7042.2
+    },
+    {
+      "ticket_id": "REV-015",
+      "cache_digest": "aabac7f84a36a91840a541a6af8c24d1da092e8db38aa281f485847a627d2dd6",
+      "elapsed_ms": 52770.61430001049,
+      "events": [
+        {
+          "id": "ecaa3b0cec074e46a82a694dc3fd83bc",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797782167.3583763,
+          "reserved_tokens": 2609,
+          "status": "success",
+          "finished": 1797782168.0241735,
+          "prompt_tokens": 425,
+          "completion_tokens": 42,
+          "usage_known": true,
+          "settled_daily_tokens": 467,
+          "released_daily_tokens": 2142
+        }
+      ],
+      "cached": false,
+      "intent": "delivery_options",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": false,
+      "decided_by": "ai",
+      "prompt_tokens": 425,
+      "completion_tokens": 42,
+      "latency_ms": 52756.8
+    },
+    {
+      "ticket_id": "REV-016",
+      "cache_digest": "1e5b5b2e7226c79ab856726516aad8b9b3676d7a6816cc2eb342780b0a2d4caa",
+      "elapsed_ms": 7698.108800017508,
+      "events": [
+        {
+          "id": "78a18efa9eef4cd1b1412fb33b608a2a",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797782174.870877,
+          "reserved_tokens": 2620,
+          "status": "success",
+          "finished": 1797782175.7651794,
+          "prompt_tokens": 428,
+          "completion_tokens": 49,
+          "usage_known": true,
+          "settled_daily_tokens": 477,
+          "released_daily_tokens": 2143
+        }
+      ],
+      "cached": false,
+      "intent": "set_up_shipping_address",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": false,
+      "decided_by": "ai",
+      "prompt_tokens": 428,
+      "completion_tokens": 49,
+      "latency_ms": 7685.7
+    },
+    {
+      "ticket_id": "REV-017",
+      "cache_digest": "3b30d6b3f99accd5481702a123c984ba165fffadc0fd92be1d9412a7ddde1172",
+      "elapsed_ms": 52769.01750001707,
+      "events": [
+        {
+          "id": "f7548943012c45408ac1149e496cc7ea",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797782227.465492,
+          "reserved_tokens": 2628,
+          "status": "success",
+          "finished": 1797782228.5717957,
+          "prompt_tokens": 431,
+          "completion_tokens": 46,
+          "usage_known": true,
+          "settled_daily_tokens": 477,
+          "released_daily_tokens": 2151
+        }
+      ],
+      "cached": false,
+      "intent": "track_order",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": false,
+      "decided_by": "ai",
+      "prompt_tokens": 431,
+      "completion_tokens": 46,
+      "latency_ms": 52752.4
+    },
+    {
+      "ticket_id": "REV-018",
+      "cache_digest": "eddb3f03539939b1416f4a0dde24c36eebc25991982ec4f897d68571c7219807",
+      "elapsed_ms": 7932.2312000149395,
+      "events": [
+        {
+          "id": "e1efae81f7cb4aeb8844ee973787be50",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797782234.9857445,
+          "reserved_tokens": 2627,
+          "status": "success",
+          "finished": 1797782236.5518377,
+          "prompt_tokens": 431,
+          "completion_tokens": 49,
+          "usage_known": true,
+          "settled_daily_tokens": 480,
+          "released_daily_tokens": 2147
+        }
+      ],
+      "cached": false,
+      "intent": "set_up_shipping_address",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": false,
+      "decided_by": "ai",
+      "prompt_tokens": 431,
+      "completion_tokens": 49,
+      "latency_ms": 7917.9
+    },
+    {
+      "ticket_id": "REV-019",
+      "cache_digest": "42a35c7dd0b002f07563ebc7b9d29cff8222f697e197ad84fae5a0705f5fd8e6",
+      "elapsed_ms": 51449.772799998755,
+      "events": [
+        {
+          "id": "a6daf44c68044677b81bf84da828660e",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797782287.57279,
+          "reserved_tokens": 2623,
+          "status": "success",
+          "finished": 1797782288.034814,
+          "prompt_tokens": 429,
+          "completion_tokens": 58,
+          "usage_known": true,
+          "settled_daily_tokens": 487,
+          "released_daily_tokens": 2136
+        }
+      ],
+      "cached": false,
+      "intent": "OTHER",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": true,
+      "decided_by": "ai",
+      "prompt_tokens": 429,
+      "completion_tokens": 58,
+      "latency_ms": 51432.4
+    },
+    {
+      "ticket_id": "REV-020",
+      "cache_digest": "5007da9c8710cb26a2f8fe0d2d5637ae7aefc9a548c1ce4b590ef504ed044cc6",
+      "elapsed_ms": 7465.56040001451,
+      "events": [
+        {
+          "id": "d554d92578f84349a05ef9278e57e5ab",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797782295.0975897,
+          "reserved_tokens": 2617,
+          "status": "success",
+          "finished": 1797782295.557811,
+          "prompt_tokens": 431,
+          "completion_tokens": 62,
+          "usage_known": true,
+          "settled_daily_tokens": 493,
+          "released_daily_tokens": 2124
+        }
+      ],
+      "cached": false,
+      "intent": "OTHER",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": true,
+      "decided_by": "ai",
+      "prompt_tokens": 431,
+      "completion_tokens": 62,
+      "latency_ms": 7451.2
+    },
+    {
+      "ticket_id": "REV-021",
+      "cache_digest": "57286270a86ef7872deb4d3278f2fd7fcd4e0fc23aef7838402f97f808471334",
+      "elapsed_ms": 52482.415500009665,
+      "events": [
+        {
+          "id": "c9aef94074614fa9bb17729800fd371b",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797782347.6804698,
+          "reserved_tokens": 2615,
+          "status": "success",
+          "finished": 1797782348.0928817,
+          "prompt_tokens": 429,
+          "completion_tokens": 39,
+          "usage_known": true,
+          "settled_daily_tokens": 468,
+          "released_daily_tokens": 2147
+        }
+      ],
+      "cached": false,
+      "intent": "cancel_order",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": false,
+      "decided_by": "ai",
+      "prompt_tokens": 429,
+      "completion_tokens": 39,
+      "latency_ms": 52466.3
+    },
+    {
+      "ticket_id": "REV-022",
+      "cache_digest": "9454f62d4b99e13d77206bab7ce070f9a982dad2d63be90795d388d8bb8d42f7",
+      "elapsed_ms": 7310.548599984031,
+      "events": [
+        {
+          "id": "ab814dbb0cfa4b0c95f755a03fd626ed",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797782355.2053533,
+          "reserved_tokens": 2618,
+          "status": "success",
+          "finished": 1797782355.4518495,
+          "prompt_tokens": 427,
+          "completion_tokens": 65,
+          "usage_known": true,
+          "settled_daily_tokens": 492,
+          "released_daily_tokens": 2126
+        }
+      ],
+      "cached": false,
+      "intent": "set_up_shipping_address",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": false,
+      "decided_by": "ai",
+      "prompt_tokens": 427,
+      "completion_tokens": 65,
+      "latency_ms": 7302.1
+    },
+    {
+      "ticket_id": "REV-023",
+      "cache_digest": "1f03d414e99aa7886fd1022cbf17498c46aa8ea048b80ae71d3aa20771a777b3",
+      "elapsed_ms": 53139.227300009225,
+      "events": [
+        {
+          "id": "a875f74882be4695bc28f7a919978193",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797782407.7848296,
+          "reserved_tokens": 2614,
+          "status": "success",
+          "finished": 1797782408.6349819,
+          "prompt_tokens": 425,
+          "completion_tokens": 56,
+          "usage_known": true,
+          "settled_daily_tokens": 481,
+          "released_daily_tokens": 2133
+        }
+      ],
+      "cached": false,
+      "intent": "OTHER",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": true,
+      "decided_by": "ai",
+      "prompt_tokens": 425,
+      "completion_tokens": 56,
+      "latency_ms": 53131.4
+    },
+    {
+      "ticket_id": "REV-024",
+      "cache_digest": "23884e6a61d990252918ad4ffe8d887c1b6554ce3aee96c94858285dbebd7a9b",
+      "elapsed_ms": 7215.045699995244,
+      "events": [
+        {
+          "id": "4fa99980a3a44a9f9c56bf562b5b52b2",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797782415.3091018,
+          "reserved_tokens": 2613,
+          "status": "success",
+          "finished": 1797782415.8813696,
+          "prompt_tokens": 426,
+          "completion_tokens": 44,
+          "usage_known": true,
+          "settled_daily_tokens": 470,
+          "released_daily_tokens": 2143
+        }
+      ],
+      "cached": false,
+      "intent": "change_shipping_address",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": false,
+      "decided_by": "ai",
+      "prompt_tokens": 426,
+      "completion_tokens": 44,
+      "latency_ms": 7209.9
+    },
+    {
+      "ticket_id": "REV-025",
+      "cache_digest": "1fef142987561531e0b95b023c8f9ae3dde8b17f231dc56bdf7bb2a28c8654b5",
+      "elapsed_ms": 52816.47200000589,
+      "events": [
+        {
+          "id": "8294464948fe41469d0a54999269045d",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797782467.8904028,
+          "reserved_tokens": 2631,
+          "status": "success",
+          "finished": 1797782468.725547,
+          "prompt_tokens": 434,
+          "completion_tokens": 60,
+          "usage_known": true,
+          "settled_daily_tokens": 494,
+          "released_daily_tokens": 2137
+        }
+      ],
+      "cached": false,
+      "intent": "get_refund",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": false,
+      "decided_by": "ai",
+      "prompt_tokens": 434,
+      "completion_tokens": 60,
+      "latency_ms": 52809.1
+    },
+    {
+      "ticket_id": "REV-026",
+      "cache_digest": "c528dc7a263dfbf5257ed3d5822c0be0647b0b17fc0659db130d79df82a33b87",
+      "elapsed_ms": 7184.524799988139,
+      "events": [
+        {
+          "id": "d68c3fe2f6a2467890166dd1a11f0048",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797782475.4152665,
+          "reserved_tokens": 2618,
+          "status": "success",
+          "finished": 1797782475.9370663,
+          "prompt_tokens": 431,
+          "completion_tokens": 49,
+          "usage_known": true,
+          "settled_daily_tokens": 480,
+          "released_daily_tokens": 2138
+        }
+      ],
+      "cached": false,
+      "intent": "track_order",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": false,
+      "decided_by": "ai",
+      "prompt_tokens": 431,
+      "completion_tokens": 49,
+      "latency_ms": 7178.8
+    },
+    {
+      "ticket_id": "REV-027",
+      "cache_digest": "33211e1b5cda7f17e86d884713485bb274f839a54c1c6e9d390127d1bc282f96",
+      "elapsed_ms": 683.0660999985412,
+      "events": [
+        {
+          "id": "a33d91099d2345f69eee0136fd8ece8c",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797856507.6432548,
+          "reserved_tokens": 2610,
+          "status": "success",
+          "finished": 1797856508.313953,
+          "prompt_tokens": 426,
+          "completion_tokens": 48,
+          "usage_known": true,
+          "settled_daily_tokens": 474,
+          "released_daily_tokens": 2136
+        }
+      ],
+      "cached": false,
+      "intent": "OTHER",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": true,
+      "decided_by": "ai",
+      "prompt_tokens": 426,
+      "completion_tokens": 48,
+      "latency_ms": 675.8
+    },
+    {
+      "ticket_id": "REV-028",
+      "cache_digest": "5acae7a18e5b10e13465dd75e122e2d4ab4a42193372856fff826cbf6edc8f33",
+      "elapsed_ms": 7380.180400010431,
+      "events": [
+        {
+          "id": "9be3155248bb4d1bb666cc0f0e701e04",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797856515.1513903,
+          "reserved_tokens": 2611,
+          "status": "success",
+          "finished": 1797856515.7071412,
+          "prompt_tokens": 428,
+          "completion_tokens": 39,
+          "usage_known": true,
+          "settled_daily_tokens": 467,
+          "released_daily_tokens": 2144
+        }
+      ],
+      "cached": false,
+      "intent": "cancel_order",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": false,
+      "decided_by": "ai",
+      "prompt_tokens": 428,
+      "completion_tokens": 39,
+      "latency_ms": 7372.6
+    },
+    {
+      "ticket_id": "REV-029",
+      "cache_digest": "d559b04ff0282fe743d008cd910bb6e9b6ee316a56651a5ba5989cff73c6e37e",
+      "elapsed_ms": 52548.84589998983,
+      "events": [
+        {
+          "id": "d6937993bb66433b8de5f5516bd4e587",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797856567.747179,
+          "reserved_tokens": 2621,
+          "status": "success",
+          "finished": 1797856568.2813148,
+          "prompt_tokens": 429,
+          "completion_tokens": 73,
+          "usage_known": true,
+          "settled_daily_tokens": 502,
+          "released_daily_tokens": 2119
+        }
+      ],
+      "cached": false,
+      "intent": "track_refund",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": false,
+      "decided_by": "ai",
+      "prompt_tokens": 429,
+      "completion_tokens": 73,
+      "latency_ms": 52538.3
+    },
+    {
+      "ticket_id": "REV-030",
+      "cache_digest": "598e15999c8c775288903116f801b6aa10ad8550f51b28666b119bfa36029c8a",
+      "elapsed_ms": 7457.728400011547,
+      "events": [
+        {
+          "id": "b2c8e441ae1646749206bf7c3a82beef",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797856575.2545996,
+          "reserved_tokens": 2611,
+          "status": "success",
+          "finished": 1797856575.7768521,
+          "prompt_tokens": 428,
+          "completion_tokens": 51,
+          "usage_known": true,
+          "settled_daily_tokens": 479,
+          "released_daily_tokens": 2132
+        }
+      ],
+      "cached": false,
+      "intent": "change_order",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": false,
+      "decided_by": "ai",
+      "prompt_tokens": 428,
+      "completion_tokens": 51,
+      "latency_ms": 7451.8
+    },
+    {
+      "ticket_id": "REV-031",
+      "cache_digest": "ed400ce84c26b9118c29dcb7fa72f966739f815a21437724d020d53a782274ae",
+      "elapsed_ms": 52691.10399999772,
+      "events": [
+        {
+          "id": "2114eb6b12d5400cbba79867c02b304e",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797856627.8528564,
+          "reserved_tokens": 2631,
+          "status": "success",
+          "finished": 1797856628.4791036,
+          "prompt_tokens": 433,
+          "completion_tokens": 55,
+          "usage_known": true,
+          "settled_daily_tokens": 488,
+          "released_daily_tokens": 2143
+        }
+      ],
+      "cached": false,
+      "intent": "OTHER",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": true,
+      "decided_by": "ai",
+      "prompt_tokens": 433,
+      "completion_tokens": 55,
+      "latency_ms": 52678.5
+    },
+    {
+      "ticket_id": "REV-032",
+      "cache_digest": "fce5902c250266ea41969156236fcd75635ee07b6647acc4e84717e23cdf24d0",
+      "elapsed_ms": 7239.147199987201,
+      "events": [
+        {
+          "id": "06343f75c02442a8847a9bade8f1c588",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797856635.3607543,
+          "reserved_tokens": 2625,
+          "status": "success",
+          "finished": 1797856635.7436535,
+          "prompt_tokens": 431,
+          "completion_tokens": 48,
+          "usage_known": true,
+          "settled_daily_tokens": 479,
+          "released_daily_tokens": 2146
+        }
+      ],
+      "cached": false,
+      "intent": "OTHER",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": true,
+      "decided_by": "ai",
+      "prompt_tokens": 431,
+      "completion_tokens": 48,
+      "latency_ms": 7229.4
+    },
+    {
+      "ticket_id": "REV-033",
+      "cache_digest": "f7f4fd4ed086e659f32c46f146d0775606377205a520189f0776e50c91a72b17",
+      "elapsed_ms": 52779.27890000865,
+      "events": [
+        {
+          "id": "5ee1d6149be4480da5e1d7784303683b",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797856687.9582703,
+          "reserved_tokens": 2592,
+          "status": "success",
+          "finished": 1797856688.5575297,
+          "prompt_tokens": 423,
+          "completion_tokens": 44,
+          "usage_known": true,
+          "settled_daily_tokens": 467,
+          "released_daily_tokens": 2125
+        }
+      ],
+      "cached": false,
+      "intent": "place_order",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": false,
+      "decided_by": "ai",
+      "prompt_tokens": 423,
+      "completion_tokens": 44,
+      "latency_ms": 52771.0
+    },
+    {
+      "ticket_id": "REV-034",
+      "cache_digest": "cc441add500cd1c85e776a14d507ce9d90884f984234840d3fbf1ed6ef94ebee",
+      "elapsed_ms": 7480.330700025661,
+      "events": [
+        {
+          "id": "9d94bb70b09c4f22941cf58851297672",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797856695.46465,
+          "reserved_tokens": 2619,
+          "status": "success",
+          "finished": 1797856696.0604496,
+          "prompt_tokens": 430,
+          "completion_tokens": 44,
+          "usage_known": true,
+          "settled_daily_tokens": 474,
+          "released_daily_tokens": 2145
+        }
+      ],
+      "cached": false,
+      "intent": "get_refund",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": false,
+      "decided_by": "ai",
+      "prompt_tokens": 430,
+      "completion_tokens": 44,
+      "latency_ms": 7473.5
+    },
+    {
+      "ticket_id": "REV-035",
+      "cache_digest": "39ac368f44d82e81a69a7b61f539defab584a5b10f90fb5d2149a1537fe82b65",
+      "elapsed_ms": 52512.26889999816,
+      "events": [
+        {
+          "id": "020a5a6c5233421abdb0731b2e999bcc",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797856748.0672247,
+          "reserved_tokens": 2622,
+          "status": "success",
+          "finished": 1797856748.600929,
+          "prompt_tokens": 427,
+          "completion_tokens": 76,
+          "usage_known": true,
+          "settled_daily_tokens": 503,
+          "released_daily_tokens": 2119
+        }
+      ],
+      "cached": false,
+      "intent": "set_up_shipping_address",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": false,
+      "decided_by": "ai",
+      "prompt_tokens": 427,
+      "completion_tokens": 76,
+      "latency_ms": 52502.8
+    },
+    {
+      "ticket_id": "REV-036",
+      "cache_digest": "0837b1272b9b71586208a2254b1d6e61611d1ed3b0b85c7b672886f193b7f3a8",
+      "elapsed_ms": 7529.580599977635,
+      "events": [
+        {
+          "id": "0902c25c58c740ad9873199710562fc0",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797856755.575263,
+          "reserved_tokens": 2630,
+          "status": "success",
+          "finished": 1797856756.157045,
+          "prompt_tokens": 431,
+          "completion_tokens": 45,
+          "usage_known": true,
+          "settled_daily_tokens": 476,
+          "released_daily_tokens": 2154
+        }
+      ],
+      "cached": false,
+      "intent": "track_order",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": false,
+      "decided_by": "ai",
+      "prompt_tokens": 431,
+      "completion_tokens": 45,
+      "latency_ms": 7522.5
+    },
+    {
+      "ticket_id": "REV-037",
+      "cache_digest": "49f544e3d19dc46b968ba58d9bb460c861071166d26cc837ce4cb4de6cc608c3",
+      "elapsed_ms": 52429.664199997205,
+      "events": [
+        {
+          "id": "ec0c506c7eb9438b9b449c17be2a8567",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797856808.1709201,
+          "reserved_tokens": 2610,
+          "status": "success",
+          "finished": 1797856808.6118217,
+          "prompt_tokens": 428,
+          "completion_tokens": 44,
+          "usage_known": true,
+          "settled_daily_tokens": 472,
+          "released_daily_tokens": 2138
+        }
+      ],
+      "cached": false,
+      "intent": "place_order",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": false,
+      "decided_by": "ai",
+      "prompt_tokens": 428,
+      "completion_tokens": 44,
+      "latency_ms": 52422.7
+    },
+    {
+      "ticket_id": "REV-038",
+      "cache_digest": "097cfaae7829303c1684381513369c28a8e04404229f97615d302addccc552a4",
+      "elapsed_ms": 7635.674799996195,
+      "events": [
+        {
+          "id": "a81d6bac6aa740078ec7af622b8a41b1",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797856815.678611,
+          "reserved_tokens": 2619,
+          "status": "success",
+          "finished": 1797856816.2691183,
+          "prompt_tokens": 427,
+          "completion_tokens": 51,
+          "usage_known": true,
+          "settled_daily_tokens": 478,
+          "released_daily_tokens": 2141
+        }
+      ],
+      "cached": false,
+      "intent": "set_up_shipping_address",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": false,
+      "decided_by": "ai",
+      "prompt_tokens": 427,
+      "completion_tokens": 51,
+      "latency_ms": 7628.0
+    },
+    {
+      "ticket_id": "REV-039",
+      "cache_digest": "49db7d409bb87b0f1864c67eeeaf8135136f71e7982c1ed62914316c32f4a8ed",
+      "elapsed_ms": 52471.91180000664,
+      "events": [
+        {
+          "id": "5f56f1ad69d444538c87497330ce6e38",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797856868.277755,
+          "reserved_tokens": 2616,
+          "status": "success",
+          "finished": 1797856868.7479708,
+          "prompt_tokens": 427,
+          "completion_tokens": 53,
+          "usage_known": true,
+          "settled_daily_tokens": 480,
+          "released_daily_tokens": 2136
+        }
+      ],
+      "cached": false,
+      "intent": "OTHER",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": true,
+      "decided_by": "ai",
+      "prompt_tokens": 427,
+      "completion_tokens": 53,
+      "latency_ms": 52455.3
+    },
+    {
+      "ticket_id": "REV-040",
+      "cache_digest": "3ecacd6d74d4389dd56fb59b846d92bcb09d512d0e6043331aa0bbf53807f896",
+      "elapsed_ms": 7698.113499995088,
+      "events": [
+        {
+          "id": "d259def623d3475b8ab9ce4b4ff1a70d",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797856875.7862666,
+          "reserved_tokens": 2617,
+          "status": "success",
+          "finished": 1797856876.4995792,
+          "prompt_tokens": 429,
+          "completion_tokens": 107,
+          "usage_known": true,
+          "settled_daily_tokens": 536,
+          "released_daily_tokens": 2081
+        }
+      ],
+      "cached": false,
+      "intent": "check_refund_policy",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": false,
+      "decided_by": "ai",
+      "prompt_tokens": 429,
+      "completion_tokens": 107,
+      "latency_ms": 7683.0
+    },
+    {
+      "ticket_id": "REV-041",
+      "cache_digest": "388480abe8800635ad8eb523d267bd9afedfce4a004e29e41aa3be9aeba71198",
+      "elapsed_ms": 52450.12140000472,
+      "events": [
+        {
+          "id": "9f76930da3174d91be1d2efb802d0ede",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797856928.3853197,
+          "reserved_tokens": 2613,
+          "status": "success",
+          "finished": 1797856928.990247,
+          "prompt_tokens": 427,
+          "completion_tokens": 51,
+          "usage_known": true,
+          "settled_daily_tokens": 478,
+          "released_daily_tokens": 2135
+        }
+      ],
+      "cached": false,
+      "intent": "change_shipping_address",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": false,
+      "decided_by": "ai",
+      "prompt_tokens": 427,
+      "completion_tokens": 51,
+      "latency_ms": 52428.9
+    },
+    {
+      "ticket_id": "REV-042",
+      "cache_digest": "5ff22cee24bbacc345a2c22e3590f17c21be1a098481a702780e93a694f52050",
+      "elapsed_ms": 7418.563300016103,
+      "events": [
+        {
+          "id": "d6d1f7d38efa42d88cd53abf7c517bed",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797856935.8931794,
+          "reserved_tokens": 2628,
+          "status": "success",
+          "finished": 1797856936.4663072,
+          "prompt_tokens": 430,
+          "completion_tokens": 54,
+          "usage_known": true,
+          "settled_daily_tokens": 484,
+          "released_daily_tokens": 2144
+        }
+      ],
+      "cached": false,
+      "intent": "OTHER",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": true,
+      "decided_by": "ai",
+      "prompt_tokens": 430,
+      "completion_tokens": 54,
+      "latency_ms": 7405.4
+    },
+    {
+      "ticket_id": "REV-043",
+      "cache_digest": "7cabe23bf3dadff5cf08603f2bd10f50cb204f97b0bcb1ef5ab45e060a831959",
+      "elapsed_ms": 52869.422500021756,
+      "events": [
+        {
+          "id": "db7c4b1db71346cc8ec9be5d665641a6",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797856988.4951081,
+          "reserved_tokens": 2628,
+          "status": "success",
+          "finished": 1797856989.364557,
+          "prompt_tokens": 432,
+          "completion_tokens": 43,
+          "usage_known": true,
+          "settled_daily_tokens": 475,
+          "released_daily_tokens": 2153
+        }
+      ],
+      "cached": false,
+      "intent": "delivery_options",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": false,
+      "decided_by": "ai",
+      "prompt_tokens": 432,
+      "completion_tokens": 43,
+      "latency_ms": 52852.8
+    },
+    {
+      "ticket_id": "REV-044",
+      "cache_digest": "0b5022ba8ea1dfb9a4c0af0dfd001b3a1fb77f75d5f50cf7395ff8f2f54f3fe2",
+      "elapsed_ms": 7118.1408999837,
+      "events": [
+        {
+          "id": "9d2cae762be746dd916bd453970e4cda",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797856996.003873,
+          "reserved_tokens": 2611,
+          "status": "success",
+          "finished": 1797856996.5447834,
+          "prompt_tokens": 428,
+          "completion_tokens": 47,
+          "usage_known": true,
+          "settled_daily_tokens": 475,
+          "released_daily_tokens": 2136
+        }
+      ],
+      "cached": false,
+      "intent": "track_refund",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": false,
+      "decided_by": "ai",
+      "prompt_tokens": 428,
+      "completion_tokens": 47,
+      "latency_ms": 7104.2
+    },
+    {
+      "ticket_id": "REV-045",
+      "cache_digest": "4a8d903df2b2b4d4089e5ef6fb42c12a51de8a5bee1e3b279eb15c32b2d02e9b",
+      "elapsed_ms": 52577.18209997984,
+      "events": [
+        {
+          "id": "714c771bfb4b48a28de7e65d0a4a69ee",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797857048.6025794,
+          "reserved_tokens": 2618,
+          "status": "success",
+          "finished": 1797857049.1674602,
+          "prompt_tokens": 427,
+          "completion_tokens": 43,
+          "usage_known": true,
+          "settled_daily_tokens": 470,
+          "released_daily_tokens": 2148
+        }
+      ],
+      "cached": false,
+      "intent": "track_order",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": false,
+      "decided_by": "ai",
+      "prompt_tokens": 427,
+      "completion_tokens": 43,
+      "latency_ms": 52562.3
+    },
+    {
+      "ticket_id": "REV-046",
+      "cache_digest": "980b2d472eb3c260780296951243364c4b01e0fd9756ff777c6f765cffb24960",
+      "elapsed_ms": 7395.284400030505,
+      "events": [
+        {
+          "id": "1a548e55390b4da49220c97ac6a8f779",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797857056.111127,
+          "reserved_tokens": 2603,
+          "status": "success",
+          "finished": 1797857056.6110117,
+          "prompt_tokens": 425,
+          "completion_tokens": 42,
+          "usage_known": true,
+          "settled_daily_tokens": 467,
+          "released_daily_tokens": 2136
+        }
+      ],
+      "cached": false,
+      "intent": "OTHER",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": true,
+      "decided_by": "ai",
+      "prompt_tokens": 425,
+      "completion_tokens": 42,
+      "latency_ms": 7379.6
+    },
+    {
+      "ticket_id": "REV-047",
+      "cache_digest": "a19ee9b0f804919c359b48d85792c66a926861411559d14e6d90f93b3b43bae7",
+      "elapsed_ms": 52520.97359998152,
+      "events": [
+        {
+          "id": "3d3208ada6e94388859d244a3e22f7d8",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797857108.7102134,
+          "reserved_tokens": 2618,
+          "status": "success",
+          "finished": 1797857109.1948102,
+          "prompt_tokens": 429,
+          "completion_tokens": 47,
+          "usage_known": true,
+          "settled_daily_tokens": 476,
+          "released_daily_tokens": 2142
+        }
+      ],
+      "cached": false,
+      "intent": "change_order",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": false,
+      "decided_by": "ai",
+      "prompt_tokens": 429,
+      "completion_tokens": 47,
+      "latency_ms": 52506.2
+    },
+    {
+      "ticket_id": "REV-048",
+      "cache_digest": "a28e01494d0b6d1d725c3cdc2d3036f6661c7e6a1f529c69477bf1b852282bd8",
+      "elapsed_ms": 7479.633699986152,
+      "events": [
+        {
+          "id": "17a17a13b8e84b80a49d23bb48fd2943",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797857116.2182617,
+          "reserved_tokens": 2616,
+          "status": "success",
+          "finished": 1797857116.7190993,
+          "prompt_tokens": 431,
+          "completion_tokens": 67,
+          "usage_known": true,
+          "settled_daily_tokens": 498,
+          "released_daily_tokens": 2118
+        }
+      ],
+      "cached": false,
+      "intent": "OTHER",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": true,
+      "decided_by": "ai",
+      "prompt_tokens": 431,
+      "completion_tokens": 67,
+      "latency_ms": 7463.5
+    },
+    {
+      "ticket_id": "REV-049",
+      "cache_digest": "37818157dca1fcaf74e0c6d15775d025e178171ed0ec358b2e9bcdfbb0b689a9",
+      "elapsed_ms": 52586.67220000643,
+      "events": [
+        {
+          "id": "33943c44cae94cba907f0da060be6204",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797857168.818065,
+          "reserved_tokens": 2593,
+          "status": "success",
+          "finished": 1797857169.362261,
+          "prompt_tokens": 422,
+          "completion_tokens": 56,
+          "usage_known": true,
+          "settled_daily_tokens": 478,
+          "released_daily_tokens": 2115
+        }
+      ],
+      "cached": false,
+      "intent": "delivery_options",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": false,
+      "decided_by": "ai",
+      "prompt_tokens": 422,
+      "completion_tokens": 56,
+      "latency_ms": 52571.2
+    },
+    {
+      "ticket_id": "REV-050",
+      "cache_digest": "d7a67f5616bc41aae2fe56cb0b697fc4823931a0ca67ed3be52521a4beaf2854",
+      "elapsed_ms": 7532.586999994237,
+      "events": [
+        {
+          "id": "c3eea40b80384816884b5c9ac807c78f",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797857176.3253834,
+          "reserved_tokens": 2604,
+          "status": "success",
+          "finished": 1797857176.9381645,
+          "prompt_tokens": 423,
+          "completion_tokens": 36,
+          "usage_known": true,
+          "settled_daily_tokens": 459,
+          "released_daily_tokens": 2145
+        }
+      ],
+      "cached": false,
+      "intent": "cancel_order",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": false,
+      "decided_by": "ai",
+      "prompt_tokens": 423,
+      "completion_tokens": 36,
+      "latency_ms": 7513.4
+    },
+    {
+      "ticket_id": "REV-051",
+      "cache_digest": "1da8782b355c6cb1e32cc52d87da22adced30616d90e8a3595cddbd284ef9436",
+      "elapsed_ms": 52464.10729998024,
+      "events": [
+        {
+          "id": "00e544cca5b449ce81143f467da156bf",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797857228.9259539,
+          "reserved_tokens": 2629,
+          "status": "success",
+          "finished": 1797857229.460644,
+          "prompt_tokens": 433,
+          "completion_tokens": 47,
+          "usage_known": true,
+          "settled_daily_tokens": 480,
+          "released_daily_tokens": 2149
+        }
+      ],
+      "cached": false,
+      "intent": "track_order",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": false,
+      "decided_by": "ai",
+      "prompt_tokens": 433,
+      "completion_tokens": 47,
+      "latency_ms": 52448.1
+    },
+    {
+      "ticket_id": "REV-052",
+      "cache_digest": "5fc71362e1b499e5d843472894538b00842348566aea197d64315031b5f78559",
+      "elapsed_ms": 7631.911200005561,
+      "events": [
+        {
+          "id": "728a9a2d04344b63b8521d9749cff7ff",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797857236.4333618,
+          "reserved_tokens": 2622,
+          "status": "success",
+          "finished": 1797857237.1454964,
+          "prompt_tokens": 432,
+          "completion_tokens": 39,
+          "usage_known": true,
+          "settled_daily_tokens": 471,
+          "released_daily_tokens": 2151
+        }
+      ],
+      "cached": false,
+      "intent": "cancel_order",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": false,
+      "decided_by": "ai",
+      "prompt_tokens": 432,
+      "completion_tokens": 39,
+      "latency_ms": 7619.3
+    },
+    {
+      "ticket_id": "REV-053",
+      "cache_digest": "1fed427eeb60604f6702e23fcdb1c6ef7d0d302aaa526c104cba8673dfb6094c",
+      "elapsed_ms": 52463.05510000093,
+      "events": [
+        {
+          "id": "15120601dc9a4ea99feb66dc49ece873",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797857289.033827,
+          "reserved_tokens": 2625,
+          "status": "success",
+          "finished": 1797857289.6494691,
+          "prompt_tokens": 433,
+          "completion_tokens": 50,
+          "usage_known": true,
+          "settled_daily_tokens": 483,
+          "released_daily_tokens": 2142
+        }
+      ],
+      "cached": false,
+      "intent": "change_order",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": false,
+      "decided_by": "ai",
+      "prompt_tokens": 433,
+      "completion_tokens": 50,
+      "latency_ms": 52443.0
+    },
+    {
+      "ticket_id": "REV-054",
+      "cache_digest": "14bf9cdaecb0cd774a3b18bb90507b2ab8064e17ba63ae2a63b94d00a08e06bc",
+      "elapsed_ms": 7446.361699956469,
+      "events": [
+        {
+          "id": "2d8324bb618346bcac4e2a7e0f83e16f",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797857296.540777,
+          "reserved_tokens": 2629,
+          "status": "success",
+          "finished": 1797857297.1534846,
+          "prompt_tokens": 430,
+          "completion_tokens": 49,
+          "usage_known": true,
+          "settled_daily_tokens": 479,
+          "released_daily_tokens": 2150
+        }
+      ],
+      "cached": false,
+      "intent": "delivery_period",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": false,
+      "decided_by": "ai",
+      "prompt_tokens": 430,
+      "completion_tokens": 49,
+      "latency_ms": 7432.1
+    },
+    {
+      "ticket_id": "REV-055",
+      "cache_digest": "e5cb882fe566fdad925947f3ba8a97686fa20b500ce1d2d64d7e38fce89e76f8",
+      "elapsed_ms": 52583.74440000625,
+      "events": [
+        {
+          "id": "9282569870784689bf869015b3a7ece4",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797857349.14131,
+          "reserved_tokens": 2622,
+          "status": "success",
+          "finished": 1797857349.785436,
+          "prompt_tokens": 430,
+          "completion_tokens": 45,
+          "usage_known": true,
+          "settled_daily_tokens": 475,
+          "released_daily_tokens": 2147
+        }
+      ],
+      "cached": false,
+      "intent": "track_order",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": false,
+      "decided_by": "ai",
+      "prompt_tokens": 430,
+      "completion_tokens": 45,
+      "latency_ms": 52567.3
+    },
+    {
+      "ticket_id": "REV-056",
+      "cache_digest": "be80422d91319e9b4f8ca11c1613657933f3c7c28125dd2ad5cf19756565cb78",
+      "elapsed_ms": 7219.314900052268,
+      "events": [
+        {
+          "id": "4a3d9f8ee0a545efa795892b9011c83f",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797857356.648635,
+          "reserved_tokens": 2627,
+          "status": "success",
+          "finished": 1797857357.060426,
+          "prompt_tokens": 431,
+          "completion_tokens": 44,
+          "usage_known": true,
+          "settled_daily_tokens": 475,
+          "released_daily_tokens": 2152
+        }
+      ],
+      "cached": false,
+      "intent": "track_refund",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": false,
+      "decided_by": "ai",
+      "prompt_tokens": 431,
+      "completion_tokens": 44,
+      "latency_ms": 7204.9
+    },
+    {
+      "ticket_id": "REV-057",
+      "cache_digest": "1f9cf89c95586952f9cf682290bbf2df96381dffa423072f909a569c27809d7f",
+      "elapsed_ms": 52608.62150002504,
+      "events": [
+        {
+          "id": "951b3e0c936943c9a09161dc88f1bcc8",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797857409.24947,
+          "reserved_tokens": 2614,
+          "status": "success",
+          "finished": 1797857409.7202444,
+          "prompt_tokens": 428,
+          "completion_tokens": 42,
+          "usage_known": true,
+          "settled_daily_tokens": 470,
+          "released_daily_tokens": 2144
+        }
+      ],
+      "cached": false,
+      "intent": "OTHER",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": true,
+      "decided_by": "ai",
+      "prompt_tokens": 428,
+      "completion_tokens": 42,
+      "latency_ms": 52600.9
+    },
+    {
+      "ticket_id": "REV-058",
+      "cache_digest": "30574099f813ab0d553440ad2e8602a6030f6bf16cc408a8427e87f0b73d26ff",
+      "elapsed_ms": 7532.955200003926,
+      "events": [
+        {
+          "id": "54f348ed00744f98887bb7b2fb804940",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797857416.7550876,
+          "reserved_tokens": 2597,
+          "status": "success",
+          "finished": 1797857417.2918794,
+          "prompt_tokens": 427,
+          "completion_tokens": 44,
+          "usage_known": true,
+          "settled_daily_tokens": 471,
+          "released_daily_tokens": 2126
+        }
+      ],
+      "cached": false,
+      "intent": "change_order",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": false,
+      "decided_by": "ai",
+      "prompt_tokens": 427,
+      "completion_tokens": 44,
+      "latency_ms": 7520.3
+    },
+    {
+      "ticket_id": "REV-059",
+      "cache_digest": "8daeed7f67deee849ab95325b37872c59724348870a886f384a24f6dfe7cc730",
+      "elapsed_ms": 52579.625899961684,
+      "events": [
+        {
+          "id": "08ace9dd9f3f4c349b44427e9831f34f",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797857469.3566434,
+          "reserved_tokens": 2623,
+          "status": "success",
+          "finished": 1797857469.9129078,
+          "prompt_tokens": 428,
+          "completion_tokens": 49,
+          "usage_known": true,
+          "settled_daily_tokens": 477,
+          "released_daily_tokens": 2146
+        }
+      ],
+      "cached": false,
+      "intent": "change_shipping_address",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": false,
+      "decided_by": "ai",
+      "prompt_tokens": 428,
+      "completion_tokens": 49,
+      "latency_ms": 52564.9
+    },
+    {
+      "ticket_id": "REV-060",
+      "cache_digest": "9ecde22d78f534cf3761056075b2c8c28180153660ea085b5dcc2250072af16f",
+      "elapsed_ms": 7477.771500009112,
+      "events": [
+        {
+          "id": "dc6d5c7b5cfd4ca6912fa5c7c479a125",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797857476.864756,
+          "reserved_tokens": 2626,
+          "status": "success",
+          "finished": 1797857477.4355245,
+          "prompt_tokens": 430,
+          "completion_tokens": 44,
+          "usage_known": true,
+          "settled_daily_tokens": 474,
+          "released_daily_tokens": 2152
+        }
+      ],
+      "cached": false,
+      "intent": "place_order",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": false,
+      "decided_by": "ai",
+      "prompt_tokens": 430,
+      "completion_tokens": 44,
+      "latency_ms": 7462.9
+    },
+    {
+      "ticket_id": "REV-061",
+      "cache_digest": "ee93dd1c0a513dabf128f4701bfb328a54979c30eecef5777b9517b52351b496",
+      "elapsed_ms": 52518.15000001807,
+      "events": [
+        {
+          "id": "3dec2c6e5ab84561a1cdf3f6c47b6f82",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797857529.4629807,
+          "reserved_tokens": 2608,
+          "status": "success",
+          "finished": 1797857530.0236843,
+          "prompt_tokens": 426,
+          "completion_tokens": 106,
+          "usage_known": true,
+          "settled_daily_tokens": 532,
+          "released_daily_tokens": 2076
+        }
+      ],
+      "cached": false,
+      "intent": "OTHER",
+      "confidence": "low",
+      "valid": true,
+      "needs_human": true,
+      "decided_by": "ai",
+      "prompt_tokens": 426,
+      "completion_tokens": 106,
+      "latency_ms": 52512.4
+    },
+    {
+      "ticket_id": "REV-062",
+      "cache_digest": "c13848f707eae8f78c930e56cfd98ff49205c256ea05a7ff43c04361996b4c72",
+      "elapsed_ms": 7440.669099974912,
+      "events": [
+        {
+          "id": "5f44a64241364adb9c658701c4b50a5f",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797857536.9707956,
+          "reserved_tokens": 2622,
+          "status": "success",
+          "finished": 1797857537.4862807,
+          "prompt_tokens": 428,
+          "completion_tokens": 61,
+          "usage_known": true,
+          "settled_daily_tokens": 489,
+          "released_daily_tokens": 2133
+        }
+      ],
+      "cached": false,
+      "intent": "check_cancellation_fee",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": false,
+      "decided_by": "ai",
+      "prompt_tokens": 428,
+      "completion_tokens": 61,
+      "latency_ms": 7435.3
+    },
+    {
+      "ticket_id": "REV-063",
+      "cache_digest": "5e3c092aab0e8034fdf6e131c1560853b84ad30ee478ef8d4669c83ed73453cd",
+      "elapsed_ms": 52632.55859998753,
+      "events": [
+        {
+          "id": "5af07a1581774ce988401c8e9d12cf6b",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797857589.5662017,
+          "reserved_tokens": 2615,
+          "status": "success",
+          "finished": 1797857590.1344857,
+          "prompt_tokens": 427,
+          "completion_tokens": 52,
+          "usage_known": true,
+          "settled_daily_tokens": 479,
+          "released_daily_tokens": 2136
+        }
+      ],
+      "cached": false,
+      "intent": "set_up_shipping_address",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": false,
+      "decided_by": "ai",
+      "prompt_tokens": 427,
+      "completion_tokens": 52,
+      "latency_ms": 52619.4
+    },
+    {
+      "ticket_id": "REV-064",
+      "cache_digest": "c4cd770da89ecee4861b80083e81bb9ce63f198698915648c0aacbe6e8a3d4d2",
+      "elapsed_ms": 7604.44850003114,
+      "events": [
+        {
+          "id": "9a2b6566800441cdafce5d78440313f8",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797857597.074933,
+          "reserved_tokens": 2608,
+          "status": "success",
+          "finished": 1797857597.769411,
+          "prompt_tokens": 425,
+          "completion_tokens": 59,
+          "usage_known": true,
+          "settled_daily_tokens": 484,
+          "released_daily_tokens": 2124
+        }
+      ],
+      "cached": false,
+      "intent": "delivery_options",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": false,
+      "decided_by": "ai",
+      "prompt_tokens": 425,
+      "completion_tokens": 59,
+      "latency_ms": 7592.9
+    },
+    {
+      "ticket_id": "REV-065",
+      "cache_digest": "2b3edfc3ab96c068669bd9024e45928c8e74a8ef8238d4b985ebc8275d5abf05",
+      "elapsed_ms": 52433.644799981266,
+      "events": [
+        {
+          "id": "bcbe88cbfc5f4ad39c7562390ca6655d",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797857649.6717842,
+          "reserved_tokens": 2629,
+          "status": "success",
+          "finished": 1797857650.2407846,
+          "prompt_tokens": 428,
+          "completion_tokens": 51,
+          "usage_known": true,
+          "settled_daily_tokens": 479,
+          "released_daily_tokens": 2150
+        }
+      ],
+      "cached": false,
+      "intent": "OTHER",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": true,
+      "decided_by": "ai",
+      "prompt_tokens": 428,
+      "completion_tokens": 51,
+      "latency_ms": 52428.8
+    },
+    {
+      "ticket_id": "REV-066",
+      "cache_digest": "05b0ae567f5cf67d040bbb9a2878569410f7ed42c210bc2335a7b3ddbc3cf4da",
+      "elapsed_ms": 7498.778000008315,
+      "events": [
+        {
+          "id": "7aa6f6fbeb56403ab2f9b871bf52df95",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797857657.1778686,
+          "reserved_tokens": 2600,
+          "status": "success",
+          "finished": 1797857657.7522595,
+          "prompt_tokens": 425,
+          "completion_tokens": 60,
+          "usage_known": true,
+          "settled_daily_tokens": 485,
+          "released_daily_tokens": 2115
+        }
+      ],
+      "cached": false,
+      "intent": "check_cancellation_fee",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": false,
+      "decided_by": "ai",
+      "prompt_tokens": 425,
+      "completion_tokens": 60,
+      "latency_ms": 7488.5
+    },
+    {
+      "ticket_id": "REV-067",
+      "cache_digest": "e085a8105194e96678bb37ddc90e55fd2a584fdf363348b2c51a715604418641",
+      "elapsed_ms": 52954.18509998126,
+      "events": [
+        {
+          "id": "54c5df90fc184434ac85920c7f9aeae2",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797857709.7764595,
+          "reserved_tokens": 2615,
+          "status": "success",
+          "finished": 1797857710.7502859,
+          "prompt_tokens": 425,
+          "completion_tokens": 46,
+          "usage_known": true,
+          "settled_daily_tokens": 471,
+          "released_daily_tokens": 2144
+        }
+      ],
+      "cached": false,
+      "intent": "check_refund_policy",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": false,
+      "decided_by": "ai",
+      "prompt_tokens": 425,
+      "completion_tokens": 46,
+      "latency_ms": 52945.3
+    },
+    {
+      "ticket_id": "REV-068",
+      "cache_digest": "77873f43a7584345106d469066c41f741ad1b20bbfed907000e17f50923e37bf",
+      "elapsed_ms": 7243.45579999499,
+      "events": [
+        {
+          "id": "b13a4b20bc524834855f801cf5939a45",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797857717.2835362,
+          "reserved_tokens": 2628,
+          "status": "success",
+          "finished": 1797857718.005129,
+          "prompt_tokens": 431,
+          "completion_tokens": 41,
+          "usage_known": true,
+          "settled_daily_tokens": 472,
+          "released_daily_tokens": 2156
+        }
+      ],
+      "cached": false,
+      "intent": "delivery_options",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": false,
+      "decided_by": "ai",
+      "prompt_tokens": 431,
+      "completion_tokens": 41,
+      "latency_ms": 7230.4
+    },
+    {
+      "ticket_id": "REV-069",
+      "cache_digest": "4c05c385dd3341e05badfe5537c83cc91256bf57d936f85bdc724607e5b45fe8",
+      "elapsed_ms": 52466.85719996458,
+      "events": [
+        {
+          "id": "0616d02362d54f86b2cc40774d980004",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797857769.8896997,
+          "reserved_tokens": 2614,
+          "status": "success",
+          "finished": 1797857770.480882,
+          "prompt_tokens": 430,
+          "completion_tokens": 47,
+          "usage_known": true,
+          "settled_daily_tokens": 477,
+          "released_daily_tokens": 2137
+        }
+      ],
+      "cached": false,
+      "intent": "track_order",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": false,
+      "decided_by": "ai",
+      "prompt_tokens": 430,
+      "completion_tokens": 47,
+      "latency_ms": 52440.5
+    },
+    {
+      "ticket_id": "REV-070",
+      "cache_digest": "11076b09e2ff6be3d940f63809ec2231eaf01cd144a9c748ea7e54df1d213cab",
+      "elapsed_ms": 7575.00870001968,
+      "events": [
+        {
+          "id": "dff8318c41714158a308c67a14ab3c10",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797857777.399875,
+          "reserved_tokens": 2597,
+          "status": "success",
+          "finished": 1797857778.1515915,
+          "prompt_tokens": 422,
+          "completion_tokens": 47,
+          "usage_known": true,
+          "settled_daily_tokens": 469,
+          "released_daily_tokens": 2128
+        }
+      ],
+      "cached": false,
+      "intent": "change_shipping_address",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": false,
+      "decided_by": "ai",
+      "prompt_tokens": 422,
+      "completion_tokens": 47,
+      "latency_ms": 7567.9
+    },
+    {
+      "ticket_id": "REV-071",
+      "cache_digest": "1660e6f2517148275dd97d4718abddd83afae4809a80fbc8c0b9fb9d32a3f38e",
+      "elapsed_ms": 52318.00219998695,
+      "events": [
+        {
+          "id": "3fa41ba844fb4098b90d407e764582a8",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797857830.0020573,
+          "reserved_tokens": 2611,
+          "status": "success",
+          "finished": 1797857830.4884424,
+          "prompt_tokens": 426,
+          "completion_tokens": 42,
+          "usage_known": true,
+          "settled_daily_tokens": 468,
+          "released_daily_tokens": 2143
+        }
+      ],
+      "cached": false,
+      "intent": "OTHER",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": true,
+      "decided_by": "ai",
+      "prompt_tokens": 426,
+      "completion_tokens": 42,
+      "latency_ms": 52293.6
+    },
+    {
+      "ticket_id": "REV-072",
+      "cache_digest": "33dcd3ed83d98850756c4c34d583d054453cec28b031381beb4734fa3527d4cd",
+      "elapsed_ms": 7562.128099962138,
+      "events": [
+        {
+          "id": "0e109796f92f416f9263a9240bbc012e",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797857837.5104978,
+          "reserved_tokens": 2625,
+          "status": "success",
+          "finished": 1797857838.1174462,
+          "prompt_tokens": 433,
+          "completion_tokens": 51,
+          "usage_known": true,
+          "settled_daily_tokens": 484,
+          "released_daily_tokens": 2141
+        }
+      ],
+      "cached": false,
+      "intent": "track_order",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": false,
+      "decided_by": "ai",
+      "prompt_tokens": 433,
+      "completion_tokens": 51,
+      "latency_ms": 7542.5
+    },
+    {
+      "ticket_id": "REV-073",
+      "cache_digest": "11f1c505ac55f8d63d2942251a96b4b1214b11122e710a732dd2384c1faf3831",
+      "elapsed_ms": 52511.62020000629,
+      "events": [
+        {
+          "id": "f21967c0042a46d8a3d1fd97f53a59f6",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797857890.114668,
+          "reserved_tokens": 2623,
+          "status": "success",
+          "finished": 1797857890.6989868,
+          "prompt_tokens": 428,
+          "completion_tokens": 41,
+          "usage_known": true,
+          "settled_daily_tokens": 469,
+          "released_daily_tokens": 2154
+        }
+      ],
+      "cached": false,
+      "intent": "delivery_options",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": false,
+      "decided_by": "ai",
+      "prompt_tokens": 428,
+      "completion_tokens": 41,
+      "latency_ms": 52495.0
+    },
+    {
+      "ticket_id": "REV-074",
+      "cache_digest": "45d69289442d100d25f4b429f42ea01c8897a1e08cc33d72dbd757afd0ce4002",
+      "elapsed_ms": 7453.272100014146,
+      "events": [
+        {
+          "id": "b86d2bde031243508bc76c08d00bef32",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797857897.6233253,
+          "reserved_tokens": 2609,
+          "status": "success",
+          "finished": 1797857898.1988478,
+          "prompt_tokens": 428,
+          "completion_tokens": 42,
+          "usage_known": true,
+          "settled_daily_tokens": 470,
+          "released_daily_tokens": 2139
+        }
+      ],
+      "cached": false,
+      "intent": "cancel_order",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": false,
+      "decided_by": "ai",
+      "prompt_tokens": 428,
+      "completion_tokens": 42,
+      "latency_ms": 7433.2
+    },
+    {
+      "ticket_id": "REV-075",
+      "cache_digest": "f9897b20ea7e474a262288952d150d03cbdb3848ddf79b14f8208ade14a1f80d",
+      "elapsed_ms": 52543.95860002842,
+      "events": [
+        {
+          "id": "cf9fccc8224546fca2bd8c8bfe1390d9",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797857950.2234614,
+          "reserved_tokens": 2621,
+          "status": "success",
+          "finished": 1797857950.809799,
+          "prompt_tokens": 426,
+          "completion_tokens": 47,
+          "usage_known": true,
+          "settled_daily_tokens": 473,
+          "released_daily_tokens": 2148
+        }
+      ],
+      "cached": false,
+      "intent": "check_cancellation_fee",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": false,
+      "decided_by": "ai",
+      "prompt_tokens": 426,
+      "completion_tokens": 47,
+      "latency_ms": 52536.8
+    },
+    {
+      "ticket_id": "REV-076",
+      "cache_digest": "a87cb2ce6ef49dc4d065f62305ca672fb779c24cfaf396acd654eaf96caf9b63",
+      "elapsed_ms": 7450.582000019494,
+      "events": [
+        {
+          "id": "6716a411c4bf464e9193cbe6f7609ee9",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797857957.7265203,
+          "reserved_tokens": 2627,
+          "status": "success",
+          "finished": 1797857958.288832,
+          "prompt_tokens": 431,
+          "completion_tokens": 48,
+          "usage_known": true,
+          "settled_daily_tokens": 479,
+          "released_daily_tokens": 2148
+        }
+      ],
+      "cached": false,
+      "intent": "check_refund_policy",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": false,
+      "decided_by": "ai",
+      "prompt_tokens": 431,
+      "completion_tokens": 48,
+      "latency_ms": 7444.8
+    },
+    {
+      "ticket_id": "REV-077",
+      "cache_digest": "78e0f8d2daaf0c4a6b74c6c309300067c0160df7c4de9e68eb5e6aefc86fec59",
+      "elapsed_ms": 52617.96719999984,
+      "events": [
+        {
+          "id": "66e7af6e418542dd8c66eea153588cf5",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797858010.3270786,
+          "reserved_tokens": 2624,
+          "status": "success",
+          "finished": 1797858010.9218035,
+          "prompt_tokens": 430,
+          "completion_tokens": 53,
+          "usage_known": true,
+          "settled_daily_tokens": 483,
+          "released_daily_tokens": 2141
+        }
+      ],
+      "cached": false,
+      "intent": "OTHER",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": true,
+      "decided_by": "ai",
+      "prompt_tokens": 430,
+      "completion_tokens": 53,
+      "latency_ms": 52606.6
+    },
+    {
+      "ticket_id": "REV-078",
+      "cache_digest": "9d25e504a4187e57e61446b69a90caeb37b7a8204da4bfac3fccacc28c4ab28d",
+      "elapsed_ms": 7196.896200010087,
+      "events": [
+        {
+          "id": "fba0557f260948b5bd249c053a1c3842",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797858017.8336668,
+          "reserved_tokens": 2622,
+          "status": "success",
+          "finished": 1797858018.1662195,
+          "prompt_tokens": 431,
+          "completion_tokens": 46,
+          "usage_known": true,
+          "settled_daily_tokens": 477,
+          "released_daily_tokens": 2145
+        }
+      ],
+      "cached": false,
+      "intent": "track_refund",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": false,
+      "decided_by": "ai",
+      "prompt_tokens": 431,
+      "completion_tokens": 46,
+      "latency_ms": 7189.8
+    },
+    {
+      "ticket_id": "REV-079",
+      "cache_digest": "bb2fa1742fb869ac41fff4ec7de7620b53e658901e416262dc63c25c67c3be0b",
+      "elapsed_ms": 52783.54150004452,
+      "events": [
+        {
+          "id": "eb2adffc659b465e914f3b568fee6421",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797858070.433949,
+          "reserved_tokens": 2618,
+          "status": "success",
+          "finished": 1797858070.9779692,
+          "prompt_tokens": 430,
+          "completion_tokens": 50,
+          "usage_known": true,
+          "settled_daily_tokens": 480,
+          "released_daily_tokens": 2138
+        }
+      ],
+      "cached": false,
+      "intent": "change_order",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": false,
+      "decided_by": "ai",
+      "prompt_tokens": 430,
+      "completion_tokens": 50,
+      "latency_ms": 52776.2
+    },
+    {
+      "ticket_id": "REV-080",
+      "cache_digest": "74f7b2c2b9687edc41ac39f564868fc397f5291b27b1063863087d8f7e4aec0a",
+      "elapsed_ms": 7570.958200027235,
+      "events": [
+        {
+          "id": "65a8bfb1ae1d4650b249d2edb0774b32",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797858077.9375913,
+          "reserved_tokens": 2617,
+          "status": "success",
+          "finished": 1797858078.5620787,
+          "prompt_tokens": 430,
+          "completion_tokens": 68,
+          "usage_known": true,
+          "settled_daily_tokens": 498,
+          "released_daily_tokens": 2119
+        }
+      ],
+      "cached": false,
+      "intent": "OTHER",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": true,
+      "decided_by": "ai",
+      "prompt_tokens": 430,
+      "completion_tokens": 68,
+      "latency_ms": 7559.5
+    },
+    {
+      "ticket_id": "REV-081",
+      "cache_digest": "e11e5013d74369aad84da4b937cfd1ada01b547b5df932cc67c92ad07f8d2009",
+      "elapsed_ms": 52372.651700046845,
+      "events": [
+        {
+          "id": "05e94101a3f64a5c8d6304a8770b95c1",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797858130.5402865,
+          "reserved_tokens": 2613,
+          "status": "success",
+          "finished": 1797858130.9722073,
+          "prompt_tokens": 431,
+          "completion_tokens": 45,
+          "usage_known": true,
+          "settled_daily_tokens": 476,
+          "released_daily_tokens": 2137
+        }
+      ],
+      "cached": false,
+      "intent": "cancel_order",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": false,
+      "decided_by": "ai",
+      "prompt_tokens": 431,
+      "completion_tokens": 45,
+      "latency_ms": 52367.0
+    },
+    {
+      "ticket_id": "REV-082",
+      "cache_digest": "23adb9f04ca6c1985e16c2bb8d89932959732e66c42b7078bd177fd0777b6f7b",
+      "elapsed_ms": 8043.772600009106,
+      "events": [
+        {
+          "id": "3678f7f266d145cba2cf571e6c008ad9",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797858138.0435045,
+          "reserved_tokens": 2606,
+          "status": "success",
+          "finished": 1797858139.0388858,
+          "prompt_tokens": 423,
+          "completion_tokens": 49,
+          "usage_known": true,
+          "settled_daily_tokens": 472,
+          "released_daily_tokens": 2134
+        }
+      ],
+      "cached": false,
+      "intent": "OTHER",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": true,
+      "decided_by": "ai",
+      "prompt_tokens": 423,
+      "completion_tokens": 49,
+      "latency_ms": 8038.8
+    },
+    {
+      "ticket_id": "REV-083",
+      "cache_digest": "caffbd9dedeb8b3e32a81f0105f06ac34c34b175336ba71d1fbd2bf4adab2e18",
+      "elapsed_ms": 52192.83620000351,
+      "events": [
+        {
+          "id": "7d1cabdb93eb4882b839e75b7ef9ac87",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797858190.6444662,
+          "reserved_tokens": 2622,
+          "status": "success",
+          "finished": 1797858191.2435913,
+          "prompt_tokens": 430,
+          "completion_tokens": 47,
+          "usage_known": true,
+          "settled_daily_tokens": 477,
+          "released_daily_tokens": 2145
+        }
+      ],
+      "cached": false,
+      "intent": "track_order",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": false,
+      "decided_by": "ai",
+      "prompt_tokens": 430,
+      "completion_tokens": 47,
+      "latency_ms": 52177.6
+    },
+    {
+      "ticket_id": "REV-084",
+      "cache_digest": "69d0a77c9edc0ddec9768d6dce463ad35236bfba4b50b03918af253a3e18525a",
+      "elapsed_ms": 7660.691900004167,
+      "events": [
+        {
+          "id": "1496a89300ba4d2598aa38de9f713cfb",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797858198.1531422,
+          "reserved_tokens": 2630,
+          "status": "success",
+          "finished": 1797858198.933083,
+          "prompt_tokens": 430,
+          "completion_tokens": 69,
+          "usage_known": true,
+          "settled_daily_tokens": 499,
+          "released_daily_tokens": 2131
+        }
+      ],
+      "cached": false,
+      "intent": "OTHER",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": true,
+      "decided_by": "ai",
+      "prompt_tokens": 430,
+      "completion_tokens": 69,
+      "latency_ms": 7643.3
+    },
+    {
+      "ticket_id": "REV-085",
+      "cache_digest": "f269f72a592dea69824817019def3e1bbacccb6f6ff30c2c0d0e92c75bbd4d50",
+      "elapsed_ms": 52217.94449997833,
+      "events": [
+        {
+          "id": "65381e57597f46468c6f5653e28cd93f",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797858250.7529917,
+          "reserved_tokens": 2609,
+          "status": "success",
+          "finished": 1797858251.2119906,
+          "prompt_tokens": 426,
+          "completion_tokens": 45,
+          "usage_known": true,
+          "settled_daily_tokens": 471,
+          "released_daily_tokens": 2138
+        }
+      ],
+      "cached": false,
+      "intent": "OTHER",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": true,
+      "decided_by": "ai",
+      "prompt_tokens": 426,
+      "completion_tokens": 45,
+      "latency_ms": 52202.6
+    },
+    {
+      "ticket_id": "REV-086",
+      "cache_digest": "92f11e0188194147d32e60cc04e33e2af68be3c42d1d88877188c3c90dc5330c",
+      "elapsed_ms": 7615.726099989843,
+      "events": [
+        {
+          "id": "43757d127e2c4ace8fdfbc4831088940",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797858258.2609491,
+          "reserved_tokens": 2628,
+          "status": "success",
+          "finished": 1797858258.870062,
+          "prompt_tokens": 430,
+          "completion_tokens": 55,
+          "usage_known": true,
+          "settled_daily_tokens": 485,
+          "released_daily_tokens": 2143
+        }
+      ],
+      "cached": false,
+      "intent": "check_refund_policy",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": false,
+      "decided_by": "ai",
+      "prompt_tokens": 430,
+      "completion_tokens": 55,
+      "latency_ms": 7597.1
+    },
+    {
+      "ticket_id": "REV-087",
+      "cache_digest": "c8a1e8dac64575c2a8b9d2208ddc3acdc50004e4c2a05d8ab972022507bb251a",
+      "elapsed_ms": 731.9520000019111,
+      "events": [
+        {
+          "id": "95ab8bd0bb634d98aeb7d99acb0f6c0a",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797943702.3938844,
+          "reserved_tokens": 2618,
+          "status": "success",
+          "finished": 1797943703.108194,
+          "prompt_tokens": 432,
+          "completion_tokens": 42,
+          "usage_known": true,
+          "settled_daily_tokens": 474,
+          "released_daily_tokens": 2144
+        }
+      ],
+      "cached": false,
+      "intent": "track_order",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": false,
+      "decided_by": "ai",
+      "prompt_tokens": 432,
+      "completion_tokens": 42,
+      "latency_ms": 725.3
+    },
+    {
+      "ticket_id": "REV-088",
+      "cache_digest": "532a31b2106a379463a7717f3fbb79b3df71bc197e872c89f79d77e11de098dc",
+      "elapsed_ms": 7318.2295999722555,
+      "events": [
+        {
+          "id": "1209c4e2a15f4b6e9247b2febb4758e6",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797943709.898947,
+          "reserved_tokens": 2602,
+          "status": "success",
+          "finished": 1797943710.4485173,
+          "prompt_tokens": 426,
+          "completion_tokens": 48,
+          "usage_known": true,
+          "settled_daily_tokens": 474,
+          "released_daily_tokens": 2128
+        }
+      ],
+      "cached": false,
+      "intent": "place_order",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": false,
+      "decided_by": "ai",
+      "prompt_tokens": 426,
+      "completion_tokens": 48,
+      "latency_ms": 7311.1
+    },
+    {
+      "ticket_id": "REV-089",
+      "cache_digest": "1b646ce9251c4203a9dd8fcdad24d73f3aa1fade801232975cb7948692138d48",
+      "elapsed_ms": 52758.977100020275,
+      "events": [
+        {
+          "id": "ee0e38578f01418dbeb2f809a784ede0",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797943762.4977274,
+          "reserved_tokens": 2619,
+          "status": "success",
+          "finished": 1797943763.2300723,
+          "prompt_tokens": 429,
+          "completion_tokens": 43,
+          "usage_known": true,
+          "settled_daily_tokens": 472,
+          "released_daily_tokens": 2147
+        }
+      ],
+      "cached": false,
+      "intent": "track_order",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": false,
+      "decided_by": "ai",
+      "prompt_tokens": 429,
+      "completion_tokens": 43,
+      "latency_ms": 52752.5
+    },
+    {
+      "ticket_id": "REV-090",
+      "cache_digest": "8033e73ed7c4521f8b093bc1a1e91bad9f607937c29ab64541ed9ccaff56d9d8",
+      "elapsed_ms": 7318.020400009118,
+      "events": [
+        {
+          "id": "3b4c780663084a299b2855fe068cc6c3",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797943770.004195,
+          "reserved_tokens": 2626,
+          "status": "success",
+          "finished": 1797943770.5723643,
+          "prompt_tokens": 430,
+          "completion_tokens": 55,
+          "usage_known": true,
+          "settled_daily_tokens": 485,
+          "released_daily_tokens": 2141
+        }
+      ],
+      "cached": false,
+      "intent": "check_refund_policy",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": false,
+      "decided_by": "ai",
+      "prompt_tokens": 430,
+      "completion_tokens": 55,
+      "latency_ms": 7312.1
+    },
+    {
+      "ticket_id": "REV-091",
+      "cache_digest": "67cf750817fb10d9339e17b0b239d01858930dadc86013780dcfaa57e9fa24c4",
+      "elapsed_ms": 52687.21030000597,
+      "events": [
+        {
+          "id": "97eaa7b84ace4996943c9c7675e5ac95",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797943822.6030328,
+          "reserved_tokens": 2631,
+          "status": "success",
+          "finished": 1797943823.2749705,
+          "prompt_tokens": 432,
+          "completion_tokens": 51,
+          "usage_known": true,
+          "settled_daily_tokens": 483,
+          "released_daily_tokens": 2148
+        }
+      ],
+      "cached": false,
+      "intent": "track_order",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": false,
+      "decided_by": "ai",
+      "prompt_tokens": 432,
+      "completion_tokens": 51,
+      "latency_ms": 52675.5
+    },
+    {
+      "ticket_id": "REV-092",
+      "cache_digest": "5404af366c5bad31af24fc23edcf9ef79b48c6e3ffb80a76945aa721e3c7590a",
+      "elapsed_ms": 7648.124300001655,
+      "events": [
+        {
+          "id": "37b124d2f5ae4b3782d7c6bf8f50ffdc",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797943830.1111867,
+          "reserved_tokens": 2603,
+          "status": "success",
+          "finished": 1797943830.966782,
+          "prompt_tokens": 424,
+          "completion_tokens": 51,
+          "usage_known": true,
+          "settled_daily_tokens": 475,
+          "released_daily_tokens": 2128
+        }
+      ],
+      "cached": false,
+      "intent": "check_cancellation_fee",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": false,
+      "decided_by": "ai",
+      "prompt_tokens": 424,
+      "completion_tokens": 51,
+      "latency_ms": 7639.0
+    },
+    {
+      "ticket_id": "REV-093",
+      "cache_digest": "a9b6c67bd70644ff78f5ffdb86494d3896ea2e307c73930e752a23c37b2c2dab",
+      "elapsed_ms": 52280.773199978285,
+      "events": [
+        {
+          "id": "45c463f4b1304436beba448a20061caf",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797943882.7093558,
+          "reserved_tokens": 2610,
+          "status": "success",
+          "finished": 1797943883.2733674,
+          "prompt_tokens": 426,
+          "completion_tokens": 48,
+          "usage_known": true,
+          "settled_daily_tokens": 474,
+          "released_daily_tokens": 2136
+        }
+      ],
+      "cached": false,
+      "intent": "change_shipping_address",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": false,
+      "decided_by": "ai",
+      "prompt_tokens": 426,
+      "completion_tokens": 48,
+      "latency_ms": 52268.2
+    },
+    {
+      "ticket_id": "REV-094",
+      "cache_digest": "4f1fb5ed1f46d37aa86574602bb023ea0582df93516c47b4ea18930f3e98ac4b",
+      "elapsed_ms": 9109.823999984656,
+      "events": [
+        {
+          "id": "695f0a3ebb4f443e9546b95c15d678a8",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797943890.2156827,
+          "reserved_tokens": 2596,
+          "status": "success",
+          "finished": 1797943892.4385712,
+          "prompt_tokens": 424,
+          "completion_tokens": 38,
+          "usage_known": true,
+          "settled_daily_tokens": 462,
+          "released_daily_tokens": 2134
+        }
+      ],
+      "cached": false,
+      "intent": "place_order",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": false,
+      "decided_by": "ai",
+      "prompt_tokens": 424,
+      "completion_tokens": 38,
+      "latency_ms": 9100.0
+    },
+    {
+      "ticket_id": "REV-095",
+      "cache_digest": "a56a9fd6dde222f28813211cb15560efe90e34c7e94c2bb2d1d83c2f9a6e3c0c",
+      "elapsed_ms": 50982.87299997173,
+      "events": [
+        {
+          "id": "4991f4fe55e44a3fb9e35f646282c53b",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797943942.8167865,
+          "reserved_tokens": 2610,
+          "status": "success",
+          "finished": 1797943943.4370556,
+          "prompt_tokens": 426,
+          "completion_tokens": 63,
+          "usage_known": true,
+          "settled_daily_tokens": 489,
+          "released_daily_tokens": 2121
+        }
+      ],
+      "cached": false,
+      "intent": "OTHER",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": true,
+      "decided_by": "ai",
+      "prompt_tokens": 426,
+      "completion_tokens": 63,
+      "latency_ms": 50966.0
+    },
+    {
+      "ticket_id": "REV-096",
+      "cache_digest": "8dd0ad5c4dbad755bf48d700dc90e66a5f4f118ad99fe8fe405fc6342557c284",
+      "elapsed_ms": 8897.583099955227,
+      "events": [
+        {
+          "id": "3dce004c283a4f5599dcad586d0215e8",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797943950.3250704,
+          "reserved_tokens": 2625,
+          "status": "success",
+          "finished": 1797943952.3850331,
+          "prompt_tokens": 429,
+          "completion_tokens": 52,
+          "usage_known": true,
+          "settled_daily_tokens": 481,
+          "released_daily_tokens": 2144
+        }
+      ],
+      "cached": false,
+      "intent": "OTHER",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": true,
+      "decided_by": "ai",
+      "prompt_tokens": 429,
+      "completion_tokens": 52,
+      "latency_ms": 8876.7
+    },
+    {
+      "ticket_id": "REV-097",
+      "cache_digest": "2181b57f35867407afd739f583dd21093953af4cb764578f25fc1c206e448b1e",
+      "elapsed_ms": 51202.30549998814,
+      "events": [
+        {
+          "id": "7b77175c3c0d4e52b97dfa96aacd6e14",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797944002.9286168,
+          "reserved_tokens": 2595,
+          "status": "success",
+          "finished": 1797944003.6655278,
+          "prompt_tokens": 421,
+          "completion_tokens": 67,
+          "usage_known": true,
+          "settled_daily_tokens": 488,
+          "released_daily_tokens": 2107
+        }
+      ],
+      "cached": false,
+      "intent": "check_cancellation_fee",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": false,
+      "decided_by": "ai",
+      "prompt_tokens": 421,
+      "completion_tokens": 67,
+      "latency_ms": 51190.3
+    },
+    {
+      "ticket_id": "REV-098",
+      "cache_digest": "0f410c753eb442c655a72505f746cc81d3b978b211b2ef7ef06fc3010a3898c4",
+      "elapsed_ms": 8557.695299969055,
+      "events": [
+        {
+          "id": "00224c54b8954faf91619867920a43d4",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797944010.437821,
+          "reserved_tokens": 2627,
+          "status": "success",
+          "finished": 1797944012.3590016,
+          "prompt_tokens": 430,
+          "completion_tokens": 43,
+          "usage_known": true,
+          "settled_daily_tokens": 473,
+          "released_daily_tokens": 2154
+        }
+      ],
+      "cached": false,
+      "intent": "OTHER",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": true,
+      "decided_by": "ai",
+      "prompt_tokens": 430,
+      "completion_tokens": 43,
+      "latency_ms": 8542.1
+    },
+    {
+      "ticket_id": "REV-099",
+      "cache_digest": "31e6f3fb188133c87c9bbd3aa1402a91efc26fb0aef4e5ada926713ee1e67e9f",
+      "elapsed_ms": 51251.24720000895,
+      "events": [
+        {
+          "id": "cc0a6de75e8e4ca2878cffa3fe22cfa4",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797944063.0358496,
+          "reserved_tokens": 2624,
+          "status": "success",
+          "finished": 1797944063.6721828,
+          "prompt_tokens": 432,
+          "completion_tokens": 50,
+          "usage_known": true,
+          "settled_daily_tokens": 482,
+          "released_daily_tokens": 2142
+        }
+      ],
+      "cached": false,
+      "intent": "change_order",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": false,
+      "decided_by": "ai",
+      "prompt_tokens": 432,
+      "completion_tokens": 50,
+      "latency_ms": 51237.6
+    },
+    {
+      "ticket_id": "REV-100",
+      "cache_digest": "933b378149484b86921c0bdb5b99c4107319e4559bf1e48a5783afb0d66252c7",
+      "elapsed_ms": 7536.304600012954,
+      "events": [
+        {
+          "id": "7f5db84b80274d1b827b9994a2eb7a30",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797944070.5427806,
+          "reserved_tokens": 2619,
+          "status": "success",
+          "finished": 1797944071.2400079,
+          "prompt_tokens": 428,
+          "completion_tokens": 39,
+          "usage_known": true,
+          "settled_daily_tokens": 467,
+          "released_daily_tokens": 2152
+        }
+      ],
+      "cached": false,
+      "intent": "cancel_order",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": false,
+      "decided_by": "ai",
+      "prompt_tokens": 428,
+      "completion_tokens": 39,
+      "latency_ms": 7528.6
+    },
+    {
+      "ticket_id": "REV-101",
+      "cache_digest": "4ce3cf8cdca1a355e9dcafeff370efdabcd2365d6761108d671fd32cdb413e2b",
+      "elapsed_ms": 52314.29309997475,
+      "events": [
+        {
+          "id": "f8e656bdc9864b49b170a120970a60e3",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797944123.1419172,
+          "reserved_tokens": 2629,
+          "status": "success",
+          "finished": 1797944123.572468,
+          "prompt_tokens": 428,
+          "completion_tokens": 51,
+          "usage_known": true,
+          "settled_daily_tokens": 479,
+          "released_daily_tokens": 2150
+        }
+      ],
+      "cached": false,
+      "intent": "OTHER",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": true,
+      "decided_by": "ai",
+      "prompt_tokens": 428,
+      "completion_tokens": 51,
+      "latency_ms": 52303.8
+    },
+    {
+      "ticket_id": "REV-102",
+      "cache_digest": "f6b7a37e77af5f09f036effb9769e229db2ea8f0624fff5c55bb3ba9dbd362b1",
+      "elapsed_ms": 7528.708999976516,
+      "events": [
+        {
+          "id": "fcbb3d2053aa4188904913c56a53f62c",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797944130.644913,
+          "reserved_tokens": 2612,
+          "status": "success",
+          "finished": 1797944131.1255414,
+          "prompt_tokens": 428,
+          "completion_tokens": 45,
+          "usage_known": true,
+          "settled_daily_tokens": 473,
+          "released_daily_tokens": 2139
+        }
+      ],
+      "cached": false,
+      "intent": "cancel_order",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": false,
+      "decided_by": "ai",
+      "prompt_tokens": 428,
+      "completion_tokens": 45,
+      "latency_ms": 7516.3
+    },
+    {
+      "ticket_id": "REV-103",
+      "cache_digest": "b395bf68b5bc9d92429ffe5a72fd512c2b4172ba8d4ad6add649fed865878164",
+      "elapsed_ms": 52708.043099963106,
+      "events": [
+        {
+          "id": "9319b3f737db4925a430dba861e3651f",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797944183.2489283,
+          "reserved_tokens": 2615,
+          "status": "success",
+          "finished": 1797944183.8843167,
+          "prompt_tokens": 424,
+          "completion_tokens": 64,
+          "usage_known": true,
+          "settled_daily_tokens": 488,
+          "released_daily_tokens": 2127
+        }
+      ],
+      "cached": false,
+      "intent": "check_cancellation_fee",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": false,
+      "decided_by": "ai",
+      "prompt_tokens": 424,
+      "completion_tokens": 64,
+      "latency_ms": 52701.7
+    },
+    {
+      "ticket_id": "REV-104",
+      "cache_digest": "d1afa65863916d26f2cef44b152f72fc1efb4d4319146a5ed7d1eadc0f69eb88",
+      "elapsed_ms": 7529.750699992292,
+      "events": [
+        {
+          "id": "037ffdf860ca419e80e87eddb0c95253",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797944190.75574,
+          "reserved_tokens": 2624,
+          "status": "success",
+          "finished": 1797944191.4268277,
+          "prompt_tokens": 430,
+          "completion_tokens": 44,
+          "usage_known": true,
+          "settled_daily_tokens": 474,
+          "released_daily_tokens": 2150
+        }
+      ],
+      "cached": false,
+      "intent": "track_refund",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": false,
+      "decided_by": "ai",
+      "prompt_tokens": 430,
+      "completion_tokens": 44,
+      "latency_ms": 7519.9
+    },
+    {
+      "ticket_id": "REV-105",
+      "cache_digest": "953efb0b90224a53dee0b35213df1c964c03b28b0cffde31fcf6b1d64c1f3678",
+      "elapsed_ms": 52634.92119999137,
+      "events": [
+        {
+          "id": "39fe01db08a54825b982b2b1b46c9fc1",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797944243.360626,
+          "reserved_tokens": 2614,
+          "status": "success",
+          "finished": 1797944244.087699,
+          "prompt_tokens": 425,
+          "completion_tokens": 45,
+          "usage_known": true,
+          "settled_daily_tokens": 470,
+          "released_daily_tokens": 2144
+        }
+      ],
+      "cached": false,
+      "intent": "change_shipping_address",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": false,
+      "decided_by": "ai",
+      "prompt_tokens": 425,
+      "completion_tokens": 45,
+      "latency_ms": 52625.6
+    },
+    {
+      "ticket_id": "REV-106",
+      "cache_digest": "a08b3e1a6bd7556164ad22cc6fe523f1d9a7ea25e44c654a1d4fa5eed4eaab25",
+      "elapsed_ms": 7162.076800013892,
+      "events": [
+        {
+          "id": "bb3cb58312824c36906d5a6cb7b0aafe",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797944250.8640435,
+          "reserved_tokens": 2608,
+          "status": "success",
+          "finished": 1797944251.2737324,
+          "prompt_tokens": 427,
+          "completion_tokens": 60,
+          "usage_known": true,
+          "settled_daily_tokens": 487,
+          "released_daily_tokens": 2121
+        }
+      ],
+      "cached": false,
+      "intent": "OTHER",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": true,
+      "decided_by": "ai",
+      "prompt_tokens": 427,
+      "completion_tokens": 60,
+      "latency_ms": 7149.7
+    },
+    {
+      "ticket_id": "REV-107",
+      "cache_digest": "f990be79b5e1181df77c7d33d118b45e2133d39d2e2b4c4816277717b296ae98",
+      "elapsed_ms": 53411.23130003689,
+      "events": [
+        {
+          "id": "a9984e49d67b4b88a9dad5e29fe57135",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797944303.4667141,
+          "reserved_tokens": 2609,
+          "status": "success",
+          "finished": 1797944304.694227,
+          "prompt_tokens": 426,
+          "completion_tokens": 51,
+          "usage_known": true,
+          "settled_daily_tokens": 477,
+          "released_daily_tokens": 2132
+        }
+      ],
+      "cached": false,
+      "intent": "OTHER",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": true,
+      "decided_by": "ai",
+      "prompt_tokens": 426,
+      "completion_tokens": 51,
+      "latency_ms": 53390.3
+    },
+    {
+      "ticket_id": "REV-108",
+      "cache_digest": "46b1b91c5b3bbc621477a60acf6e291e2a60cc55565a634b8f663d266a7526a8",
+      "elapsed_ms": 6840.053400024772,
+      "events": [
+        {
+          "id": "652cc8d3259c438eb42e39524e172255",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797944310.9762015,
+          "reserved_tokens": 2604,
+          "status": "success",
+          "finished": 1797944311.606833,
+          "prompt_tokens": 423,
+          "completion_tokens": 56,
+          "usage_known": true,
+          "settled_daily_tokens": 479,
+          "released_daily_tokens": 2125
+        }
+      ],
+      "cached": false,
+      "intent": "track_refund",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": false,
+      "decided_by": "ai",
+      "prompt_tokens": 423,
+      "completion_tokens": 56,
+      "latency_ms": 6820.2
+    },
+    {
+      "ticket_id": "REV-109",
+      "cache_digest": "642f02af8c39d6bf8dd828bc86052b72b6d7f7f8a7d2ac2b22a7f6006ca0eaa8",
+      "elapsed_ms": 52522.429100004956,
+      "events": [
+        {
+          "id": "db0b874e1e17400f86c2afac73014499",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797944363.5720203,
+          "reserved_tokens": 2620,
+          "status": "success",
+          "finished": 1797944364.2009459,
+          "prompt_tokens": 432,
+          "completion_tokens": 49,
+          "usage_known": true,
+          "settled_daily_tokens": 481,
+          "released_daily_tokens": 2139
+        }
+      ],
+      "cached": false,
+      "intent": "OTHER",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": true,
+      "decided_by": "ai",
+      "prompt_tokens": 432,
+      "completion_tokens": 49,
+      "latency_ms": 52509.8
+    },
+    {
+      "ticket_id": "REV-110",
+      "cache_digest": "cae65f7f9c88738f2827e35563bf8c0736e716302ab48a8f09bb559bfc540fbb",
+      "elapsed_ms": 7493.757599964738,
+      "events": [
+        {
+          "id": "4043d4320e3348518daf4e30a140002e",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797944371.0847251,
+          "reserved_tokens": 2615,
+          "status": "success",
+          "finished": 1797944371.7348878,
+          "prompt_tokens": 425,
+          "completion_tokens": 46,
+          "usage_known": true,
+          "settled_daily_tokens": 471,
+          "released_daily_tokens": 2144
+        }
+      ],
+      "cached": false,
+      "intent": "change_shipping_address",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": false,
+      "decided_by": "ai",
+      "prompt_tokens": 425,
+      "completion_tokens": 46,
+      "latency_ms": 7479.6
+    },
+    {
+      "ticket_id": "REV-111",
+      "cache_digest": "873835c2f7bd172ffa4bd59acc5300a6aabca3ffdbc19f865efbb03325d239c2",
+      "elapsed_ms": 52548.386400041636,
+      "events": [
+        {
+          "id": "9d77a4499e4e4abe974a4233ee26539e",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797944423.681103,
+          "reserved_tokens": 2615,
+          "status": "success",
+          "finished": 1797944424.3369637,
+          "prompt_tokens": 424,
+          "completion_tokens": 48,
+          "usage_known": true,
+          "settled_daily_tokens": 472,
+          "released_daily_tokens": 2143
+        }
+      ],
+      "cached": false,
+      "intent": "check_refund_policy",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": false,
+      "decided_by": "ai",
+      "prompt_tokens": 424,
+      "completion_tokens": 48,
+      "latency_ms": 52531.9
+    },
+    {
+      "ticket_id": "REV-112",
+      "cache_digest": "2de618bb4540a037d0b41e2ef1634d24ef5585e3180e64f8f48a4a90ad3b5373",
+      "elapsed_ms": 7124.719700019341,
+      "events": [
+        {
+          "id": "565bccdcf2814940891eefa53cbc2a48",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797944431.1926625,
+          "reserved_tokens": 2629,
+          "status": "success",
+          "finished": 1797944431.5135376,
+          "prompt_tokens": 431,
+          "completion_tokens": 49,
+          "usage_known": true,
+          "settled_daily_tokens": 480,
+          "released_daily_tokens": 2149
+        }
+      ],
+      "cached": false,
+      "intent": "check_refund_policy",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": false,
+      "decided_by": "ai",
+      "prompt_tokens": 431,
+      "completion_tokens": 49,
+      "latency_ms": 7106.7
+    },
+    {
+      "ticket_id": "REV-113",
+      "cache_digest": "d79efd8daa3438696bc8b65bd2648d6832da957db55c6fe93269d196d3e621de",
+      "elapsed_ms": 52958.78109999467,
+      "events": [
+        {
+          "id": "7132448bce5944ad81700e83e5dab60a",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797944483.7890432,
+          "reserved_tokens": 2611,
+          "status": "success",
+          "finished": 1797944484.5365222,
+          "prompt_tokens": 430,
+          "completion_tokens": 52,
+          "usage_known": true,
+          "settled_daily_tokens": 482,
+          "released_daily_tokens": 2129
+        }
+      ],
+      "cached": false,
+      "intent": "track_order",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": false,
+      "decided_by": "ai",
+      "prompt_tokens": 430,
+      "completion_tokens": 52,
+      "latency_ms": 52940.9
+    },
+    {
+      "ticket_id": "REV-114",
+      "cache_digest": "9681c41633ec78ccf8077771b262dabe715b63a5180f305211ed755bfef381e1",
+      "elapsed_ms": 7309.273099992424,
+      "events": [
+        {
+          "id": "8c8c38041db34f2c820ab382c5e0336c",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797944491.3015916,
+          "reserved_tokens": 2610,
+          "status": "success",
+          "finished": 1797944491.90293,
+          "prompt_tokens": 426,
+          "completion_tokens": 55,
+          "usage_known": true,
+          "settled_daily_tokens": 481,
+          "released_daily_tokens": 2129
+        }
+      ],
+      "cached": false,
+      "intent": "check_refund_policy",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": false,
+      "decided_by": "ai",
+      "prompt_tokens": 426,
+      "completion_tokens": 55,
+      "latency_ms": 7292.4
+    },
+    {
+      "ticket_id": "REV-115",
+      "cache_digest": "915b06f218b335e92e1447940d20fd4f2adf29b734597d52511effd9beb7af90",
+      "elapsed_ms": 52697.2633000114,
+      "events": [
+        {
+          "id": "476afb4944aa423fae1657d5403e1af8",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797944543.8970406,
+          "reserved_tokens": 2627,
+          "status": "success",
+          "finished": 1797944544.6433756,
+          "prompt_tokens": 427,
+          "completion_tokens": 46,
+          "usage_known": true,
+          "settled_daily_tokens": 473,
+          "released_daily_tokens": 2154
+        }
+      ],
+      "cached": false,
+      "intent": "OTHER",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": true,
+      "decided_by": "ai",
+      "prompt_tokens": 427,
+      "completion_tokens": 46,
+      "latency_ms": 52678.2
+    },
+    {
+      "ticket_id": "REV-116",
+      "cache_digest": "14baaecd07dc363e92830e9a93ac48c2f46ef29772c97a1f3d2430ce6410c40c",
+      "elapsed_ms": 7791.6898999828845,
+      "events": [
+        {
+          "id": "44b20d0a801f433586a3099cf8b98f2b",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797944551.4108236,
+          "reserved_tokens": 2619,
+          "status": "success",
+          "finished": 1797944552.4937458,
+          "prompt_tokens": 430,
+          "completion_tokens": 55,
+          "usage_known": true,
+          "settled_daily_tokens": 485,
+          "released_daily_tokens": 2134
+        }
+      ],
+      "cached": false,
+      "intent": "delivery_options",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": false,
+      "decided_by": "ai",
+      "prompt_tokens": 430,
+      "completion_tokens": 55,
+      "latency_ms": 7775.0
+    },
+    {
+      "ticket_id": "REV-117",
+      "cache_digest": "bd7a567d5ffcf768718c7819f4c15d9a7b8b8c86e1bff0f71a0e65e67f6d27c8",
+      "elapsed_ms": 51939.978600014,
+      "events": [
+        {
+          "id": "d8235a720be2462b9ecc57cf0e2991d2",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797944604.001366,
+          "reserved_tokens": 2602,
+          "status": "success",
+          "finished": 1797944604.504042,
+          "prompt_tokens": 427,
+          "completion_tokens": 44,
+          "usage_known": true,
+          "settled_daily_tokens": 471,
+          "released_daily_tokens": 2131
+        }
+      ],
+      "cached": false,
+      "intent": "change_order",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": false,
+      "decided_by": "ai",
+      "prompt_tokens": 427,
+      "completion_tokens": 44,
+      "latency_ms": 51932.0
+    },
+    {
+      "ticket_id": "REV-118",
+      "cache_digest": "999d1ab06c994debe69a59c08dd66acea43143c285ba8433cae9f4eb5239395d",
+      "elapsed_ms": 7750.867599970661,
+      "events": [
+        {
+          "id": "fa3b0f6b17b24baca482d9d71288a7d4",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797944611.5144193,
+          "reserved_tokens": 2602,
+          "status": "success",
+          "finished": 1797944612.2742035,
+          "prompt_tokens": 425,
+          "completion_tokens": 55,
+          "usage_known": true,
+          "settled_daily_tokens": 480,
+          "released_daily_tokens": 2122
+        }
+      ],
+      "cached": false,
+      "intent": "OTHER",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": true,
+      "decided_by": "ai",
+      "prompt_tokens": 425,
+      "completion_tokens": 55,
+      "latency_ms": 7741.7
+    },
+    {
+      "ticket_id": "REV-119",
+      "cache_digest": "173269706f11e30f04427580557ca2fb4976387a1bb9d9d154c9f2e28c7b7731",
+      "elapsed_ms": 52994.32900000829,
+      "events": [
+        {
+          "id": "a373185b824b49fb91b7225b31e47373",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797944664.1047826,
+          "reserved_tokens": 2612,
+          "status": "success",
+          "finished": 1797944665.292405,
+          "prompt_tokens": 426,
+          "completion_tokens": 62,
+          "usage_known": true,
+          "settled_daily_tokens": 488,
+          "released_daily_tokens": 2124
+        }
+      ],
+      "cached": false,
+      "intent": "track_order",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": false,
+      "decided_by": "ai",
+      "prompt_tokens": 426,
+      "completion_tokens": 62,
+      "latency_ms": 52982.0
+    },
+    {
+      "ticket_id": "REV-120",
+      "cache_digest": "5f5fcfbd5eb20c28a2dbbfd44f1d08557b0bf90c831ba5df9c75efadbcd1adb3",
+      "elapsed_ms": 7008.565799973439,
+      "events": [
+        {
+          "id": "a1ef1d86936849e8b75754daa6e79ffc",
+          "model": "openai/gpt-oss-20b",
+          "started": 1797944671.618954,
+          "reserved_tokens": 2606,
+          "status": "success",
+          "finished": 1797944672.3475714,
+          "prompt_tokens": 425,
+          "completion_tokens": 39,
+          "usage_known": true,
+          "settled_daily_tokens": 464,
+          "released_daily_tokens": 2142
+        }
+      ],
+      "cached": false,
+      "intent": "change_shipping_address",
+      "confidence": "high",
+      "valid": true,
+      "needs_human": false,
+      "decided_by": "ai",
+      "prompt_tokens": 425,
+      "completion_tokens": 39,
+      "latency_ms": 6998.2
+    }
+  ],
+  "batches": [
+    {
+      "before": {
+        "as_of": "2026-12-20 21:19:06 IST",
+        "rolling": {
+          "active_24h_events": 62,
+          "free_daily_slots": 28,
+          "charged_24h_tokens": 39642,
+          "raw_reserved_24h_tokens": 215514,
+          "free_daily_tokens": 140358,
+          "provider_unexpired_remaining": 39,
+          "provider_reset_at_ist": "2026-12-21 07:48:55 IST",
+          "earliest_rolloff_ist": "2026-12-21 15:58:23 IST"
+        },
+        "cache": 433,
+        "ledger_events": 439,
+        "minute_requests": 0,
+        "minute_reservations": 0,
+        "headers": {
+          "date": "Sun, 20 Dec 2026 11:40:31 GMT",
+          "x-ratelimit-limit-requests": "100",
+          "x-ratelimit-limit-tokens": "8000",
+          "x-ratelimit-remaining-requests": "39",
+          "x-ratelimit-remaining-tokens": "7299",
+          "x-ratelimit-reset-requests": "14h38m24s",
+          "x-ratelimit-reset-tokens": "5.257s"
+        },
+        "observed": "2026-12-20 17:10:31 IST",
+        "policy": {
+          "rpm": 8,
+          "min_interval_s": 7.5,
+          "rpd": 90,
+          "tpm": 7000,
+          "tpd": 180000,
+          "concurrency": 1
+        },
+        "events_sha256": "b890f8aaa0f36583c573fa437152550ae398c78940aaba5ff4dac0d2a64902c0",
+        "cache_sha256": "9e2a4514a165ba90565bd78ba92427066809da060b47034c19bb71a67679b065"
+      },
+      "start": 0,
+      "admission": {
+        "requested": {
+          "version": "v1-zero",
+          "model": "openai/gpt-oss-20b",
+          "rows": 60,
+          "uncached_requests": 60,
+          "cached_requests": 0,
+          "retry_reserve": 2,
+          "reserved_tokens": 157045,
+          "retry_token_reserve": 5262,
+          "local_request_slots": 28,
+          "local_token_headroom": 140358,
+          "provider_unexpired_remaining": 39.0,
+          "admitted": false,
+          "reason": "Not enough local rolling24h request slots for this step plus retry reserve."
+        },
+        "request_window_ist": "2026-12-21 16:42:30 IST",
+        "admitted_size": 26,
+        "admitted": {
+          "version": "v1-zero",
+          "model": "openai/gpt-oss-20b",
+          "rows": 26,
+          "uncached_requests": 26,
+          "cached_requests": 0,
+          "retry_reserve": 2,
+          "reserved_tokens": 68065,
+          "retry_token_reserve": 5262,
+          "local_request_slots": 28,
+          "local_token_headroom": 140358,
+          "provider_unexpired_remaining": 39.0,
+          "admitted": true,
+          "reason": null
+        }
+      },
+      "after": {
+        "as_of": "2026-12-20 21:31:15 IST",
+        "rolling": {
+          "active_24h_events": 88,
+          "free_daily_slots": 2,
+          "charged_24h_tokens": 52146,
+          "raw_reserved_24h_tokens": 283579,
+          "free_daily_tokens": 127854,
+          "provider_unexpired_remaining": 30,
+          "provider_reset_at_ist": "2026-12-21 14:19:15 IST",
+          "earliest_rolloff_ist": "2026-12-21 15:58:23 IST"
+        },
+        "cache": 459,
+        "ledger_events": 465,
+        "minute_requests": 2,
+        "minute_reservations": 5249,
+        "headers": {
+          "date": "Sun, 20 Dec 2026 16:01:15 GMT",
+          "x-ratelimit-limit-requests": "100",
+          "x-ratelimit-limit-tokens": "8000",
+          "x-ratelimit-remaining-requests": "30",
+          "x-ratelimit-remaining-tokens": "7481",
+          "x-ratelimit-reset-requests": "16h47m59.999s",
+          "x-ratelimit-reset-tokens": "3.892s"
+        },
+        "observed": "2026-12-20 21:31:15 IST",
+        "policy": {
+          "rpm": 8,
+          "min_interval_s": 7.5,
+          "rpd": 90,
+          "tpm": 7000,
+          "tpd": 180000,
+          "concurrency": 1
+        },
+        "events_sha256": "7003eb4db76d5ad56492aa5bf7950212f076f34e66a709f8a4e55a8d2735770b",
+        "cache_sha256": "c9347ea2abff14cd2381bf61bbae9a61636595ca9573987a70825aff27e214f1"
+      },
+      "completed": 26,
+      "prefixes_and_protected_evidence_verified": true
+    },
+    {
+      "before": {
+        "as_of": "2026-12-21 18:05:07 IST",
+        "rolling": {
+          "active_24h_events": 26,
+          "free_daily_slots": 64,
+          "charged_24h_tokens": 12504,
+          "raw_reserved_24h_tokens": 68065,
+          "free_daily_tokens": 167496,
+          "provider_unexpired_remaining": null,
+          "provider_reset_at_ist": "2026-12-21 14:19:15 IST",
+          "earliest_rolloff_ist": "2026-12-21 21:19:06 IST"
+        },
+        "cache": 459,
+        "ledger_events": 465,
+        "minute_requests": 0,
+        "minute_reservations": 0,
+        "headers": {
+          "date": "Sun, 20 Dec 2026 16:01:15 GMT",
+          "x-ratelimit-limit-requests": "100",
+          "x-ratelimit-limit-tokens": "8000",
+          "x-ratelimit-remaining-requests": "30",
+          "x-ratelimit-remaining-tokens": "7481",
+          "x-ratelimit-reset-requests": "16h47m59.999s",
+          "x-ratelimit-reset-tokens": "3.892s"
+        },
+        "observed": "2026-12-20 21:31:15 IST",
+        "policy": {
+          "rpm": 8,
+          "min_interval_s": 7.5,
+          "rpd": 90,
+          "tpm": 7000,
+          "tpd": 180000,
+          "concurrency": 1
+        },
+        "events_sha256": "7003eb4db76d5ad56492aa5bf7950212f076f34e66a709f8a4e55a8d2735770b",
+        "cache_sha256": "c9347ea2abff14cd2381bf61bbae9a61636595ca9573987a70825aff27e214f1"
+      },
+      "start": 26,
+      "admission": {
+        "requested": {
+          "version": "v1-zero",
+          "model": "openai/gpt-oss-20b",
+          "rows": 60,
+          "uncached_requests": 60,
+          "cached_requests": 0,
+          "retry_reserve": 2,
+          "reserved_tokens": 157021,
+          "retry_token_reserve": 5262,
+          "local_request_slots": 64,
+          "local_token_headroom": 167496,
+          "provider_unexpired_remaining": null,
+          "admitted": true,
+          "reason": null
+        },
+        "request_window_ist": "2026-12-21 18:05:07 IST",
+        "admitted_size": 60,
+        "admitted": {
+          "version": "v1-zero",
+          "model": "openai/gpt-oss-20b",
+          "rows": 60,
+          "uncached_requests": 60,
+          "cached_requests": 0,
+          "retry_reserve": 2,
+          "reserved_tokens": 157021,
+          "retry_token_reserve": 5262,
+          "local_request_slots": 64,
+          "local_token_headroom": 167496,
+          "provider_unexpired_remaining": null,
+          "admitted": true,
+          "reason": null
+        }
+      },
+      "after": {
+        "as_of": "2026-12-21 18:34:18 IST",
+        "rolling": {
+          "active_24h_events": 86,
+          "free_daily_slots": 4,
+          "charged_24h_tokens": 41292,
+          "raw_reserved_24h_tokens": 225086,
+          "free_daily_tokens": 138708,
+          "provider_unexpired_remaining": 40,
+          "provider_reset_at_ist": "2026-12-22 08:58:18 IST",
+          "earliest_rolloff_ist": "2026-12-21 21:19:06 IST"
+        },
+        "cache": 519,
+        "ledger_events": 525,
+        "minute_requests": 2,
+        "minute_reservations": 5237,
+        "headers": {
+          "date": "Mon, 21 Dec 2026 13:04:19 GMT",
+          "x-ratelimit-limit-requests": "100",
+          "x-ratelimit-limit-tokens": "8000",
+          "x-ratelimit-remaining-requests": "40",
+          "x-ratelimit-remaining-tokens": "7498",
+          "x-ratelimit-reset-requests": "14h24m0s",
+          "x-ratelimit-reset-tokens": "3.765s"
+        },
+        "observed": "2026-12-21 18:34:18 IST",
+        "policy": {
+          "rpm": 8,
+          "min_interval_s": 7.5,
+          "rpd": 90,
+          "tpm": 7000,
+          "tpd": 180000,
+          "concurrency": 1
+        },
+        "events_sha256": "4ba76a9998064a6dc6a28c34455360a668caa63c4add4dd160363f2e72a5ce2e",
+        "cache_sha256": "b644bd50cf387be316f7992465c1af8bc6c4e624fdea514499601ff3584c48ae"
+      },
+      "completed": 60,
+      "prefixes_and_protected_evidence_verified": true
+    },
+    {
+      "before": {
+        "as_of": "2026-12-22 18:18:22 IST",
+        "rolling": {
+          "active_24h_events": 32,
+          "free_daily_slots": 58,
+          "charged_24h_tokens": 15340,
+          "raw_reserved_24h_tokens": 83750,
+          "free_daily_tokens": 164660,
+          "provider_unexpired_remaining": null,
+          "provider_reset_at_ist": "2026-12-22 08:58:18 IST",
+          "earliest_rolloff_ist": "2026-12-22 18:19:09 IST"
+        },
+        "cache": 519,
+        "ledger_events": 525,
+        "minute_requests": 0,
+        "minute_reservations": 0,
+        "headers": {
+          "date": "Mon, 21 Dec 2026 13:04:19 GMT",
+          "x-ratelimit-limit-requests": "100",
+          "x-ratelimit-limit-tokens": "8000",
+          "x-ratelimit-remaining-requests": "40",
+          "x-ratelimit-remaining-tokens": "7498",
+          "x-ratelimit-reset-requests": "14h24m0s",
+          "x-ratelimit-reset-tokens": "3.765s"
+        },
+        "observed": "2026-12-21 18:34:18 IST",
+        "policy": {
+          "rpm": 8,
+          "min_interval_s": 7.5,
+          "rpd": 90,
+          "tpm": 7000,
+          "tpd": 180000,
+          "concurrency": 1
+        },
+        "events_sha256": "4ba76a9998064a6dc6a28c34455360a668caa63c4add4dd160363f2e72a5ce2e",
+        "cache_sha256": "b644bd50cf387be316f7992465c1af8bc6c4e624fdea514499601ff3584c48ae"
+      },
+      "start": 86,
+      "admission": {
+        "requested": {
+          "version": "v1-zero",
+          "model": "openai/gpt-oss-20b",
+          "rows": 34,
+          "uncached_requests": 34,
+          "cached_requests": 0,
+          "retry_reserve": 2,
+          "reserved_tokens": 88888,
+          "retry_token_reserve": 5262,
+          "local_request_slots": 58,
+          "local_token_headroom": 164660,
+          "provider_unexpired_remaining": null,
+          "admitted": true,
+          "reason": null
+        },
+        "request_window_ist": "2026-12-22 18:18:22 IST",
+        "admitted_size": 34,
+        "admitted": {
+          "version": "v1-zero",
+          "model": "openai/gpt-oss-20b",
+          "rows": 34,
+          "uncached_requests": 34,
+          "cached_requests": 0,
+          "retry_reserve": 2,
+          "reserved_tokens": 88888,
+          "retry_token_reserve": 5262,
+          "local_request_slots": 58,
+          "local_token_headroom": 164660,
+          "provider_unexpired_remaining": null,
+          "admitted": true,
+          "reason": null
+        }
+      },
+      "after": {
+        "as_of": "2026-12-22 18:34:32 IST",
+        "rolling": {
+          "active_24h_events": 34,
+          "free_daily_slots": 56,
+          "charged_24h_tokens": 16234,
+          "raw_reserved_24h_tokens": 88888,
+          "free_daily_tokens": 163766,
+          "provider_unexpired_remaining": 66,
+          "provider_reset_at_ist": "2026-12-23 02:44:08 IST",
+          "earliest_rolloff_ist": "2026-12-23 18:18:22 IST"
+        },
+        "cache": 553,
+        "ledger_events": 559,
+        "minute_requests": 2,
+        "minute_reservations": 5218,
+        "headers": {
+          "date": "Tue, 22 Dec 2026 13:04:32 GMT",
+          "x-ratelimit-limit-requests": "100",
+          "x-ratelimit-limit-tokens": "8000",
+          "x-ratelimit-remaining-requests": "66",
+          "x-ratelimit-remaining-tokens": "7523",
+          "x-ratelimit-reset-requests": "8h9m36s",
+          "x-ratelimit-reset-tokens": "3.577s"
+        },
+        "observed": "2026-12-22 18:34:32 IST",
+        "policy": {
+          "rpm": 8,
+          "min_interval_s": 7.5,
+          "rpd": 90,
+          "tpm": 7000,
+          "tpd": 180000,
+          "concurrency": 1
+        },
+        "events_sha256": "235af3f39073f54d90618139301427225ad4cc4b66c245010f006e6cf6dea636",
+        "cache_sha256": "0e85589673b6a6d57bfe62c668bee5fcd1c23c6553c11e4a269d24c6c538f056"
+      },
+      "completed": 34,
+      "prefixes_and_protected_evidence_verified": true
+    }
+  ],
+  "status": "complete",
+  "next": null
+}

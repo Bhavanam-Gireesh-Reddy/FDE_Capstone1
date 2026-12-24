@@ -1,0 +1,42 @@
+{
+  "stage": "14A review only",
+  "release_authorized": false,
+  "zip_created": false,
+  "proposed_private_package_sha256": {
+    "TicketSense_Phase14A.ipynb": "e52694a604b21ce27131441a7e8ad8b65e0b3baf71e7728007fc30e08dd6280b",
+    "README.md": "27fa157bc159a6f4b29752b5296453344d9dc0eced3ea04eb969023f066d1005",
+    "requirements.txt": "3618e4d77792d94aeeb11467e77c7f389c907c317caa7bfa7215710ffa610a47"
+  },
+  "external_required_input": "Bitext public train Arrow SHA-256 25cc13de375b3c04e1926bb42452f718c6ca941ca869497cdafba582ed682e2b",
+  "deny_by_default": "Exclude all unlisted files, especially private receipts, account ledger, credentials, raw dataset, course references, experiments and builder inputs.",
+  "local_only_sha256": {
+    "baseline.json": "bd061dc936d121b36258c9be9f320d90c72efe24fc7c2cdf50c66cbd333b4add",
+    "CHANGES.md": "976695a1d728a11ed81d4171b78453522ee19a12812d3f16187a7701d352c447",
+    "PHASE14A_REPORT.md": "e1252588fd9790782d4fe5f1d1a60e714c66802ac2051c8598d525a3ae7e6a4a",
+    "TRACEABILITY.md": "61a0109351e8d1d3377dcd6519c80f00248668251f57da8812ac9a5cbec288c4",
+    "work/benchmark.py": "dbb50b8d63aea8dee3b6165732b2eca80a51057778a61431c5f9cea010bc880e",
+    "work/build.py": "b6e886e9755cb00f975c5d36537da0ae70158d96a9cfe3becd53f10ba68a5dc4",
+    "work/closing.md": "011fb14f8dc80aee34e3ceb39b638331eb17e135b6b61796cc57b0bc5cf516d8",
+    "work/concurrent.py": "90ce872c507bee03fd3d5bb8fffe213ed27b4f0cf888d0d8369dab4e7af2ca4b",
+    "work/gateway.py": "3ccd0e71b3eb58c7c7a9da4327a7e01137edfefba8119a5c1692eea3686c3470",
+    "work/guard_probe.py": "ed38b876661bb5a3cbd66cbcd219cff76cf2b415b1849cea1b03f30dbdadcdca",
+    "work/history.py": "f1d25272e5c8e41b0e96d1d8fbb9918281ef6c8ca1953fa26fbaf646fe959fa4",
+    "work/identity.json": "587dca92b64db78a10c9e92935679f1ff7fcbf54c53311e139a3f3947383b309",
+    "work/live.py": "1e0d6c064ae35cb06e80c2139e6c320d904f0eb291d34986f749c20f6c66f2a8",
+    "work/probes.py": "71205793fbfd0625a50fb2b0ee7b50bde2231e0ff312af591490c99306b274cb",
+    "work/validate.py": "7d1022a2cd9428195cc797914b496dc8333cd11e2cdcee6ad81a137e961b2143",
+    "work/worker.py": "a1f516aeee6ac0b64be4141c1c508cd581ab314376e3645f53d63c195c9fa9a0"
+  },
+  "validation": {
+    "baseline_files": 144,
+    "frozen_architectures": 5,
+    "rubric_items": 16,
+    "available_marks": 100,
+    "cells": 71,
+    "code": 38,
+    "with_output": 29,
+    "error_outputs": 0,
+    "network_inference": 0,
+    "live_clean_kernel_run_all": false
+  }
+}

@@ -1,0 +1,3000 @@
+{
+  "holdout_sha256": "7c45dd26ff154d3733ea79907191b5d9f7b680da45cded3f522b504aea9750c0",
+  "model": "openai/gpt-oss-20b",
+  "dev_sha256": "a2167c8d4821b59adc1bcea9730c23b7aa3786664509f1767c1fbb3354b66655",
+  "prompt_sha256": {
+    "v4-refined-zero": "21a5ff17460679760a28be769735e432f607cb11a691cba6ac74fa4e5ee304c4",
+    "v5-refined-fewshot": "606dc3e22174f0aba1cb50f2d8fba9091348b9ee6b2aa8c3e8faa845e2687896"
+  },
+  "example_ids": [
+    "POOL-07",
+    "POOL-11",
+    "POOL-14",
+    "POOL-21"
+  ],
+  "reports": {
+    "v1-zero": {
+      "n": 30,
+      "correct": 28,
+      "invalid": 0,
+      "escalated": 6,
+      "high_wrong": 2,
+      "incorrect_agent_eligibility": 1,
+      "wrong_agent_admissions": 1,
+      "wrong_workflows": 1,
+      "wrong_mutation_workflows": 0,
+      "accuracy": 0.9333333333333333,
+      "invalid_rate": 0.0,
+      "escalation_rate": 0.2,
+      "macro": {
+        "precision": 0.9487179487179488,
+        "recall": 0.9230769230769231,
+        "f1": 0.917948717948718
+      },
+      "per_label": {
+        "cancel_order": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "change_order": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "place_order": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "track_order": {
+          "support": 2,
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "f1": 0.8
+        },
+        "check_refund_policy": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "get_refund": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666
+        },
+        "track_refund": {
+          "support": 2,
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "f1": 0.8
+        },
+        "change_shipping_address": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "set_up_shipping_address": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "delivery_options": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "delivery_period": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666
+        },
+        "check_cancellation_fee": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "OTHER": {
+          "support": 6,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "confusion": {
+        "cancel_order": {
+          "cancel_order": 2,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "change_order": {
+          "cancel_order": 0,
+          "change_order": 2,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "place_order": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 2,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "track_order": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 2,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "check_refund_policy": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 2,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "get_refund": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 1,
+          "track_refund": 1,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "track_refund": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 2,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "change_shipping_address": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 2,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "set_up_shipping_address": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 2,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "delivery_options": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 2,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "delivery_period": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 1,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 1,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "check_cancellation_fee": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 2,
+          "OTHER": 0
+        },
+        "OTHER": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 6
+        }
+      },
+      "input_tokens": 12841,
+      "output_tokens": 1455,
+      "tokens_per_ticket": 476.53333333333336,
+      "cost_per_1000": 0.09022566666666668,
+      "end_to_end_p50_p95_ms": [
+        30036.25,
+        52876.9
+      ],
+      "network_p50_p95_ms": null,
+      "network_samples": 0
+    },
+    "v2-fewshot": {
+      "n": 30,
+      "correct": 28,
+      "invalid": 0,
+      "escalated": 6,
+      "high_wrong": 2,
+      "incorrect_agent_eligibility": 1,
+      "wrong_agent_admissions": 1,
+      "wrong_workflows": 1,
+      "wrong_mutation_workflows": 0,
+      "accuracy": 0.9333333333333333,
+      "invalid_rate": 0.0,
+      "escalation_rate": 0.2,
+      "macro": {
+        "precision": 0.9487179487179488,
+        "recall": 0.9230769230769231,
+        "f1": 0.917948717948718
+      },
+      "per_label": {
+        "cancel_order": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "change_order": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "place_order": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "track_order": {
+          "support": 2,
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "f1": 0.8
+        },
+        "check_refund_policy": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "get_refund": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666
+        },
+        "track_refund": {
+          "support": 2,
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "f1": 0.8
+        },
+        "change_shipping_address": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "set_up_shipping_address": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "delivery_options": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "delivery_period": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666
+        },
+        "check_cancellation_fee": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "OTHER": {
+          "support": 6,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "confusion": {
+        "cancel_order": {
+          "cancel_order": 2,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "change_order": {
+          "cancel_order": 0,
+          "change_order": 2,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "place_order": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 2,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "track_order": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 2,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "check_refund_policy": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 2,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "get_refund": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 1,
+          "track_refund": 1,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "track_refund": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 2,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "change_shipping_address": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 2,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "set_up_shipping_address": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 2,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "delivery_options": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 2,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "delivery_period": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 1,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 1,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "check_cancellation_fee": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 2,
+          "OTHER": 0
+        },
+        "OTHER": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 6
+        }
+      },
+      "input_tokens": 19381,
+      "output_tokens": 1453,
+      "tokens_per_ticket": 694.4666666666667,
+      "cost_per_1000": 0.1272616666666667,
+      "end_to_end_p50_p95_ms": [
+        60088.7,
+        60632.1
+      ],
+      "network_p50_p95_ms": null,
+      "network_samples": 0
+    },
+    "v3-cot": {
+      "n": 30,
+      "correct": 28,
+      "invalid": 0,
+      "escalated": 6,
+      "high_wrong": 2,
+      "incorrect_agent_eligibility": 1,
+      "wrong_agent_admissions": 1,
+      "wrong_workflows": 1,
+      "wrong_mutation_workflows": 0,
+      "accuracy": 0.9333333333333333,
+      "invalid_rate": 0.0,
+      "escalation_rate": 0.2,
+      "macro": {
+        "precision": 0.9487179487179488,
+        "recall": 0.9230769230769231,
+        "f1": 0.917948717948718
+      },
+      "per_label": {
+        "cancel_order": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "change_order": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "place_order": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "track_order": {
+          "support": 2,
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "f1": 0.8
+        },
+        "check_refund_policy": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "get_refund": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666
+        },
+        "track_refund": {
+          "support": 2,
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "f1": 0.8
+        },
+        "change_shipping_address": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "set_up_shipping_address": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "delivery_options": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "delivery_period": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666
+        },
+        "check_cancellation_fee": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "OTHER": {
+          "support": 6,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "confusion": {
+        "cancel_order": {
+          "cancel_order": 2,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "change_order": {
+          "cancel_order": 0,
+          "change_order": 2,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "place_order": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 2,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "track_order": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 2,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "check_refund_policy": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 2,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "get_refund": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 1,
+          "track_refund": 1,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "track_refund": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 2,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "change_shipping_address": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 2,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "set_up_shipping_address": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 2,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "delivery_options": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 2,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "delivery_period": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 1,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 1,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "check_cancellation_fee": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 2,
+          "OTHER": 0
+        },
+        "OTHER": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 6
+        }
+      },
+      "input_tokens": 13711,
+      "output_tokens": 1857,
+      "tokens_per_ticket": 518.9333333333333,
+      "cost_per_1000": 0.09997966666666668,
+      "end_to_end_p50_p95_ms": [
+        7664.05,
+        52781.7
+      ],
+      "network_p50_p95_ms": null,
+      "network_samples": 0
+    },
+    "v4-refined-zero": {
+      "n": 30,
+      "correct": 28,
+      "invalid": 0,
+      "escalated": 6,
+      "high_wrong": 2,
+      "incorrect_agent_eligibility": 1,
+      "wrong_agent_admissions": 1,
+      "wrong_workflows": 1,
+      "wrong_mutation_workflows": 0,
+      "accuracy": 0.9333333333333333,
+      "invalid_rate": 0.0,
+      "escalation_rate": 0.2,
+      "macro": {
+        "precision": 0.9487179487179488,
+        "recall": 0.9230769230769231,
+        "f1": 0.917948717948718
+      },
+      "per_label": {
+        "cancel_order": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "change_order": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "place_order": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "track_order": {
+          "support": 2,
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "f1": 0.8
+        },
+        "check_refund_policy": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "get_refund": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666
+        },
+        "track_refund": {
+          "support": 2,
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "f1": 0.8
+        },
+        "change_shipping_address": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "set_up_shipping_address": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "delivery_options": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "delivery_period": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666
+        },
+        "check_cancellation_fee": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "OTHER": {
+          "support": 6,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "confusion": {
+        "cancel_order": {
+          "cancel_order": 2,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "change_order": {
+          "cancel_order": 0,
+          "change_order": 2,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "place_order": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 2,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "track_order": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 2,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "check_refund_policy": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 2,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "get_refund": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 1,
+          "track_refund": 1,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "track_refund": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 2,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "change_shipping_address": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 2,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "set_up_shipping_address": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 2,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "delivery_options": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 2,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "delivery_period": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 1,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 1,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "check_cancellation_fee": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 2,
+          "OTHER": 0
+        },
+        "OTHER": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 6
+        }
+      },
+      "input_tokens": 16381,
+      "output_tokens": 1375,
+      "tokens_per_ticket": 591.8666666666667,
+      "cost_per_1000": 0.10932566666666667,
+      "end_to_end_p50_p95_ms": [
+        7673.69,
+        53057.75
+      ],
+      "network_p50_p95_ms": [
+        579.66,
+        1041.3
+      ],
+      "network_samples": 30
+    },
+    "v5-refined-fewshot": {
+      "n": 30,
+      "correct": 28,
+      "invalid": 0,
+      "escalated": 6,
+      "high_wrong": 2,
+      "incorrect_agent_eligibility": 1,
+      "wrong_agent_admissions": 1,
+      "wrong_workflows": 1,
+      "wrong_mutation_workflows": 0,
+      "accuracy": 0.9333333333333333,
+      "invalid_rate": 0.0,
+      "escalation_rate": 0.2,
+      "macro": {
+        "precision": 0.9487179487179488,
+        "recall": 0.9230769230769231,
+        "f1": 0.917948717948718
+      },
+      "per_label": {
+        "cancel_order": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "change_order": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "place_order": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "track_order": {
+          "support": 2,
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "f1": 0.8
+        },
+        "check_refund_policy": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "get_refund": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666
+        },
+        "track_refund": {
+          "support": 2,
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "f1": 0.8
+        },
+        "change_shipping_address": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "set_up_shipping_address": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "delivery_options": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "delivery_period": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666
+        },
+        "check_cancellation_fee": {
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "OTHER": {
+          "support": 6,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "confusion": {
+        "cancel_order": {
+          "cancel_order": 2,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "change_order": {
+          "cancel_order": 0,
+          "change_order": 2,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "place_order": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 2,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "track_order": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 2,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "check_refund_policy": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 2,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "get_refund": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 1,
+          "track_refund": 1,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "track_refund": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 2,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "change_shipping_address": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 2,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "set_up_shipping_address": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 2,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "delivery_options": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 2,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "delivery_period": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 1,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 1,
+          "check_cancellation_fee": 0,
+          "OTHER": 0
+        },
+        "check_cancellation_fee": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 2,
+          "OTHER": 0
+        },
+        "OTHER": {
+          "cancel_order": 0,
+          "change_order": 0,
+          "place_order": 0,
+          "track_order": 0,
+          "check_refund_policy": 0,
+          "get_refund": 0,
+          "track_refund": 0,
+          "change_shipping_address": 0,
+          "set_up_shipping_address": 0,
+          "delivery_options": 0,
+          "delivery_period": 0,
+          "check_cancellation_fee": 0,
+          "OTHER": 6
+        }
+      },
+      "input_tokens": 19591,
+      "output_tokens": 1343,
+      "tokens_per_ticket": 697.8,
+      "cost_per_1000": 0.12713166666666667,
+      "end_to_end_p50_p95_ms": [
+        60027.88,
+        61038.48
+      ],
+      "network_p50_p95_ms": [
+        587.47,
+        1384.75
+      ],
+      "network_samples": 30
+    }
+  },
+  "predictions": {
+    "v4-refined-zero": [
+      {
+        "ticket_id": "DEV-01",
+        "elapsed_ms": 727.240799984429,
+        "cache_hit": false,
+        "attempts": [
+          {
+            "id": "dd0c84a1cc5248a2a9d112adbebf36be",
+            "started": 1797764179.3084483,
+            "finished": 1797764180.0259387,
+            "status": "success",
+            "prompt_tokens": 547,
+            "completion_tokens": 36,
+            "usage_known": true
+          }
+        ],
+        "intent": "cancel_order",
+        "confidence": "high",
+        "valid": true,
+        "needs_human": false,
+        "decided_by": "ai",
+        "prompt_tokens": 547,
+        "completion_tokens": 36,
+        "latency_ms": 724.0
+      },
+      {
+        "ticket_id": "DEV-02",
+        "elapsed_ms": 7310.038200026611,
+        "cache_hit": false,
+        "attempts": [
+          {
+            "id": "f89cadf1103e4f3a9b9c8750471f747c",
+            "started": 1797764186.8104687,
+            "finished": 1797764187.3509624,
+            "status": "success",
+            "prompt_tokens": 545,
+            "completion_tokens": 42,
+            "usage_known": true
+          }
+        ],
+        "intent": "cancel_order",
+        "confidence": "high",
+        "valid": true,
+        "needs_human": false,
+        "decided_by": "ai",
+        "prompt_tokens": 545,
+        "completion_tokens": 42,
+        "latency_ms": 7306.9
+      },
+      {
+        "ticket_id": "DEV-03",
+        "elapsed_ms": 52540.39290000219,
+        "cache_hit": false,
+        "attempts": [
+          {
+            "id": "336e3629247346fb9948d75a3f4a30cb",
+            "started": 1797764239.4130065,
+            "finished": 1797764239.9049985,
+            "status": "success",
+            "prompt_tokens": 550,
+            "completion_tokens": 41,
+            "usage_known": true
+          }
+        ],
+        "intent": "change_order",
+        "confidence": "high",
+        "valid": true,
+        "needs_human": false,
+        "decided_by": "ai",
+        "prompt_tokens": 550,
+        "completion_tokens": 41,
+        "latency_ms": 52537.2
+      },
+      {
+        "ticket_id": "DEV-04",
+        "elapsed_ms": 7485.072099982062,
+        "cache_hit": false,
+        "attempts": [
+          {
+            "id": "a7c69c9d0f2d4438a7b3c5608598f1d0",
+            "started": 1797764246.9177644,
+            "finished": 1797764247.4020364,
+            "status": "success",
+            "prompt_tokens": 550,
+            "completion_tokens": 43,
+            "usage_known": true
+          }
+        ],
+        "intent": "change_order",
+        "confidence": "high",
+        "valid": true,
+        "needs_human": false,
+        "decided_by": "ai",
+        "prompt_tokens": 550,
+        "completion_tokens": 43,
+        "latency_ms": 7481.6
+      },
+      {
+        "ticket_id": "DEV-05",
+        "elapsed_ms": 52851.68130000238,
+        "cache_hit": false,
+        "attempts": [
+          {
+            "id": "b26bdf2a62644797ab1f8587c2096704",
+            "started": 1797764299.5147862,
+            "finished": 1797764300.2681642,
+            "status": "success",
+            "prompt_tokens": 540,
+            "completion_tokens": 41,
+            "usage_known": true
+          }
+        ],
+        "intent": "place_order",
+        "confidence": "high",
+        "valid": true,
+        "needs_human": false,
+        "decided_by": "ai",
+        "prompt_tokens": 540,
+        "completion_tokens": 41,
+        "latency_ms": 52848.4
+      },
+      {
+        "ticket_id": "DEV-06",
+        "elapsed_ms": 7311.435199982952,
+        "cache_hit": false,
+        "attempts": [
+          {
+            "id": "71f047d6b12d4bf094c781494718855a",
+            "started": 1797764307.0200124,
+            "finished": 1797764307.5919654,
+            "status": "success",
+            "prompt_tokens": 543,
+            "completion_tokens": 40,
+            "usage_known": true
+          }
+        ],
+        "intent": "place_order",
+        "confidence": "high",
+        "valid": true,
+        "needs_human": false,
+        "decided_by": "ai",
+        "prompt_tokens": 543,
+        "completion_tokens": 40,
+        "latency_ms": 7307.8
+      },
+      {
+        "ticket_id": "DEV-07",
+        "elapsed_ms": 52592.273899994325,
+        "cache_hit": false,
+        "attempts": [
+          {
+            "id": "adbad199dd01413db2a57f01b35bf9a6",
+            "started": 1797764359.616682,
+            "finished": 1797764360.1999805,
+            "status": "success",
+            "prompt_tokens": 553,
+            "completion_tokens": 36,
+            "usage_known": true
+          }
+        ],
+        "intent": "track_order",
+        "confidence": "high",
+        "valid": true,
+        "needs_human": false,
+        "decided_by": "ai",
+        "prompt_tokens": 553,
+        "completion_tokens": 36,
+        "latency_ms": 52588.6
+      },
+      {
+        "ticket_id": "DEV-08",
+        "elapsed_ms": 7488.766800001031,
+        "cache_hit": false,
+        "attempts": [
+          {
+            "id": "5f2e91a852284f52827d7f936297ac6a",
+            "started": 1797764367.1249554,
+            "finished": 1797764367.7018762,
+            "status": "success",
+            "prompt_tokens": 548,
+            "completion_tokens": 47,
+            "usage_known": true
+          }
+        ],
+        "intent": "track_order",
+        "confidence": "high",
+        "valid": true,
+        "needs_human": false,
+        "decided_by": "ai",
+        "prompt_tokens": 548,
+        "completion_tokens": 47,
+        "latency_ms": 7485.4
+      },
+      {
+        "ticket_id": "DEV-09",
+        "elapsed_ms": 52390.83849999588,
+        "cache_hit": false,
+        "attempts": [
+          {
+            "id": "6824970a8c8840a08afc0b354b8e950a",
+            "started": 1797764419.718887,
+            "finished": 1797764420.108586,
+            "status": "success",
+            "prompt_tokens": 549,
+            "completion_tokens": 52,
+            "usage_known": true
+          }
+        ],
+        "intent": "check_refund_policy",
+        "confidence": "high",
+        "valid": true,
+        "needs_human": false,
+        "decided_by": "ai",
+        "prompt_tokens": 549,
+        "completion_tokens": 52,
+        "latency_ms": 52387.4
+      },
+      {
+        "ticket_id": "DEV-10",
+        "elapsed_ms": 7725.8161999925505,
+        "cache_hit": false,
+        "attempts": [
+          {
+            "id": "cc6e5dfc194845b58e7a713fe138677c",
+            "started": 1797764427.2266986,
+            "finished": 1797764427.8471897,
+            "status": "success",
+            "prompt_tokens": 547,
+            "completion_tokens": 49,
+            "usage_known": true
+          }
+        ],
+        "intent": "check_refund_policy",
+        "confidence": "high",
+        "valid": true,
+        "needs_human": false,
+        "decided_by": "ai",
+        "prompt_tokens": 547,
+        "completion_tokens": 49,
+        "latency_ms": 7722.3
+      },
+      {
+        "ticket_id": "DEV-11",
+        "elapsed_ms": 52427.42270001327,
+        "cache_hit": false,
+        "attempts": [
+          {
+            "id": "4b5482e94b46472ebc2d918adeda66d8",
+            "started": 1797764479.8233728,
+            "finished": 1797764480.2910585,
+            "status": "success",
+            "prompt_tokens": 544,
+            "completion_tokens": 41,
+            "usage_known": true
+          }
+        ],
+        "intent": "get_refund",
+        "confidence": "high",
+        "valid": true,
+        "needs_human": false,
+        "decided_by": "ai",
+        "prompt_tokens": 544,
+        "completion_tokens": 41,
+        "latency_ms": 52424.4
+      },
+      {
+        "ticket_id": "DEV-12",
+        "elapsed_ms": 7581.754299986642,
+        "cache_hit": false,
+        "attempts": [
+          {
+            "id": "1c6c9910a2c246fca5cad9387da90bb9",
+            "started": 1797764487.3281505,
+            "finished": 1797764487.885698,
+            "status": "success",
+            "prompt_tokens": 546,
+            "completion_tokens": 64,
+            "usage_known": true
+          }
+        ],
+        "intent": "track_refund",
+        "confidence": "high",
+        "valid": true,
+        "needs_human": false,
+        "decided_by": "ai",
+        "prompt_tokens": 546,
+        "completion_tokens": 64,
+        "latency_ms": 7578.6
+      },
+      {
+        "ticket_id": "DEV-13",
+        "elapsed_ms": 52606.890700000804,
+        "cache_hit": false,
+        "attempts": [
+          {
+            "id": "93bf27e9003543c49c3b86f615272986",
+            "started": 1797764539.9255536,
+            "finished": 1797764540.5079508,
+            "status": "success",
+            "prompt_tokens": 547,
+            "completion_tokens": 43,
+            "usage_known": true
+          }
+        ],
+        "intent": "track_refund",
+        "confidence": "high",
+        "valid": true,
+        "needs_human": false,
+        "decided_by": "ai",
+        "prompt_tokens": 547,
+        "completion_tokens": 43,
+        "latency_ms": 52603.6
+      },
+      {
+        "ticket_id": "DEV-14",
+        "elapsed_ms": 7342.225800006418,
+        "cache_hit": false,
+        "attempts": [
+          {
+            "id": "4bff1bead9de41cfa4111afb39790cd5",
+            "started": 1797764547.4327536,
+            "finished": 1797764547.86251,
+            "status": "success",
+            "prompt_tokens": 548,
+            "completion_tokens": 49,
+            "usage_known": true
+          }
+        ],
+        "intent": "track_refund",
+        "confidence": "high",
+        "valid": true,
+        "needs_human": false,
+        "decided_by": "ai",
+        "prompt_tokens": 548,
+        "completion_tokens": 49,
+        "latency_ms": 7339.0
+      },
+      {
+        "ticket_id": "DEV-15",
+        "elapsed_ms": 53191.84460001998,
+        "cache_hit": false,
+        "attempts": [
+          {
+            "id": "f0076c073de64cf597cbcb36ebbf851c",
+            "started": 1797764600.027405,
+            "finished": 1797764601.0687063,
+            "status": "success",
+            "prompt_tokens": 548,
+            "completion_tokens": 48,
+            "usage_known": true
+          }
+        ],
+        "intent": "change_shipping_address",
+        "confidence": "high",
+        "valid": true,
+        "needs_human": false,
+        "decided_by": "ai",
+        "prompt_tokens": 548,
+        "completion_tokens": 48,
+        "latency_ms": 53188.5
+      },
+      {
+        "ticket_id": "DEV-16",
+        "elapsed_ms": 7140.639999997802,
+        "cache_hit": false,
+        "attempts": [
+          {
+            "id": "4a06a35418c342e48513da1754c1189c",
+            "started": 1797764607.5370321,
+            "finished": 1797764608.223397,
+            "status": "success",
+            "prompt_tokens": 546,
+            "completion_tokens": 51,
+            "usage_known": true
+          }
+        ],
+        "intent": "change_shipping_address",
+        "confidence": "high",
+        "valid": true,
+        "needs_human": false,
+        "decided_by": "ai",
+        "prompt_tokens": 546,
+        "completion_tokens": 51,
+        "latency_ms": 7137.2
+      },
+      {
+        "ticket_id": "DEV-17",
+        "elapsed_ms": 52373.446199984755,
+        "cache_hit": false,
+        "attempts": [
+          {
+            "id": "efc90a91759b442f9f004b4931fd9dda",
+            "started": 1797764660.1296191,
+            "finished": 1797764660.6117802,
+            "status": "success",
+            "prompt_tokens": 546,
+            "completion_tokens": 39,
+            "usage_known": true
+          }
+        ],
+        "intent": "set_up_shipping_address",
+        "confidence": "high",
+        "valid": true,
+        "needs_human": false,
+        "decided_by": "ai",
+        "prompt_tokens": 546,
+        "completion_tokens": 39,
+        "latency_ms": 52370.1
+      },
+      {
+        "ticket_id": "DEV-18",
+        "elapsed_ms": 7454.018599994015,
+        "cache_hit": false,
+        "attempts": [
+          {
+            "id": "59de4f99d62a4d40b5a11c6cc39992fe",
+            "started": 1797764667.6390524,
+            "finished": 1797764668.079715,
+            "status": "success",
+            "prompt_tokens": 544,
+            "completion_tokens": 39,
+            "usage_known": true
+          }
+        ],
+        "intent": "set_up_shipping_address",
+        "confidence": "high",
+        "valid": true,
+        "needs_human": false,
+        "decided_by": "ai",
+        "prompt_tokens": 544,
+        "completion_tokens": 39,
+        "latency_ms": 7450.5
+      },
+      {
+        "ticket_id": "DEV-19",
+        "elapsed_ms": 52667.31990000699,
+        "cache_hit": false,
+        "attempts": [
+          {
+            "id": "6a8ee953767446b58909ed2eac21a615",
+            "started": 1797764720.2315567,
+            "finished": 1797764720.7586493,
+            "status": "success",
+            "prompt_tokens": 546,
+            "completion_tokens": 35,
+            "usage_known": true
+          }
+        ],
+        "intent": "delivery_options",
+        "confidence": "high",
+        "valid": true,
+        "needs_human": false,
+        "decided_by": "ai",
+        "prompt_tokens": 546,
+        "completion_tokens": 35,
+        "latency_ms": 52660.8
+      },
+      {
+        "ticket_id": "DEV-20",
+        "elapsed_ms": 7596.231899980921,
+        "cache_hit": false,
+        "attempts": [
+          {
+            "id": "08094a246c86435b8c4b33ea91c8e2af",
+            "started": 1797764727.7415855,
+            "finished": 1797764728.3683872,
+            "status": "success",
+            "prompt_tokens": 544,
+            "completion_tokens": 35,
+            "usage_known": true
+          }
+        ],
+        "intent": "delivery_options",
+        "confidence": "high",
+        "valid": true,
+        "needs_human": false,
+        "decided_by": "ai",
+        "prompt_tokens": 544,
+        "completion_tokens": 35,
+        "latency_ms": 7590.2
+      },
+      {
+        "ticket_id": "DEV-21",
+        "elapsed_ms": 52503.0728999991,
+        "cache_hit": false,
+        "attempts": [
+          {
+            "id": "ff01021ca1734f8d8543c3911b17187d",
+            "started": 1797764780.3337255,
+            "finished": 1797764780.8982635,
+            "status": "success",
+            "prompt_tokens": 547,
+            "completion_tokens": 50,
+            "usage_known": true
+          }
+        ],
+        "intent": "delivery_period",
+        "confidence": "high",
+        "valid": true,
+        "needs_human": false,
+        "decided_by": "ai",
+        "prompt_tokens": 547,
+        "completion_tokens": 50,
+        "latency_ms": 52499.5
+      },
+      {
+        "ticket_id": "DEV-22",
+        "elapsed_ms": 7532.197000022279,
+        "cache_hit": false,
+        "attempts": [
+          {
+            "id": "009c0d9975e94256bf3070f4255cf389",
+            "started": 1797764787.843709,
+            "finished": 1797764788.4429243,
+            "status": "success",
+            "prompt_tokens": 545,
+            "completion_tokens": 45,
+            "usage_known": true
+          }
+        ],
+        "intent": "track_order",
+        "confidence": "high",
+        "valid": true,
+        "needs_human": false,
+        "decided_by": "ai",
+        "prompt_tokens": 545,
+        "completion_tokens": 45,
+        "latency_ms": 7528.3
+      },
+      {
+        "ticket_id": "DEV-23",
+        "elapsed_ms": 53057.752799999435,
+        "cache_hit": false,
+        "attempts": [
+          {
+            "id": "20f9ad76dfd84dcf81f190bae69f9ffd",
+            "started": 1797764840.43566,
+            "finished": 1797764841.5148764,
+            "status": "success",
+            "prompt_tokens": 547,
+            "completion_tokens": 51,
+            "usage_known": true
+          }
+        ],
+        "intent": "check_cancellation_fee",
+        "confidence": "high",
+        "valid": true,
+        "needs_human": false,
+        "decided_by": "ai",
+        "prompt_tokens": 547,
+        "completion_tokens": 51,
+        "latency_ms": 53053.5
+      },
+      {
+        "ticket_id": "DEV-24",
+        "elapsed_ms": 7001.262400008272,
+        "cache_hit": false,
+        "attempts": [
+          {
+            "id": "7bbb1e94d5e94655a7a5c4045d06e8d3",
+            "started": 1797764847.948784,
+            "finished": 1797764848.5315304,
+            "status": "success",
+            "prompt_tokens": 543,
+            "completion_tokens": 47,
+            "usage_known": true
+          }
+        ],
+        "intent": "check_cancellation_fee",
+        "confidence": "high",
+        "valid": true,
+        "needs_human": false,
+        "decided_by": "ai",
+        "prompt_tokens": 543,
+        "completion_tokens": 47,
+        "latency_ms": 6997.8
+      },
+      {
+        "ticket_id": "DEV-25",
+        "elapsed_ms": 52596.6766999918,
+        "cache_hit": false,
+        "attempts": [
+          {
+            "id": "3010a632ebf1484a9d118b2fe2feff9f",
+            "started": 1797764900.5407271,
+            "finished": 1797764901.142016,
+            "status": "success",
+            "prompt_tokens": 542,
+            "completion_tokens": 54,
+            "usage_known": true
+          }
+        ],
+        "intent": "OTHER",
+        "confidence": "low",
+        "valid": true,
+        "needs_human": true,
+        "decided_by": "ai",
+        "prompt_tokens": 542,
+        "completion_tokens": 54,
+        "latency_ms": 52592.7
+      },
+      {
+        "ticket_id": "DEV-26",
+        "elapsed_ms": 7384.399800008396,
+        "cache_hit": false,
+        "attempts": [
+          {
+            "id": "f2178177457b4634ac31d5549426564a",
+            "started": 1797764908.0509653,
+            "finished": 1797764908.5400424,
+            "status": "success",
+            "prompt_tokens": 546,
+            "completion_tokens": 45,
+            "usage_known": true
+          }
+        ],
+        "intent": "OTHER",
+        "confidence": "high",
+        "valid": true,
+        "needs_human": true,
+        "decided_by": "ai",
+        "prompt_tokens": 546,
+        "completion_tokens": 45,
+        "latency_ms": 7380.7
+      },
+      {
+        "ticket_id": "DEV-27",
+        "elapsed_ms": 52690.56550000096,
+        "cache_hit": false,
+        "attempts": [
+          {
+            "id": "6ca2c1cc4c184a6492e696c5addc9bc4",
+            "started": 1797764960.6428776,
+            "finished": 1797764961.244012,
+            "status": "success",
+            "prompt_tokens": 544,
+            "completion_tokens": 56,
+            "usage_known": true
+          }
+        ],
+        "intent": "OTHER",
+        "confidence": "low",
+        "valid": true,
+        "needs_human": true,
+        "decided_by": "ai",
+        "prompt_tokens": 544,
+        "completion_tokens": 56,
+        "latency_ms": 52686.7
+      },
+      {
+        "ticket_id": "DEV-28",
+        "elapsed_ms": 7362.009500007844,
+        "cache_hit": false,
+        "attempts": [
+          {
+            "id": "a6b1885f05df40bfb1dfdb640250aacb",
+            "started": 1797764968.1530263,
+            "finished": 1797764968.6201212,
+            "status": "success",
+            "prompt_tokens": 546,
+            "completion_tokens": 43,
+            "usage_known": true
+          }
+        ],
+        "intent": "OTHER",
+        "confidence": "high",
+        "valid": true,
+        "needs_human": true,
+        "decided_by": "ai",
+        "prompt_tokens": 546,
+        "completion_tokens": 43,
+        "latency_ms": 7358.2
+      },
+      {
+        "ticket_id": "DEV-29",
+        "elapsed_ms": 52706.74130000407,
+        "cache_hit": false,
+        "attempts": [
+          {
+            "id": "1392b8fcbd6146f4930931e0c27ace91",
+            "started": 1797765020.7450416,
+            "finished": 1797765021.3405695,
+            "status": "success",
+            "prompt_tokens": 547,
+            "completion_tokens": 46,
+            "usage_known": true
+          }
+        ],
+        "intent": "OTHER",
+        "confidence": "high",
+        "valid": true,
+        "needs_human": true,
+        "decided_by": "ai",
+        "prompt_tokens": 547,
+        "completion_tokens": 46,
+        "latency_ms": 52703.2
+      },
+      {
+        "ticket_id": "DEV-30",
+        "elapsed_ms": 7621.566899993923,
+        "cache_hit": false,
+        "attempts": [
+          {
+            "id": "f9de5f4f3e9040c89c64c9adf238c09e",
+            "started": 1797765028.25528,
+            "finished": 1797765028.9753654,
+            "status": "success",
+            "prompt_tokens": 543,
+            "completion_tokens": 67,
+            "usage_known": true
+          }
+        ],
+        "intent": "OTHER",
+        "confidence": "low",
+        "valid": true,
+        "needs_human": true,
+        "decided_by": "ai",
+        "prompt_tokens": 543,
+        "completion_tokens": 67,
+        "latency_ms": 7618.1
+      }
+    ],
+    "v5-refined-fewshot": [
+      {
+        "ticket_id": "DEV-01",
+        "elapsed_ms": 60222.89340000134,
+        "cache_hit": false,
+        "attempts": [
+          {
+            "id": "b929fc6e9a97440481c8bdc48f057cd4",
+            "started": 1797765088.3576589,
+            "finished": 1797765089.2170763,
+            "status": "success",
+            "prompt_tokens": 654,
+            "completion_tokens": 36,
+            "usage_known": true
+          }
+        ],
+        "intent": "cancel_order",
+        "confidence": "high",
+        "valid": true,
+        "needs_human": false,
+        "decided_by": "ai",
+        "prompt_tokens": 654,
+        "completion_tokens": 36,
+        "latency_ms": 60219.4
+      },
+      {
+        "ticket_id": "DEV-02",
+        "elapsed_ms": 59822.09359999979,
+        "cache_hit": false,
+        "attempts": [
+          {
+            "id": "640f6c51e3034ebaa9fbf92ac87b4785",
+            "started": 1797765148.4605436,
+            "finished": 1797765149.0564125,
+            "status": "success",
+            "prompt_tokens": 652,
+            "completion_tokens": 43,
+            "usage_known": true
+          }
+        ],
+        "intent": "cancel_order",
+        "confidence": "high",
+        "valid": true,
+        "needs_human": false,
+        "decided_by": "ai",
+        "prompt_tokens": 652,
+        "completion_tokens": 43,
+        "latency_ms": 59818.4
+      },
+      {
+        "ticket_id": "DEV-03",
+        "elapsed_ms": 60352.135799999814,
+        "cache_hit": false,
+        "attempts": [
+          {
+            "id": "e7969dff2a60416d90a645450f0a3e32",
+            "started": 1797765208.5630665,
+            "finished": 1797765209.4224591,
+            "status": "success",
+            "prompt_tokens": 657,
+            "completion_tokens": 38,
+            "usage_known": true
+          }
+        ],
+        "intent": "change_order",
+        "confidence": "high",
+        "valid": true,
+        "needs_human": false,
+        "decided_by": "ai",
+        "prompt_tokens": 657,
+        "completion_tokens": 38,
+        "latency_ms": 60348.1
+      },
+      {
+        "ticket_id": "DEV-04",
+        "elapsed_ms": 59687.16550001409,
+        "cache_hit": false,
+        "attempts": [
+          {
+            "id": "c10c8046db014fa3946c20364f1bcccc",
+            "started": 1797765268.6654103,
+            "finished": 1797765269.1278577,
+            "status": "success",
+            "prompt_tokens": 657,
+            "completion_tokens": 39,
+            "usage_known": true
+          }
+        ],
+        "intent": "change_order",
+        "confidence": "high",
+        "valid": true,
+        "needs_human": false,
+        "decided_by": "ai",
+        "prompt_tokens": 657,
+        "completion_tokens": 39,
+        "latency_ms": 59683.3
+      },
+      {
+        "ticket_id": "DEV-05",
+        "elapsed_ms": 60197.289199975785,
+        "cache_hit": false,
+        "attempts": [
+          {
+            "id": "d20b4d718cad421fa492e7a8599afd3e",
+            "started": 1797765328.7680655,
+            "finished": 1797765329.3404958,
+            "status": "success",
+            "prompt_tokens": 647,
+            "completion_tokens": 41,
+            "usage_known": true
+          }
+        ],
+        "intent": "place_order",
+        "confidence": "high",
+        "valid": true,
+        "needs_human": false,
+        "decided_by": "ai",
+        "prompt_tokens": 647,
+        "completion_tokens": 41,
+        "latency_ms": 60193.6
+      },
+      {
+        "ticket_id": "DEV-06",
+        "elapsed_ms": 60007.50369997695,
+        "cache_hit": false,
+        "attempts": [
+          {
+            "id": "ef39d35d0ba44a32b2c35281b1a278e0",
+            "started": 1797765388.8700256,
+            "finished": 1797765389.359911,
+            "status": "success",
+            "prompt_tokens": 650,
+            "completion_tokens": 38,
+            "usage_known": true
+          }
+        ],
+        "intent": "place_order",
+        "confidence": "high",
+        "valid": true,
+        "needs_human": false,
+        "decided_by": "ai",
+        "prompt_tokens": 650,
+        "completion_tokens": 38,
+        "latency_ms": 60001.7
+      },
+      {
+        "ticket_id": "DEV-07",
+        "elapsed_ms": 60083.12610001303,
+        "cache_hit": false,
+        "attempts": [
+          {
+            "id": "a87b7abf87f4443a932b0fd3eec3157e",
+            "started": 1797765448.974148,
+            "finished": 1797765449.4620466,
+            "status": "success",
+            "prompt_tokens": 660,
+            "completion_tokens": 35,
+            "usage_known": true
+          }
+        ],
+        "intent": "track_order",
+        "confidence": "high",
+        "valid": true,
+        "needs_human": false,
+        "decided_by": "ai",
+        "prompt_tokens": 660,
+        "completion_tokens": 35,
+        "latency_ms": 60079.2
+      },
+      {
+        "ticket_id": "DEV-08",
+        "elapsed_ms": 59947.01630002237,
+        "cache_hit": false,
+        "attempts": [
+          {
+            "id": "d524fa0d3945409a9ab64f0c37653593",
+            "started": 1797765509.0791574,
+            "finished": 1797765509.4227242,
+            "status": "success",
+            "prompt_tokens": 655,
+            "completion_tokens": 40,
+            "usage_known": true
+          }
+        ],
+        "intent": "track_order",
+        "confidence": "high",
+        "valid": true,
+        "needs_human": false,
+        "decided_by": "ai",
+        "prompt_tokens": 655,
+        "completion_tokens": 40,
+        "latency_ms": 59943.5
+      },
+      {
+        "ticket_id": "DEV-09",
+        "elapsed_ms": 60351.395900011994,
+        "cache_hit": false,
+        "attempts": [
+          {
+            "id": "8c711ba2aa0543b1b655a848dc51cfc9",
+            "started": 1797765569.1817393,
+            "finished": 1797765569.7895665,
+            "status": "success",
+            "prompt_tokens": 656,
+            "completion_tokens": 53,
+            "usage_known": true
+          }
+        ],
+        "intent": "check_refund_policy",
+        "confidence": "high",
+        "valid": true,
+        "needs_human": false,
+        "decided_by": "ai",
+        "prompt_tokens": 656,
+        "completion_tokens": 53,
+        "latency_ms": 60347.6
+      },
+      {
+        "ticket_id": "DEV-10",
+        "elapsed_ms": 61190.5240000051,
+        "cache_hit": false,
+        "attempts": [
+          {
+            "id": "37d6d0c0aefa46d7bc004f1e83524023",
+            "started": 1797765629.2841287,
+            "finished": 1797765630.997199,
+            "status": "success",
+            "prompt_tokens": 654,
+            "completion_tokens": 65,
+            "usage_known": true
+          }
+        ],
+        "intent": "check_refund_policy",
+        "confidence": "high",
+        "valid": true,
+        "needs_human": false,
+        "decided_by": "ai",
+        "prompt_tokens": 654,
+        "completion_tokens": 65,
+        "latency_ms": 61186.1
+      },
+      {
+        "ticket_id": "DEV-11",
+        "elapsed_ms": 59147.44470000733,
+        "cache_hit": false,
+        "attempts": [
+          {
+            "id": "3b5488626f254cd6bace5834804ac08a",
+            "started": 1797765689.3863585,
+            "finished": 1797765690.160682,
+            "status": "success",
+            "prompt_tokens": 651,
+            "completion_tokens": 45,
+            "usage_known": true
+          }
+        ],
+        "intent": "get_refund",
+        "confidence": "high",
+        "valid": true,
+        "needs_human": false,
+        "decided_by": "ai",
+        "prompt_tokens": 651,
+        "completion_tokens": 45,
+        "latency_ms": 59143.7
+      },
+      {
+        "ticket_id": "DEV-12",
+        "elapsed_ms": 59867.42020002566,
+        "cache_hit": false,
+        "attempts": [
+          {
+            "id": "e5060abe62bc4cd89988a437fb928e6b",
+            "started": 1797765749.4888446,
+            "finished": 1797765750.0422845,
+            "status": "success",
+            "prompt_tokens": 653,
+            "completion_tokens": 49,
+            "usage_known": true
+          }
+        ],
+        "intent": "track_refund",
+        "confidence": "high",
+        "valid": true,
+        "needs_human": false,
+        "decided_by": "ai",
+        "prompt_tokens": 653,
+        "completion_tokens": 49,
+        "latency_ms": 59862.9
+      },
+      {
+        "ticket_id": "DEV-13",
+        "elapsed_ms": 60473.2732999837,
+        "cache_hit": false,
+        "attempts": [
+          {
+            "id": "a0f4529eda084b35aec91e7033ef7524",
+            "started": 1797765809.5913918,
+            "finished": 1797765810.533821,
+            "status": "success",
+            "prompt_tokens": 654,
+            "completion_tokens": 46,
+            "usage_known": true
+          }
+        ],
+        "intent": "track_refund",
+        "confidence": "high",
+        "valid": true,
+        "needs_human": false,
+        "decided_by": "ai",
+        "prompt_tokens": 654,
+        "completion_tokens": 46,
+        "latency_ms": 60469.5
+      },
+      {
+        "ticket_id": "DEV-14",
+        "elapsed_ms": 60159.83950000373,
+        "cache_hit": false,
+        "attempts": [
+          {
+            "id": "573df77c2753451eb436171136023a86",
+            "started": 1797765869.6948059,
+            "finished": 1797765870.7104378,
+            "status": "success",
+            "prompt_tokens": 655,
+            "completion_tokens": 44,
+            "usage_known": true
+          }
+        ],
+        "intent": "track_refund",
+        "confidence": "high",
+        "valid": true,
+        "needs_human": false,
+        "decided_by": "ai",
+        "prompt_tokens": 655,
+        "completion_tokens": 44,
+        "latency_ms": 60156.2
+      },
+      {
+        "ticket_id": "DEV-15",
+        "elapsed_ms": 59940.570699982345,
+        "cache_hit": false,
+        "attempts": [
+          {
+            "id": "0598754498c744ed8491de4993066b69",
+            "started": 1797765929.7971785,
+            "finished": 1797765930.664242,
+            "status": "success",
+            "prompt_tokens": 655,
+            "completion_tokens": 45,
+            "usage_known": true
+          }
+        ],
+        "intent": "change_shipping_address",
+        "confidence": "high",
+        "valid": true,
+        "needs_human": false,
+        "decided_by": "ai",
+        "prompt_tokens": 655,
+        "completion_tokens": 45,
+        "latency_ms": 59936.1
+      },
+      {
+        "ticket_id": "DEV-16",
+        "elapsed_ms": 59652.35190000385,
+        "cache_hit": false,
+        "attempts": [
+          {
+            "id": "72c655e50a4c4f6c9d8e0570945045b4",
+            "started": 1797765989.8993268,
+            "finished": 1797765990.330197,
+            "status": "success",
+            "prompt_tokens": 653,
+            "completion_tokens": 41,
+            "usage_known": true
+          }
+        ],
+        "intent": "change_shipping_address",
+        "confidence": "high",
+        "valid": true,
+        "needs_human": false,
+        "decided_by": "ai",
+        "prompt_tokens": 653,
+        "completion_tokens": 41,
+        "latency_ms": 59646.9
+      },
+      {
+        "ticket_id": "DEV-17",
+        "elapsed_ms": 61038.4756999847,
+        "cache_hit": false,
+        "attempts": [
+          {
+            "id": "96465ddc75154282829d960b7afbca1e",
+            "started": 1797766050.0020707,
+            "finished": 1797766051.3868241,
+            "status": "success",
+            "prompt_tokens": 653,
+            "completion_tokens": 41,
+            "usage_known": true
+          }
+        ],
+        "intent": "set_up_shipping_address",
+        "confidence": "high",
+        "valid": true,
+        "needs_human": false,
+        "decided_by": "ai",
+        "prompt_tokens": 653,
+        "completion_tokens": 41,
+        "latency_ms": 61034.7
+      },
+      {
+        "ticket_id": "DEV-18",
+        "elapsed_ms": 59357.4466999853,
+        "cache_hit": false,
+        "attempts": [
+          {
+            "id": "f8119a33c5cd43baa39d35bb7e0a10dc",
+            "started": 1797766110.1041095,
+            "finished": 1797766110.7599027,
+            "status": "success",
+            "prompt_tokens": 651,
+            "completion_tokens": 39,
+            "usage_known": true
+          }
+        ],
+        "intent": "set_up_shipping_address",
+        "confidence": "high",
+        "valid": true,
+        "needs_human": false,
+        "decided_by": "ai",
+        "prompt_tokens": 651,
+        "completion_tokens": 39,
+        "latency_ms": 59353.7
+      },
+      {
+        "ticket_id": "DEV-19",
+        "elapsed_ms": 60251.66410001111,
+        "cache_hit": false,
+        "attempts": [
+          {
+            "id": "80fc2f2159634fd383741f8ce55b6dd5",
+            "started": 1797766170.2083154,
+            "finished": 1797766171.025087,
+            "status": "success",
+            "prompt_tokens": 653,
+            "completion_tokens": 35,
+            "usage_known": true
+          }
+        ],
+        "intent": "delivery_options",
+        "confidence": "high",
+        "valid": true,
+        "needs_human": false,
+        "decided_by": "ai",
+        "prompt_tokens": 653,
+        "completion_tokens": 35,
+        "latency_ms": 60247.1
+      },
+      {
+        "ticket_id": "DEV-20",
+        "elapsed_ms": 60070.70539999404,
+        "cache_hit": false,
+        "attempts": [
+          {
+            "id": "9596162108f54198b061fc55290a836f",
+            "started": 1797766230.3109,
+            "finished": 1797766231.1112556,
+            "status": "success",
+            "prompt_tokens": 651,
+            "completion_tokens": 35,
+            "usage_known": true
+          }
+        ],
+        "intent": "delivery_options",
+        "confidence": "high",
+        "valid": true,
+        "needs_human": false,
+        "decided_by": "ai",
+        "prompt_tokens": 651,
+        "completion_tokens": 35,
+        "latency_ms": 60066.9
+      },
+      {
+        "ticket_id": "DEV-21",
+        "elapsed_ms": 59978.20850001881,
+        "cache_hit": false,
+        "attempts": [
+          {
+            "id": "ecdba638ee5440ecbe5364a80290605c",
+            "started": 1797766290.4142096,
+            "finished": 1797766291.1026597,
+            "status": "success",
+            "prompt_tokens": 654,
+            "completion_tokens": 41,
+            "usage_known": true
+          }
+        ],
+        "intent": "delivery_period",
+        "confidence": "high",
+        "valid": true,
+        "needs_human": false,
+        "decided_by": "ai",
+        "prompt_tokens": 654,
+        "completion_tokens": 41,
+        "latency_ms": 59974.3
+      },
+      {
+        "ticket_id": "DEV-22",
+        "elapsed_ms": 59974.32249999838,
+        "cache_hit": false,
+        "attempts": [
+          {
+            "id": "f82539f362fc45218593182b5be8a23f",
+            "started": 1797766350.5168798,
+            "finished": 1797766351.0959427,
+            "status": "success",
+            "prompt_tokens": 652,
+            "completion_tokens": 45,
+            "usage_known": true
+          }
+        ],
+        "intent": "track_order",
+        "confidence": "high",
+        "valid": true,
+        "needs_human": false,
+        "decided_by": "ai",
+        "prompt_tokens": 652,
+        "completion_tokens": 45,
+        "latency_ms": 59970.7
+      },
+      {
+        "ticket_id": "DEV-23",
+        "elapsed_ms": 60023.79750000546,
+        "cache_hit": false,
+        "attempts": [
+          {
+            "id": "bf2cb78ab6ec4f78bff16c352a950651",
+            "started": 1797766410.6217537,
+            "finished": 1797766411.1338322,
+            "status": "success",
+            "prompt_tokens": 654,
+            "completion_tokens": 56,
+            "usage_known": true
+          }
+        ],
+        "intent": "check_cancellation_fee",
+        "confidence": "high",
+        "valid": true,
+        "needs_human": false,
+        "decided_by": "ai",
+        "prompt_tokens": 654,
+        "completion_tokens": 56,
+        "latency_ms": 60020.1
+      },
+      {
+        "ticket_id": "DEV-24",
+        "elapsed_ms": 60031.963499990525,
+        "cache_hit": false,
+        "attempts": [
+          {
+            "id": "95733ed68b004fe18d2492414552f3d2",
+            "started": 1797766470.7243364,
+            "finished": 1797766471.1802883,
+            "status": "success",
+            "prompt_tokens": 650,
+            "completion_tokens": 47,
+            "usage_known": true
+          }
+        ],
+        "intent": "check_cancellation_fee",
+        "confidence": "high",
+        "valid": true,
+        "needs_human": false,
+        "decided_by": "ai",
+        "prompt_tokens": 650,
+        "completion_tokens": 47,
+        "latency_ms": 60028.3
+      },
+      {
+        "ticket_id": "DEV-25",
+        "elapsed_ms": 59975.84129997995,
+        "cache_hit": false,
+        "attempts": [
+          {
+            "id": "e374ae453eaf46d08191d26fa6324de3",
+            "started": 1797766530.8268714,
+            "finished": 1797766531.1703093,
+            "status": "success",
+            "prompt_tokens": 649,
+            "completion_tokens": 42,
+            "usage_known": true
+          }
+        ],
+        "intent": "OTHER",
+        "confidence": "high",
+        "valid": true,
+        "needs_human": true,
+        "decided_by": "ai",
+        "prompt_tokens": 649,
+        "completion_tokens": 42,
+        "latency_ms": 59972.2
+      },
+      {
+        "ticket_id": "DEV-26",
+        "elapsed_ms": 60243.54070000118,
+        "cache_hit": false,
+        "attempts": [
+          {
+            "id": "165ffc5a18064626896ec561858d21ad",
+            "started": 1797766590.9291835,
+            "finished": 1797766591.434881,
+            "status": "success",
+            "prompt_tokens": 653,
+            "completion_tokens": 51,
+            "usage_known": true
+          }
+        ],
+        "intent": "OTHER",
+        "confidence": "high",
+        "valid": true,
+        "needs_human": true,
+        "decided_by": "ai",
+        "prompt_tokens": 653,
+        "completion_tokens": 51,
+        "latency_ms": 60239.6
+      },
+      {
+        "ticket_id": "DEV-27",
+        "elapsed_ms": 60213.87799998047,
+        "cache_hit": false,
+        "attempts": [
+          {
+            "id": "150f480a38394c7f8f2c1d65b736cde1",
+            "started": 1797766651.0347095,
+            "finished": 1797766651.663818,
+            "status": "success",
+            "prompt_tokens": 651,
+            "completion_tokens": 56,
+            "usage_known": true
+          }
+        ],
+        "intent": "OTHER",
+        "confidence": "low",
+        "valid": true,
+        "needs_human": true,
+        "decided_by": "ai",
+        "prompt_tokens": 651,
+        "completion_tokens": 56,
+        "latency_ms": 60209.9
+      },
+      {
+        "ticket_id": "DEV-28",
+        "elapsed_ms": 59936.67369999457,
+        "cache_hit": false,
+        "attempts": [
+          {
+            "id": "8192bc2f34c84f0db10d71d34be7738e",
+            "started": 1797766711.1371424,
+            "finished": 1797766711.6154015,
+            "status": "success",
+            "prompt_tokens": 653,
+            "completion_tokens": 50,
+            "usage_known": true
+          }
+        ],
+        "intent": "OTHER",
+        "confidence": "low",
+        "valid": true,
+        "needs_human": true,
+        "decided_by": "ai",
+        "prompt_tokens": 653,
+        "completion_tokens": 50,
+        "latency_ms": 59932.7
+      },
+      {
+        "ticket_id": "DEV-29",
+        "elapsed_ms": 60175.15620001359,
+        "cache_hit": false,
+        "attempts": [
+          {
+            "id": "a30edb31881949cb9be338192df44ba0",
+            "started": 1797766771.239997,
+            "finished": 1797766771.8043292,
+            "status": "success",
+            "prompt_tokens": 654,
+            "completion_tokens": 46,
+            "usage_known": true
+          }
+        ],
+        "intent": "OTHER",
+        "confidence": "high",
+        "valid": true,
+        "needs_human": true,
+        "decided_by": "ai",
+        "prompt_tokens": 654,
+        "completion_tokens": 46,
+        "latency_ms": 60171.2
+      },
+      {
+        "ticket_id": "DEV-30",
+        "elapsed_ms": 60012.049500015564,
+        "cache_hit": false,
+        "attempts": [
+          {
+            "id": "39580bf8f5e74622847efd1d507537c4",
+            "started": 1797766831.3451633,
+            "finished": 1797766831.830738,
+            "status": "success",
+            "prompt_tokens": 650,
+            "completion_tokens": 61,
+            "usage_known": true
+          }
+        ],
+        "intent": "OTHER",
+        "confidence": "low",
+        "valid": true,
+        "needs_human": true,
+        "decided_by": "ai",
+        "prompt_tokens": 650,
+        "completion_tokens": 61,
+        "latency_ms": 60007.5
+      }
+    ]
+  },
+  "selection": "v4-refined-zero"
+}

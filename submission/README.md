@@ -1,0 +1,9 @@
+# TicketSense academic submission
+
+Open `TicketSense_Final.ipynb` with saved outputs. W1 follows the DEV comparison and W2 follows the measured TEST reports. The closing summary uses the first official audit. Both the 85% classification target (`50/60`, `83.33%`) and 80% original action target (`11/32`, `34.375%`) were missed. The separate remediation audit (`26/32`, `81.25%`) reuses previously audited scenarios and is non-independent.
+
+**Final architecture decision (2026-12-21):** The original `v1-zero` LLM classifier and guarded `LARGE` ReAct agent remain the academic reference architecture. The experimental frozen TF-IDF SVM (`120/120` same-corpus Bitext; `46/130` / `35.38%` external synthetic challenge; `13/26` unsafe adversarial admissions) is **rejected for operational routing** and retained strictly as a research mode that cannot execute real business mutations. See `docs/final_project_closure.md`.
+
+The submission preserves the LLM implementation. The final reporting cells use historical measurements from several sessions. The API record includes four offline tests, one genuine live happy path and two demonstrations (`5/5`). The summary was rendered offline; **no fresh live clean-kernel Run All is claimed**. See `phase12_metrics.json` for cumulative costs and separate supplementary progress (`86/120` paired `SMALL` checkpoint; `REV-087`–`REV-120` quota-blocked until `2026-12-22 18:07:16 IST`).
+
+Python 3.13.7 and direct dependencies are listed in `requirements.txt` for review. Running initialization can install missing packages, load Bitext and contact Groq. Live execution requires a private `GROQ_API_KEY`, the approved model limits and multiple quota windows. Never publish the key. Do not rerun completed evaluations for review. Private caches, external regression harnesses, course PDFs and the experimental portfolio are excluded.

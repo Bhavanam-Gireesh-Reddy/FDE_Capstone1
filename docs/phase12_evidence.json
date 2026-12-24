@@ -1,0 +1,38 @@
+{
+  "cache": "b644bd50cf387be316f7992465c1af8bc6c4e624fdea514499601ff3584c48ae",
+  "events": "4ba76a9998064a6dc6a28c34455360a668caa63c4add4dd160363f2e72a5ce2e",
+  "files": {
+    "ReferenceNotebookForTicketsense.ipynb": "e92ac4f003945988f71ff5487b3f13b27b9b107413112c834803cc3306ae5ee8",
+    "TicketSense_Final.ipynb": "110320390e65ce93529a916c8b9b318769173e1342c0884cb23a399b676c194e",
+    "inference_usage.json": "a5f645c04c379e9095a691ed4b99849406b7f5ac3e42d7064200d78b305da9b3",
+    "llm_cache.json": "1b9b1ea0b52815ed13d9aa0245f3460111fa85cfe68d9942f203d2e6d81885c5",
+    "main.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "phase10a_small_benchmark.md": "236e2cab410c798e5cf377bea7496b0ad778bec131ba45962703a076555c52d0",
+    "phase10b_large_benchmark.md": "748cbba3251e21331066ea4639fe3b07ecee159c2bc8c4a8d71d0d387dbfe985",
+    "phase11_api_checkpoint.json": "6a14eac5e3ede1396851926a18078d8ee42ea366b5180f73f872171b2ed600c4",
+    "phase11d_paired_checkpoint.json": "ff3a1e026e74b481480372e6a307d0c795f91c14bdb9bb34236547d08021cbe3",
+    "phase9_completion.md": "0a0591f3a59cfc699bc15751ad702d88b9836f3fc5865efc2eb7cbe33a65c258",
+    "phase9a_remediation.md": "97cfcc076308020b763ee5087240247b9795468386e80c8c74e40fa27a7c5d31",
+    "phase9b_9c_completion.md": "819bced8e28cad2207b93c45645c4d5ab3b8388da6b4f84f1c6a2d218ce81d30",
+    "phase9d_optimization.md": "3d7a31923c7ba7092badef2828534faf5c9d1e57898a32e4178472bccfa44232",
+    "phase9e_live_validation.md": "087eaad8139662ee9c6256288caa85b017f739593c4e30e2e7db453a4ff573ea"
+  },
+  "holdout": "7c45dd26ff154d3733ea79907191b5d9f7b680da45cded3f522b504aea9750c0",
+  "prefix": "eeb5ed4c56e816be907daf3aebedf95f2888c5b3bb5458d4fa26b18bc1692201",
+  "protected": {
+    "ReferenceNotebookForTicketsense.ipynb": "e92ac4f003945988f71ff5487b3f13b27b9b107413112c834803cc3306ae5ee8",
+    "TicketSense_Final.ipynb": "110320390e65ce93529a916c8b9b318769173e1342c0884cb23a399b676c194e",
+    "phase10a_small_checkpoint.json": "dc14e944d4dbeb4ddd8ac0ebf79d1fb5d803eb995f8a9943c11a084dddfee112",
+    "phase10b_large_checkpoint.json": "5b85cdc1c7fd2fd92d5c9cd913fe1e522a1c5ff847cb023a5fcd4b120a41d2f1",
+    "phase11_api_checkpoint.json": "6a14eac5e3ede1396851926a18078d8ee42ea366b5180f73f872171b2ed600c4",
+    "phase11d_dev_checkpoint.json": "802f8f146829fa21653afadefbcd8f9c40932b9a62cd5cb384d4c01f8d02afff",
+    "phase11d_grouped_independent_checkpoint.json": "f3f0885fbf497d6efd129760c8e5d9ed8fbadf9c30a6b122e26daa179128b403",
+    "phase11d_grouped_remediation_checkpoint.json": "ef14e8e3e0eb56e1cc8a05058918dc4682bd4147b93ea60dada1f4f8384b5d19",
+    "phase11d_grouped_svm.npz": "1980efbd4552cfd8480f43e2c34e32a355cc698d7a359da5a703307f36f34ff9",
+    "phase11d_grouped_svm_manifest.json": "2169d28dd776d8a7633036ecc2c56dc76b66b6ceacd29445170ad53e4086489d",
+    "phase11d_hybrid_results.json": "6cc8015bc24357b08f799bd1fe4d111f279bc8e1cf52e6bc7a45972796255f5f",
+    "phase11d_independent_checkpoint.json": "4791707865c0b844b820a6c3da4c4501b849d9d0705321c9ab8972d48126688e",
+    "phase3_dev_progress.json": "be7b28b1534023f1eb51be8c14f3bc9da509279f9ce711447f257c01e6f90cd7"
+  },
+  "remaining_keys": "04d73adee3487880d2f14f53b63cd80d8ae7cb95ffd61675d2d3a22e37c9ff8c"
+}
