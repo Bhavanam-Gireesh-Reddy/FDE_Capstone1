@@ -1,0 +1,58 @@
+[
+  {
+    "Path": "C:\\Users\\hp\\Downloads\\FDE_Capstone\\TicketSense_Final.ipynb",
+    "Hash": "3BF9AEBF5ACD73B9ACF4A0909ABEA3CB7B88BD0E168A903639578947658B03EC"
+  },
+  {
+    "Path": "C:\\Users\\hp\\Downloads\\FDE_Capstone\\ReferenceNotebookForTicketsense.ipynb",
+    "Hash": "E92AC4F003945988F71FF5487B3F13B27B9B107413112C834803CC3306AE5EE8"
+  },
+  {
+    "Path": "C:\\Users\\hp\\Downloads\\FDE_Capstone\\main.py",
+    "Hash": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "Path": "C:\\Users\\hp\\Downloads\\FDE_Capstone\\requirements.txt",
+    "Hash": "F4061240FA89818D21973F514F24FADF248515B9105996F1BE58A3A91C4E124F"
+  },
+  {
+    "Path": "C:\\Users\\hp\\Downloads\\FDE_Capstone\\docs\\phase10a_small_checkpoint.json",
+    "Hash": "DC14E944D4DBEB4DDD8AC0EBF79D1FB5D803EB995F8A9943C11A084DDDFEE112"
+  },
+  {
+    "Path": "C:\\Users\\hp\\Downloads\\FDE_Capstone\\tests\\phase7_offline.py",
+    "Hash": "25E9E4DF4FD57F541CDD80A067A8826449948A2282A39C6A56057941C476F8E7"
+  },
+  {
+    "Path": "C:\\Users\\hp\\Downloads\\FDE_Capstone\\tests\\phase9a_offline.py",
+    "Hash": "A41A30CD5D38DF257BBA121F78B2AF6BF76AB11A02674618D1D56804636A0012"
+  },
+  {
+    "Path": "C:\\Users\\hp\\Downloads\\FDE_Capstone\\tests\\phase9d_offline.py",
+    "Hash": "2ECADA77113A923E7CC8C5C5B8CEA159E4EBA287CAFBE7DDE3C2050B80290A79"
+  },
+  {
+    "Path": "C:\\Users\\hp\\Downloads\\FDE_Capstone\\tests\\task9_offline.py",
+    "Hash": "EB34193E7176C5AB2FE13E00D58E808F0E5113A69EC4E130016C9F6E2F7CD029"
+  },
+  {
+    "Path": "C:\\Users\\hp\\.codex\\visualizations\\2026\\12\\15\\01a279fb-d4e6-77b0-ba98-18beab59818d\\tmp\\phase9e_checkpoint.json",
+    "Hash": "38EF87D4AD3440E5C1EE0051B2F6F7DE9D6AAB44672D83D9A227AF1C93CE7AF5"
+  },
+  {
+    "Path": "C:\\Users\\hp\\.codex\\visualizations\\2026\\12\\15\\01a279fb-d4e6-77b0-ba98-18beab59818d\\tmp\\phase9e_run_manifest.json",
+    "Hash": "317BD553AD8A8BF2897D8F56DF14FB04C223FCD3A4188603379AA63FBA18769E"
+  },
+  {
+    "Path": "C:\\Users\\hp\\AppData\\Local\\Temp\\ticketsense_cache\\llm_cache.json",
+    "Hash": "0D039FE7E6F5B4CE4EC77F82829918E630C2D01E9C47AEBE070C03A03AAB98A6"
+  },
+  {
+    "Path": "C:\\Users\\hp\\AppData\\Local\\Temp\\ticketsense_cache\\inference_usage.json",
+    "Hash": "E0812FAA42315673D26E46D2087133234B2F9CE637B0A21C3E38C6ED57436DEF"
+  },
+  {
+    "Path": "C:\\Users\\hp\\AppData\\Local\\Temp\\ticketsense_cache\\phase3_dev_progress.json",
+    "Hash": "BE7B28B1534023F1EB51BE8C14F3BC9DA509279F9CE711447F257C01E6F90CD7"
+  }
+]
