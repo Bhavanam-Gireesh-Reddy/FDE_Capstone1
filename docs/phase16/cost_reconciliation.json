@@ -1,0 +1,194 @@
+{
+ "prices_usd_per_million": {
+  "openai/gpt-oss-20b": {
+   "input": 0.17,
+   "output": 0.36
+  },
+  "openai/gpt-oss-120b": {
+   "input": 0.33,
+   "output": 0.71
+  }
+ },
+ "groups": {
+  "Coursework: prompts, benchmarks, agents, API test (15-20 Dec)": {
+   "openai/gpt-oss-20b": {
+    "attempts": 175,
+    "successful": 172,
+    "failed_usage_unknown": 3,
+    "input_tokens": 78686,
+    "output_tokens": 8547,
+    "tokens": 87233,
+    "list_price_usd": 0.01645354
+   },
+   "openai/gpt-oss-120b": {
+    "attempts": 204,
+    "successful": 201,
+    "failed_usage_unknown": 3,
+    "input_tokens": 177511,
+    "output_tokens": 13371,
+    "tokens": 190882,
+    "list_price_usd": 0.06807204
+   },
+   "total": {
+    "attempts": 379,
+    "successful": 373,
+    "failed_usage_unknown": 6,
+    "input_tokens": 256197,
+    "output_tokens": 21918,
+    "tokens": 278115,
+    "list_price_usd": 0.08452558
+   }
+  },
+  "Research: extra prompt trials (20-21 Dec)": {
+   "openai/gpt-oss-20b": {
+    "attempts": 60,
+    "successful": 60,
+    "failed_usage_unknown": 0,
+    "input_tokens": 35972,
+    "output_tokens": 2718,
+    "tokens": 38690,
+    "list_price_usd": 0.00709372
+   },
+   "openai/gpt-oss-120b": {
+    "attempts": 0,
+    "successful": 0,
+    "failed_usage_unknown": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "tokens": 0,
+    "list_price_usd": 0.0
+   },
+   "total": {
+    "attempts": 60,
+    "successful": 60,
+    "failed_usage_unknown": 0,
+    "input_tokens": 35972,
+    "output_tokens": 2718,
+    "tokens": 38690,
+    "list_price_usd": 0.00709372
+   }
+  },
+  "Research: 120-ticket classifier comparison (21-22 Dec)": {
+   "openai/gpt-oss-20b": {
+    "attempts": 120,
+    "successful": 120,
+    "failed_usage_unknown": 0,
+    "input_tokens": 51368,
+    "output_tokens": 6158,
+    "tokens": 57526,
+    "list_price_usd": 0.01094944
+   },
+   "openai/gpt-oss-120b": {
+    "attempts": 0,
+    "successful": 0,
+    "failed_usage_unknown": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "tokens": 0,
+    "list_price_usd": 0.0
+   },
+   "total": {
+    "attempts": 120,
+    "successful": 120,
+    "failed_usage_unknown": 0,
+    "input_tokens": 51368,
+    "output_tokens": 6158,
+    "tokens": 57526,
+    "list_price_usd": 0.01094944
+   }
+  },
+  "Research: A1 live evaluation (23 Dec)": {
+   "openai/gpt-oss-20b": {
+    "attempts": 0,
+    "successful": 0,
+    "failed_usage_unknown": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "tokens": 0,
+    "list_price_usd": 0.0
+   },
+   "openai/gpt-oss-120b": {
+    "attempts": 73,
+    "successful": 73,
+    "failed_usage_unknown": 0,
+    "input_tokens": 61542,
+    "output_tokens": 5295,
+    "tokens": 66837,
+    "list_price_usd": 0.02406831
+   },
+   "total": {
+    "attempts": 73,
+    "successful": 73,
+    "failed_usage_unknown": 0,
+    "input_tokens": 61542,
+    "output_tokens": 5295,
+    "tokens": 66837,
+    "list_price_usd": 0.02406831
+   }
+  }
+ },
+ "all_live_inference": {
+  "openai/gpt-oss-20b": {
+   "attempts": 355,
+   "successful": 352,
+   "failed_usage_unknown": 3,
+   "input_tokens": 166026,
+   "output_tokens": 17423,
+   "tokens": 183449,
+   "list_price_usd": 0.0344967
+  },
+  "openai/gpt-oss-120b": {
+   "attempts": 277,
+   "successful": 274,
+   "failed_usage_unknown": 3,
+   "input_tokens": 239053,
+   "output_tokens": 18666,
+   "tokens": 257719,
+   "list_price_usd": 0.09214035
+  },
+  "total": {
+   "attempts": 632,
+   "successful": 626,
+   "failed_usage_unknown": 6,
+   "input_tokens": 405079,
+   "output_tokens": 36089,
+   "tokens": 441168,
+   "list_price_usd": 0.12663705
+  }
+ },
+ "failed_attempts": {
+  "legacy_429": 3,
+  "APIConnectionError": 3
+ },
+ "actual_charges": "Not known. No invoice or billing page was checked. The account used the free tier.",
+ "model_list_requests": "Not recorded in the usage record, because they use no tokens. The two final notebook runs on 23 December each made one.",
+ "projection": {
+  "warning": "Projections from test averages at list price. Not measured traffic. Kartly and its 5,000 tickets a day are fictional.",
+  "classifier_only_20b": {
+   "per_1000": 0.091393,
+   "per_5000": 0.456963,
+   "tokens_per_5000": 2401250
+  },
+  "classifier_only_120b": {
+   "per_1000": 0.180894,
+   "per_5000": 0.904469
+  },
+  "b0_agent_120b": {
+   "per_1000_agent_tickets": 0.901577,
+   "tokens_per_agent_ticket": 2548.3,
+   "calls_per_agent_ticket": 2.19
+  }
+ },
+ "capacity": {
+  "observed_free_tier_per_model": {
+   "requests_per_day": 100,
+   "tokens_per_day": 200000
+  },
+  "local_guard_per_model": {
+   "requests_per_24h": 90,
+   "tokens_per_24h": 180000
+  },
+  "most_classifications_per_day_by_tokens": 416,
+  "most_classifications_per_day_by_requests": 100
+ }
+}

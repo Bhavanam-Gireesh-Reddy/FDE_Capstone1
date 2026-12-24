@@ -1,0 +1,10 @@
+node_modules/
+.next/
+out/
+coverage/
+.npm-cache/
+*.tsbuildinfo
+.env.local
+.env.*.local
+next-env.d.ts
+.browser-profile/

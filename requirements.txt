@@ -1,0 +1,19 @@
+# Direct dependencies for the existing Python 3.13.7 workspace.
+# Environment snapshot, not a complete transitive lock or compatibility guarantee.
+# Official notebook dependencies
+openai==3.69.1
+datasets==5.2.0
+fastapi==0.168.1
+httpx==0.29.0
+pydantic==2.14.4
+
+# Local notebook configuration and kernel
+python-dotenv==1.2.4
+ipykernel==7.4.0
+
+# Offline packaging and experimental portfolio classifier
+nbformat==5.11.1
+numpy==2.5.5
+
+# Loopback portfolio service
+uvicorn==0.57.0

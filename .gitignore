@@ -1,0 +1,55 @@
+# Local credentials and private configuration
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+credentials*.json
+secrets*.json
+secrets*.yaml
+secrets*.yml
+secrets.toml
+.secrets/
+.aws/
+
+# Existing environment and common alternatives
+.FDE_Capstone/
+.venv/
+venv/
+
+# Course materials: keep local; publication requires permission
+references/
+/ReferenceNotebookForTicketsense.ipynb
+
+# Python, notebook and test caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local inference, dataset and evaluation artifacts
+.cache/
+llm_cache.json
+llm_cache.json.tmp
+inference_usage.json
+inference_usage.json.tmp
+phase3_dev_progress.json
+phase3_dev_progress.json.tmp
+ticketsense_cache/
+.inference_cache/
+.hf_cache/
+local_logs/
+
+# Private submission archive and local model binaries
+submission/*.zip
+docs/phase11d_grouped_svm.npz
+
+# Local editor and operating-system artifacts
+.DS_Store
+Thumbs.db
